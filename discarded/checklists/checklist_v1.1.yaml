@@ -1,0 +1,122 @@
+version: "1.1"
+name: "sisreg_oph_checklist_v1_1"
+
+# Consolidado após base normativa + rodada complementar cirúrgica
+# (regulador/auditoria/devolução), mantendo compatibilidade com rules_engine.py.
+detection:
+  visual_acuity_patterns:
+    snellen:
+      - "(?i)\\b\\d{1,2}\\s*/\\s*\\d{2,3}\\b"
+    decimal:
+      - "(?i)\\b0[\\.,]\\d+\\b"
+
+  time_patterns:
+    - "(?i)\\bh[áa]\\s*\\d+\\s*(dias?|semanas?|mes(es)?|anos?)\\b"
+    - "(?i)\\bin[ií]cio\\s*(s[úu]bito|agudo)\\b"
+
+  laterality:
+    tokens:
+      od: ["OD", "olho direito", "direito"]
+      oe: ["OE", "olho esquerdo", "esquerdo"]
+      ao: ["AO", "ambos", "bilateral", "ambos os olhos"]
+
+  pio_patterns:
+    - "(?i)\\bPIO\\b[^\\d]{0,20}(\\d{1,2})\\s*mmhg\\b"
+    - "(?i)\\bpress[aã]o\\b[^\\d]{0,20}(\\d{1,2})\\s*mmhg\\b"
+
+  fundoscopy_tokens:
+    - "fundoscopia"
+    - "fundo de olho"
+    - "mapeamento"
+    - "retinografia"
+    - "biomicroscopia"
+
+  red_reflex_tokens:
+    - "teste do olhinho"
+    - "reflexo vermelho"
+
+  glaucoma_tokens:
+    - "glaucoma"
+    - "pio"
+    - "pressão ocular"
+    - "pressao ocular"
+
+  dm_tokens:
+    - "diabetes"
+    - "dm"
+    - "diabético"
+    - "diabetico"
+
+  has_tokens:
+    - "hipertensão"
+    - "hipertensao"
+    - "has"
+
+  metamorphopsia_tokens:
+    - "metamorfopsia"
+    - "linhas tortas"
+    - "distorção"
+    - "distorcao"
+
+  # Tokens de apoio para análise qualitativa (não-gating por enquanto)
+  regulator_rejection_tokens:
+    - "devolução"
+    - "devolucao"
+    - "indeferimento"
+    - "justificativa clínica"
+    - "conteúdo descritivo mínimo"
+    - "cdm"
+
+checklist_universal:
+  - id: min_length
+    desc: "Sintaxe mínima (evitar placeholder e texto telegráfico)"
+    rule:
+      op: ">="
+      field: "text_len"
+      value: 30
+
+  - id: has_visual_acuity
+    desc: "Acuidade Visual (AV) quantitativa"
+
+  - id: has_laterality
+    desc: "Lateralidade (OD/OE/AO)"
+
+  - id: has_evolution_time
+    desc: "Tempo de evolução (cronicidade)"
+
+queues:
+  CATARATA:
+    required_fields:
+      - visual_acuity
+      - laterality
+      - evolution_time
+      - refraction_mentioned
+      - refractoriness_no_improvement
+      - functional_impact
+
+  GLAUCOMA:
+    required_fields:
+      - pio_mmHg
+      - fundoscopy_disc_findings
+      - current_therapy
+      - laterality
+      - evolution_time
+
+  RETINA_DM:
+    required_fields:
+      - diabetes_status
+      - fundoscopy_findings
+      - visual_acuity
+      - laterality
+      - evolution_time
+
+  DMRI:
+    required_fields:
+      - metamorphopsia_or_equivalent
+      - laterality
+      - evolution_time
+      - visual_acuity
+
+  PEDIATRIA:
+    required_fields:
+      - red_reflex_test

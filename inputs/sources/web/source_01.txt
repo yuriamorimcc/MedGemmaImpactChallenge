@@ -1,0 +1,359 @@
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+PROTOCOLODEREGULAÇÃODOACESSOAOPACIENTECOMDOENÇAOFTALMOLÓGICAAOSSERVIÇOSDAREDEDEOFTALMOLOGIA
+RevisadoeAprovadoem:
+Responsável:
+Setor:
+Assinatura/carimbo
+1ªEdiçãoMAIO2023
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+MARCOSROCHAGovernadordeRondônia
+JEFFERSONRIBEIRODAROCHASecretáriodeEstadodaSaúde
+MAXWENDELL GOMESBATISTASecretárioAdjuntodeEstadodaSaúde
+MARIANAPRADOAssessoraTécnicaSESAU
+STÊNIOANDRADECoordenadordeRegulaçãoEstadual
+KENIARIBEIROSub-CoordenadoradeRegulação
+SHELDAAMARODASILVAOLIVEIRACentraldeRegulaçãodeConsultaseExames
+MICHELLIVICENTECentraldeRegulaçãodeUrgênciaeEmergência
+HELOÍSAANDRADETEIXEIRACHAVESCentraldeRegulaçãodeLeitos
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+EquipedeElaboração:
+Dra.KatianeBrandãoCoordenadoradoNúcleodeProtocolos
+Dra.GlauceAnneCardosoNúcleodeProtocolos
+Enf.FlávioFerreiraNúcleodeProtocolos
+Colaboradores:
+Dr.RodrigoCarvalhoCoordenadordoDepartamentodeOftalmologia
+Dr.EduardoMoraesMédicoOftalmologistadoAmbulatórioEstadual-MacroI
+Dra.AdrianaAlmeidaMédicaOftalmologistadoAmbulatórioEstadual- MacroII
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+PROTOCOLODEREGULAÇÃODOACESSOÀASSISTÊNCIAASAÚDE
+De acordo com a Portaria MS 2.048/2002, a competência técnica do médicoregulador se sintetiza em sua capacidade de “julgar”, discernindo o grau presumido deurgência e prioridade de cada caso, segundoasinformaçõesdisponíveis, fazendoaindaoenlace entre os diversos níveis assistenciais do sistema, visando dar a melhor respostapossível paraasnecessidadesdospacientes.A regulação assistencial tem como objetos a organização, o controle, ogerenciamento e a priorização do acesso e dos fluxos assistenciais no âmbito doSUS, ecomo sujeitos seus respectivos gestores públicos, sendo estabelecida pelo ComplexoRegulador e suas unidades operacionais e esta dimensão abrange a regulação médica,exercendoautoridadesanitáriaparaagarantiadoacessobaseadaemclassificaçãoderiscoe critérios de priorização. Quando não há oferta suficiente no território, a central deregulaçãodeveráatuarcomequidadesemprecomfoconagarantiadoacesso.Os serviços especializados ambulatoriais, sobretudo as consultas especializadas,compreendemamaiorportadeentradadosusuáriosdoSistemaÚnicodeSaúde(SUS).OsprotocolosderegulaçãodoacessoàAtençãoBásica(AB)paraAtençãoEspecializada(AE)constituem estratégias que impactam na qualificação do atendimento ao paciente, poisinterferememtrêspontosdosistema:atençãobásica,regulaçãoeatençãoespecializada.Os protocolos de acesso ambulatorial de regulação estadual visamestabelecer agestão das especialidades, por meio de critérios de prioridade de atendimento e fluxosestabelecidos, orientandoosprofissionaisqueatuamnaatençãobásica,dandoqualificaçãoaomédicoregulador,econsequentemente,otimizandoaofertaespecializadadosserviços.O objetivo desta estratégia de ação é a diminuição do tempo de espera aoatendimento especializado, bemcomoagarantiadoacompanhamento, tantopelaAtençãoBásica como Especializada, dando qualificação e resolutividade ao cuidado, Para tal, éfundamental oenvolvimentodostrêspontosdosistema, cadaqual atuandodentrodesuascompetências.Nenhuma consulta especializada será autorizada semo aval do médicoregulador.Este último é o definidor final do atendimento especializado em ambulatório do SUS,fazendo-o com base nos princípios de eqüidade, integralidade e universalidade daassistência, aplicados à lista de espera para consulta (regulação médica e priorizaçãomédica).Nenhumainternaçãoseráautorizadasemoaval domédicoregulador.Esteúltimoéo definidor final da internação em leito SUS, fazendo-o com base nos princípios deequidade, integralidade e universalidade da assistência, aplicados à lista de espera parainternação(regulaçãomédicaepriorizaçãomédica).Cabe a regulação médica o gerenciamento da fila de solicitações por meio daclassificação de prioridade, definida no protocolo de regulação, ordenandodestaformaosencaminhamentos. Bemcomo, o monitoramento da oferta de serviços da redeestadual emunicipal,conformepactuaçãobipartite.
+4
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+PROTOCOLODEREGULAÇÃODOATENDIMENTOAMBULATORIALDOPACIENTECOMDOENÇAOFTALMOLÓGICA
+1.IntroduçãoAportadeentradaparaoatendimentoinicial dopacientesuspeitoe/ouportador dedoença oftalmológica, sem critérios de urgência e emergência, é a Atenção Primária deSaúde(UnidadeBásicadeSaúde- UBS) domunicípio. Todososserviçosdesaúdedevemacolher oscasos, classificar orisco, atender, e,senecessário,regularviaSistemaNacionalde Regulação - SISREG, para avaliação do médico oftalmologista no AmbulatórioEspecializadodeambasasMacrorregiõesdeSaúdeIeII.A solicitação de consulta especializada em oftalmologia, nos serviços da redeestadual, será avaliada pelo operador regulador da Central de Regulação Ambulatorial eExames–CERAE, querealizaráoagendamentodopacienteconformeadisponibilidadedevaga,deformaregionalizada.O médico assistente deve justificar no pedido de encaminhamento o motivo danecessidade de avaliação especializada. A solicitação poderá ser devolvida ao solicitantecasonãoatendaaoscritériostécnicosestabelecidosnesteprotocolo.Opacientedeverálevar, naprimeiraconsultaaoserviçoespecializado,odocumentode referênciacomasinformaçõesclínicaseomotivodoencaminhamento, asreceitasdosmedicamentosqueestáutilizandoeosexamescomplementaresrealizados.
+2.ObjetivoDefinir e implantar o fluxo de atendimento ambulatorial e cirúrgico eletivo daoftalmologia, que não possibilita manejo nasunidadesdeAtençãoBásica, àsunidadesdereferênciadaAtençãoEspecializadadoestadodeRondônia.
+3.IndicaçãoDefinir eimplantar ofluxodeatendimentoambulatorial daoftalmologia,oriundosdasunidades municipais e estaduais de Rondônia às unidades terciárias do Estado deRondônia, a fimde estabelecer a abordageminicial precoce, garantir o acessoàatençãoespecializadadereferênciadasMacrorregiõesdeSaúdeIeII,eotimizarafiladeconsultasambulatoriaiscomespecialistas.
+4.RededeAtençãoAmbulatorialeCirúrgicaAdultoePediátricoemOftalmologiaO atendimento ambulatorial ao paciente suspeito e/ou portador de doençaoftalmológica, sem critérios de urgência e emergência, no estado de Rondônia, édescentralizado, com oferta de serviços na macrorregião I (Porto Velho), através doAmbulatório de Oftalmologia na Policlínica Oswaldo Cruz (POC) e na macrorregião II(Cacoal)noAmbulatóriodeOftalmologiadoHospital Regional deCacoal (HRC).As Cirurgias Eletivas Oftalmológicas, estão disponibilizadas na macrorregião I, naRegiãoMadeira-Mamoré(PortoVelho) atravésdoHospital deBaseDr.AryPinheiro(HBAP)eclínicacontratadapeloestado.NamacrorregiãoII,atravésdoHospital Regional deCacoal(HRC).
+5
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+5.FluxodeRegulaçãoAmbulatorialemOftalmologiaGeral,AdultoePediátricaTodopacienteadultoepediátricoprocedentedaatençãobásicaoudeumaunidadehospitalarcomnecessidadedeatendimentoambulatorial comoespecialistaemoftalmologianaredeestadual,deveráserreguladoviaSISREG.● Omédicoassistenteavaliaanecessidadedeconsultacomespecialista,preencheoencaminhamento,solicitaosexamespertinenteseinformaaopacienteparasedirigiraosetorderegulaçãomunicipal ouNúcleoInternodeRegulação(NIR).● Ooperador solicitantedeveráinserir asolicitaçãonoSISREGeSEMPREpreencherocampoClassificaçãodeRisconacorazul (PRIORIDADE3–AtendimentoEletivo);● O operador regulador da Central de Regulação Ambulatorial e Exames (CERAE)identificaasolicitaçãoeajustificativadoencaminhamento,classificandoaprioridadedeatendimentodeacordocomcritériosdescritosnesteprotocolo;● Somente estarão aptas para o agendamento as solicitações de pacientesencaminhados que contenham no campo de observações do SISREG todos osdados solicitados no formulário de encaminhamento corretamente preenchidos ecomaindicaçãodomédicosolicitante(nomeeCRM);● As solicitações que não estiveremdevidamentepreenchidasserãodevolvidasparacorretopreenchimento. Aausênciaouparcialidadenasinformaçõescomprometemaeficáciadagestãodasfilaseconsequentementeaprioridadedoagendamento;● Opacienteseráregulado,conformedisponibilidadedevagas,sendooagendamentodefinidodeacordocomaClassificaçãodePrioridadeabaixodescrita:○ P1-EletivoPrioritário○ P2-NãoUrgente○ P3-Eletivo● Opacienteapósoatendimentoseráreferenciadoparaoseguimentoambulatorial deoftalmologia geral e/ou dassubespecialidade, eteráoretornoagendadonaprópriaunidadedesaúdedaredeestadual ouserápreenchidaasolicitaçãodeTFD(paraoscasos específicos, que excedam a capacidade técnica da unidade executante) outerácontrarreferênciaparaacompanhamentopelaatençãobásicadoseumunicípio;● Aomunicípiodeorigemcaberáagarantiadasconsultasdeseguimentopelaatençãobásica e a priorização da realizaçãodeexamescomplementaresparaqueestejamdisponíveisnaconsultaderetorno;● Ooftalmologista que indicar anecessidadedotratamentocirúrgico, deverásolicitaros exames pré-operatório, risco cirúrgico (se necessário), preencher a ficha decritério de prioridade de cirurgia eletiva e a solicitação de procedimento cirúrgico(APAC), a ser inserido no SISREG pela unidade solicitante, conforme fluxoestabelecido.● O acesso às subespecialidades da oftalmologia será realizado, preferencialmente,por meiodoencaminhamentodooftalmologistaquerealizouoprimeiroatendimentodopaciente,naredeestadual.● Quando o paciente tiver indicação de internação hospitalar, o oftalmologista ouoftalmologistapediátricodeverárealizar contatotelefônicoeregular opacienteparaasportasdeurgênciadereferênciadoestado(HICD, HPSJPIIeHEURO)conformefluxoestabelecido.
+6
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+5.1. CritériosparaSolicitaçãodeConsultaAmbulatorialemOftalmologiaGeralAdultoePediátricaPacientes confirmados e/ou suspeitos de doença oftalmológica, nas macrorregiõesde saúde I e II, deverão ser atendidos nas unidades municipais (APS/UBS, UPAs,PoliclínicaseHospitais), paraavaliaçãomédicainicial,eseforemenquadradosnoscritériosdeavaliaçãocomooftalmologista, deverãoser reguladosviaSISREGparaasunidadesdereferência das Macrorregiões de Saúde (POC e HRC) com o transporte da unidade desaúdedeorigem.São critérios de encaminhamento da Atenção Primária à Saúde (APS) paraavaliaçãoambulatorial especializadacomoftalmologistaadultoepediátrico:
+CLASSIFICAÇÃODEPRIORIDADEDEATENDIMENTO
+GraudePrioridade
+Encaminhamento Motivo
+Prioridade0(P0)
+Urgência Adultos e crianças com idade menor de 9anos serão classificadas em vermelho,conformedescriçãodaspatologiasabaixo:Olho único funcionante em qualquer patologia,altasametropias,visãosubnormal.- Retina: retinopatias diabéticas e hipertensivasproliferativas, casos cirúrgicos para vitrectomiaposterior, tratamento medicamentososderetina,fotocoagulação a laser e pan fotocoagulação euveíteposterior.- Glaucoma: com sinais e sintomas dedescompensação, avançados, casos cirúrgicos(trabeculecomias, cirurgias filtrantes,iridotomias).- Catarata: rubra, branca, avançada, acuidadevisual menosque20/100eemcrianças.- Plástica Ocular: tumores suspeitos deneoplasia, exoftalmo, lagoftalmo, ectrópio eentrópio, dacriocistites, dacrioadenites,obstrução do canal lacrimal emcrianças, ptoserecentenãoneurológica.- Córnea: ceratocones avançados abaixode30anos, encaminhados para TX córnea oucrosslinking ou implante de anel de Ferrara,pterígio crasso (avançado) grau IV e indicaçãocirúrgicabilateral.-Neuroftalmologia:neuritesópticas.- Estrabismo: casos cirúrgicos e clínicos comdiplopia-crianças(0a14anos).
+Prioridade1(P1)
+EletivoPrioritário Adulto e crianças com idade entre 9 e 15anos incompletos serão classificadas emamarelo, conforme descrição das patologiasabaixo:
+7
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+-Suspeitasderetinopatia-Suspeitasecontroledeglaucoma.- Cataratacomindicaçãocirúrgicaeacimade60anos.-Pterígiosbilateraiscomindicaçãocirúrgica.-Suspeitadeceratoconeacimade30anos.-Síndromedoolhosecorefratárioalubrificantes.-DMRIúmida;-Ptosecomcomprometimentoocular;- Usodemedicaçõesquepodemlevaraprejuízoocularassociadoasintomasoculares;- Alergia ocular crônica sem melhora comtratamento.
+Prioridade2(P2)
+NãoUrgente -Astenopiaocular,cefaleiasinespecíficas.- Dermatocalazes, blefarites, hordéolo, calázioscrônicos,xantelasmaeptosessenis.-Refraçãoetrocadeóculosemaltasametropiase/oucrianças<7anos.-DMRIseca-Revisãoporquebraouperdadeóculos- Acompanhamento de uso de medicações quepodemlevaraprejuízoocular.
+Prioridade3(P3)
+Eletivo -Estrabismo–acompanhamentoemadulto;- Pacientes com baixa acuidade visual comdiagnósticos de miopia, hipermetropia,astigmatismo;- Sintomas oculares crônicos em geral(lacrimejamento,ardênciaocular).-Demaiscasos.
+O agendamento para consulta ambulatorial de oftalmologia geral inclui adultos epediátricos comidadeentre0a120anos, edeveráser realizadocompelomenos30diasdeantecedência. Nestaagenda, criançasde0a12anos11mesese29diassempreserãopriorizadas em relação aos adultos, devido ao risco de ambliopia (diminuição da visãodevidoaumdesenvolvimentovisual anormal naprimeirainfância).
+5.2 Critérios para Solicitação de Consulta Ambulatorial de Sub-Especialidade emOftalmologiaAdultoePediátricaPacientes confirmados e/ou suspeitos de doença oftalmológica, nas macrorregiõesde saúde I e II, deverão ser atendidos nas unidades municipais (APS/UBS, UPAs,PoliclínicaseHospitais), paraavaliaçãomédicaespecializada,eseforemenquadradosnoscritériosdeavaliaçãocomooftalmologistadasub-especialidade, deverãoserreguladosviaSISREG às unidades de referência das Macrorregiões de Saúde (POC e HRC) com otransportedaunidadedesaúdedeorigem.
+8
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+São critérios de encaminhamento da Atenção Especializada (AE) para avaliaçãoambulatorial comoftalmologistadasub-especialidade:
+1.CATARATA(AGENDAESPECÍFICA)GraudePrioridade Encaminhamento Motivo
+Prioridade0(P0) Urgência Pacientedeolhoúnicocominsucessonousodelentes corretivas,jovens;cataratatotal,cataratabranca, acuidadevisual piorque20/200comcorreção.
+Prioridade1(P1) Eletivoprioritário Acuidade visual < 20/100 cominsucesso nousode lentescorretivas,AV20/100a20/200comcorreção.
+Prioridade2(P2) NãoUrgente Acuidade visual > 20/100, AV 20/50 a 20/80com correção.
+Prioridade3(P3) Eletivo Demaiscasos,AV20/25a20/40comcorreção.
+2.PATOLOGIASDACÓRNEA(AGENDAESPECÍFICA)GraudePrioridade Encaminhamento Motivo
+Prioridade0(P0)
+Urgência -Olhoúnico,transplantedecórnea,hidropsias,ceratopatiabolhosapseudofácica-Criançasmenoresde6anoscomdoençascorneanas, úlcerasdecórneaematividade,afinamentoscorneanos comiminênciadeperfuraçãoocular,olhoúnico funcionante,ceratopatiabolhosa,riscodehidropsiaporceratoconegrave
+Prioridade1(P1)
+EletivoPrioritário - Ceratocone severo já com examestopográficos confirmados, pterígios comtransplanteconjuntival recidivados, distrofiascorneanas,leucomascentrais.- Ceratocones graves comindicação de TX,distrofiadefuchsestágiosevero,queimaduraocular, falência secundária ou tardia,degeneraçãocorneanasevera
+Prioridade2(P2) NãoUrgente Ceratocone incipiente, olho seco sem alíviomesmo com tratamento, Leucoma, Ceratiteintersticial, outras distrofias corneanas,anomaliascongênitas.
+Prioridade3(P3) Eletivo Demaiscasos
+3.ESTRABISMO(AGENDAESPECÍFICA)
+9
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+GraudePrioridade Encaminhamento Motivo
+Prioridade0(P0) Urgência Casoscirúrgicosetropias,estrabismomanifestoem menoresde7anos,diplopiaeestrabismotraumático comdiplopia
+Prioridade1(P1) EletivoPrioritário Estrabismoalternanteemmenoresde7anos,ambliopiaemmenoresde7anos
+Prioridade2(P2) NãoUrgente Forias sintomáticas, estrabismo manifestoemadultos
+Prioridade3(P3) Eletivo Demaiscasos
+4.GLAUCOMA(AGENDAESPECÍFICA)GraudePrioridade Encaminhamento Motivo
+Prioridade0(P0) Urgência Olhoúnico,glaucomaângulofechadocomexames complementares,pacientescomindicaçãocirúrgica (trabeculectomia,fototrabeculoplastia,procedimentosciclodestrutivos,ciclofotocoagulação,ciclocrioterapia)
+Prioridade1(P1) EletivoPrioritário Glaucoma sem tratamento (com examescomplementares), glaucoma de difícilcontrole
+Prioridade2(P2) NãoUrgente GlaucomaemtratamentocontroladoSuspeitadeglaucomaacima40anos
+Prioridade3(P3) Eletivo Demaiscasos
+5.DOENÇASDARETINA(AGENDAESPECÍFICA)GraudePrioridade Encaminhamento Motivo
+Prioridade0(P0) Urgência -Olhoúnicocomretinopatia,retinopatiasseverascomvisãosubnormal,retinopatiasproliferativas;retinopatiasassociadasatraçãovítreae/ouretiniana;suspeitadedescolamentoderetina;descolamentoderetinacommenosde6semanas,complicaçõespós-operatórias,endoftalmite,nucleomavítreo,uveíteemolhoúnico(uveítesportoxoplasmose,AIDS,doençasautoimunespanuveíte)
+Prioridade1(P1) EletivoPrioritário - Cirurgias vitrectomia (VVPP), membranasepiretinianas, injeções de anti angiogênicos(tratamento medicamentosoderetina), DMRI
+10
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+úmida, buraco macular, retinopatias gravesnão proliferativas; edema macular, LIO novítreo, hemorragia vítreo, suspeita dedoençainfecciosaocular,recidivasdeuveítes
+Prioridade2(P2) NãoUrgente - Lesão em diabético juvenil e outros comdoença acima de 3 anos de duração,descolamentosderetinaapós4a6semanas,DMRIsecaecontroledeuveíte
+Prioridade3(P3) Eletivo -Distrofiasaesclarecer,afacia,retinopatiadiabéticajátratadacomlaseredemaiscasos
+6.PLÁSTICAOCULAR(AGENDAESPECÍFICA)GraudePrioridade Encaminhamento Motivo
+Prioridade0(P0) Urgência - Tumores, lesão palpebral com suspeita deneoplasia (como lesões ulceradas,pigmentares, nodulares, etc), suspeita demelanoma de coróide, ptose palpebralcongênita ou adquirida bilateral ou unilateralgrave, blefarofimose grave, triquíase + dor +lacrimejamento e casos cirúrgicos +distiquíase
+Prioridade1(P1) EletivoPrioritário Ectrópios, entrópios, distiquíase,dacriocistites, dacrioadenites, lagoftalmo,simbléfaros, ptose palpebral moderada,blefarofimose moderada, cisto dermoide,leucomas corneanos, tracoma + hanseníase,blefarospasmo,hemiespasmofacial.
+Prioridade2(P2) NãoUrgente Dermatocalazes severos, proptose crônica(relacionada ou não a Doença de Graves),exoftalmo, ptosepalpebral leve, blefarofimoseleve, cisto dermoide, hordéolos e calázioscrônicos, controle de triquíase, tracoma ehanseníase
+Prioridade3(P3) Eletivo Xantelasmas,dermatocalaze,edemaiscasos
+7.NEUROFTALMOLOGIA(AGENDAESPECÍFICA)GraudePrioridade Encaminhamento Motivo
+Prioridade0(P0) Urgência Neurite e neuropatia óptica isquêmica, perdainexplicável docampovisual,perdatransitóriada visão, visão dupla (diplopia) em quadrodescartadodedoençaneurológica.
+11
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+Prioridade1(P1) EletivoPrioritário Movimentos anormais dos olhos, MiasteniaGravis, alterações do tamanho da pupila(anisocoria), anormalidades das pálpebras(ptosepalpebral).
+Prioridade2(P2) NãoUrgente - Doenças no cérebro que afetam a visão(como esclerose múltipla, hipertensãointracraniana, pseudotumor cerebral,aneurismas,tumores,infecções,entreoutros).
+Prioridade3(P3) Eletivo -Controledasneurites
+O agendamento para consulta ambulatorial de oftalmologia geral inclui adultos epediátricos comidadeentre0a120anos, edeveráser realizadocompelomenos30diasde antecedência. Nesta agenda, crianças de 0 a 12 anos sempre serão priorizadas emrelação aos adultos, devido ao risco de ambliopia (diminuição da visão devido a umdesenvolvimentovisual anormal naprimeirainfância).
+12
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+FluxodeRegulaçãodoAtendimentoAmbulatorialdoPacientecomDoençaOftalmológica,AdultoePediátrico
+13
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+FluxodeRegulaçãodoAtendimentoAmbulatorialparaSubespecialidadedaOftalmologia,AdultoePediátrico
+14
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+PROTOCOLODEREGULAÇÃODOACESSOPARACIRURGIASELETIVASOFTALMOLÓGICAS
+1.IntroduçãoConceitua-se como cirurgia eletiva o procedimento cirúrgico preconizado para orestabelecimento da saúde e bem-estar do paciente, mas que não se enquadra comourgência e emergência médica e, portanto, pode ser programado de acordo com acapacidadedosserviçosdecirurgiaeasnecessidadesdoindivíduo. OProtocolo de acesso a regulação de CirurgiaEletivaOftalmológicarealizadasnoâmbito da Secretaria de Estado de Rondônia, visa garantir a assistência integral à saúdedos pacientes, além de qualificar a triagem da demanda regulada melhorando assim oserviçoofertadoaousuário.O gerenciamento de Listas de Espera para Cirurgias Eletivas deve levar emconsideração que a espera por tempo indeterminado para efetivação do tratamento podeser considerada inaceitável se a espera excessiva puder agravar as condições clínicas ecausardoreangústiasexcessivasaousuário.Para viabilizar o gerenciamento de uma Lista de Espera de maneira resolutiva,assegurando o cumprimento dos Princípios Universais do SUS, é importante definirconceitosecritériosdepriorizaçãoexplícitoseobjetivos. Omodeloregulatóriopropostonesteprotocoloestabelececondiçõesqueasseguremacesso universal e igualitário aos serviços de cirurgias eletivas existentes nas unidadeshospitalares sobregulaçãoEstadual, viabilizandoaunificaçãodaslistasdeesperaparaosmesmos recursos assistenciais que existem sob esta regulação. Essa unificação visagarantir o acesso emtempo oportuno, otimizando a utilização dos recursos disponíveis erespeitandoahierarquiaregionalizada.TodosospacientesinseridosnoSISREGparaprocedimentocirúrgicoeletivo, serãosequenciados em planilha eletrônica compartilhada com base nos critérios de prioridade(SWALIS) e tempo de espera, eocritériodedesempateseráacategoriademaior pesoepelomaiortempodeespera.
+Tabela 1: Classificação da prioridade da cirurgia de acordo como critério SWALIS(Surgical WaitingList InfoSystem).
+Prioridade/Categoria AvaliaçãoClínica TMAT(dias)
+Prioridade0(P0)
+CategoriaA1 Paciente com risco de deterioração clínicaiminente.Necessidadedehospitalização.
+48horasa14dias
+Prioridade1(P1)
+CategoriaA2 Paciente com as atividades diáriascompletamente prejudicadas por dor,disfunção ou incapacidade. Risco deincurabilidade.
+30
+Prioridade2(P2)
+CategoriaB Paciente com prejuízo acentuado dasatividades diárias por dor, disfunção ouincapacidade.
+60
+15
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+Prioridade3(P3)
+CategoriaC Paciente com prejuízo mínimo dasatividades diárias por dor, disfunção ouincapacidade.
+180
+Prioridade4(P4)
+CategoriaD Nãoháprejuízoparaasatividadesdiárias. 360
+Tabela2:ClassificaçãoquantoaoTempodeEsperanaFilaEletiva
+Cor TempodeEspera/TMAT SugestãodeAgendamento
+Vermelho >90% Tempoexcedido
+Laranja >70%a90% Pendente,expirando
+Amarelo >50%a70% Pendente,ótimo
+Verde >30%a50% Pendente,razoável
+Azul <30% Pendente,prematuro
+2.ObjetivoDefinir e implantar o fluxo de atendimento cirúrgico eletivo da oftalmologia, comointuito deviabilizar aequidadenoacessobaseadoemestratificaçãoderiscoereduçãodotempo de espera, einstrumentalizar agerência/coordenadoriaderegulaçãopararealizar ogerenciamentodafiladeesperaeviabilizar atransparênciadafiladeesperaparacirurgiaseletivas.
+3.IndicaçãoDefinir e implantar o fluxo de atendimento cirúrgico da oftalmologia, oriundos dasunidades municipais e estaduais de Rondônia às unidades terciárias do Estado deRondônia, a fimde estabelecer a abordageminicial precoce, garantir o acesso à cirurgiaespecializadanasreferênciasdasMacrorregiõesdeSaúdeIeII.
+4.RededeAtençãoCirúrgicaAdultoePediátricoemOftalmologiaO atendimento ambulatorial especializado pré-cirúrgico ao paciente suspeito e/ouportador dedoençaoftalmológica, noestadodeRondônia,édescentralizado,comofertadeserviços na macrorregião I (Porto Velho), através do Ambulatório de Oftalmologia naPoliclínica Oswaldo Cruz (POC) e na macrorregião II (Cacoal) no Ambulatório deOftalmologiadoHospital Regional deCacoal (HRC).As Cirurgias Eletivas Oftalmológicas, estão disponibilizadas na macrorregião I, naRegiãoMadeira-Mamoré(PortoVelho) atravésdoHospital deBaseDr.AryPinheiro(HBAP)eclínicacontratadapeloestado.NamacrorregiãoII,atravésdoHospital Regional deCacoal(HRC).
+5.FluxodeRegulaçãoparaCirurgiaEletivaOftalmológicaTodopacienteadultoepediátricoprocedentedaatençãobásicaoudeumaunidadehospitalar comindicação de cirurgiaeletivaenecessidadede atendimento ambulatorial de
+16
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+triagem pré-cirúrgica com o especialista em oftalmologia na rede estadual, deverá serreguladoviaSISREG.● Ooftalmologista que indicar anecessidadedotratamentocirúrgico, deverásolicitaros exames pré-operatórios e risco cirúrgico (se necessário), e preencher oencaminhamento para o serviço de referência de sua Macrorregião de Saúde, einformar ao paciente para se dirigir ao setor de regulação municipal ou NúcleoInternodeRegulação(NIR)daunidadehospitalar;● "Ooftalmologistaqueindicar anecessidadedotratamentocirúrgico, deverásolicitaros exames pré-operatórios e risco cirúrgico (se necessário), e preencher oencaminhamento para o serviço de referência de sua Macrorregião de Saúde, einformar ao paciente para se dirigir ao setor de regulação municipal ou NúcleoInternodeRegulação(NIR)daunidadehospitalar;"● Somente estarão aptas para o agendamento as solicitações de pacientesencaminhados que contenham no campo de observações do SISREG todos osdados solicitados no formulário de encaminhamento corretamente preenchidos ecomaindicaçãodomédicosolicitante(nomeeCRM);● As solicitações que não estiveremdevidamentepreenchidasserãodevolvidasparacorretopreenchimento. Aausênciaouparcialidadenasinformaçõescomprometemaeficáciadagestãodasfilaseconsequentementeaprioridadedoagendamento;● Opaciente deverá comparecer na consulta de triagemparaavaliaçãopré-cirúrgicaagendada, portando,oencaminhamentomédicoeosexamesprécirúrgicoseoriscocirúrgico, quando necessário, conforme relação padronizada no protocolo deregulaçãodoacessoambulatorial daespecialidade;● O médico cirurgião e equipe multidisciplinar do serviço no qual a cirurgia serárealizada deverá avaliar o paciente comafrequênciaenúmerodeconsultasqueaequipe achar necessário para conclusão da avaliação pré-operatória, por meio deretornosagendadosdiretamentepeloNIRdaUnidadenoSISREG;● Após conclusão da avaliação pré-operatória, o médicoespecialistaemitiráoLaudode Solicitação de Cirurgia e o Formulário de Classificação de Prioridade (modeloobrigatório: ANEXO I), os pacientes serão direcionados ao setor de regulação nolocal de atendimento (NIR POC I ou NIR POC II - HRC), para a inserção dasolicitação de procedimentos eletivos no SISREG III para autorização eagendamentodagerência/coordenadoriaderegulação;● CaberáàunidadesolicitanteinseriropacientenoSISREGIIIenaplanilhaeletrônicacompartilhada da gerência/coordenadoriaderegulaçãocomosdadosdoformuláriodeCritériodePrioridadeeTempodeEspera;● AdatadeingressonaFiladeEsperaéadatadainserçãodasolicitaçãonoSISREGenaPlanilhaEletrônicaCompartilhada.● CritériosdeExclusãoparaingressonaFiladeEsperaparaCirurgiasEletivas○ I–ausênciadeconsultadeavaliaçãopré-operatórianoSISREG;○ II–solicitaçãodeinclusãoincompletaouinconsistente;○ III –retiradadopacientepor iniciativadomédicoassistentepor mudançadoquadroclínico,daindicaçãooudesistênciadopaciente;○ IV–recusadopacienteporfatoresdeforopessoal.● Os pacientes da Região Madeira Mamoré, comindicação decirurgiadecatarataepterígio,serão,reguladosparaaempresacontratadapeloEstado;
+17
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+● Os pacientes da macrorregião II, comindicação de procedimentos cirúrgicos, quenãosãorealizadosnoHRC, serãoreguladosviaNIRHRCeinseridosnasfilasdassub-especialidades de cirurgias do HBAP ou quando não realizadas por esse,inseridosemfilasderegulaçãoparaavaliaçãoporcredenciadaouTFD;● Oagendamento do procedimento cirúrgico será comunicado ao paciente e à SMSpela(NIRHBAPeNIRHRC)posteriormente;● Opacientedeverácompareceraohospital nodiaehorárioagendadopararealizaçãodoprocedimentocirúrgicoobservandoopreparonecessário;● Ascirurgiasqueexcederemacapacidadetécnicadaredehospitalarprópria(HBAPeHRC)eredecontratadadeverãoserinseridasnoTFDEstadual.● O seguimento ambulatorial pós-cirúrgico deverá ser realizado no ambulatório deegressos pelo médico cirurgião da sub-especialidade e equipe multidisciplinar doserviço de referência, comafrequênciaenúmerodeconsultasqueaequipeacharnecessário, por meio de retornos agendados diretamente pelo NIR da UnidadeExecutante.● O Transporte Eletivo Intermunicipal é responsabilidade da Secretaria Municipal deSaúde (SMS) de origem do paciente. Portanto, todo agendamento ambulatorialrealizado pela Unidade, seja de consultas de retorno, exames oudoprocedimentocirúrgicodevesercomunicadoaSMSdeorigemdopaciente.● No momento da alta hospitalar, após o ato cirúrgico, caso opacientenecessitedetransporte sanitário (ambulância), a SMS de origem deve ser comunicadapreviamentepelaUnidadeExecutantepararetornodopaciente.
+5. Critérios para Inclusão na Fila de Cirurgia Eletiva em Oftalmologia Adulto ePediátricaOs pacientes diagnosticados com patologias oftalmológicas cirúrgicas quandonecessário serão encaminhados para fila Cirúrgica Eletiva da Oftalmologia, e serãoinseridosnaFilaEletivadeCirurgiadeacordocomosseguintescritérios:
+1. CirurgiadePterígioeCalázioPrioridade/Categoria AvaliaçãoClínica TMAT(dias)
+PRIORIDADE0(P0) Pacientes com comorbidades que possam dificultarrealização de cirurgias com anestesia local apenas,sendo necessário sedação profunda e/ou anestesiageral, com ou sem necessidade de internação.Possuindo umdos seguintes critérios: RiscoCirúrgicoASA III; Alterações neurológicas que impedemcolaboração do paciente; Tremores importantes decabeça;
+14
+PRIORIDADE3(P3) Pacientescompterígioatingindobordapupilar; 30
+PRIORIDADE4(P4) Pacientes com indicação de Cirurgia de Pterígio e 60
+18
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+Calázio.OBS: Qualquer ambulatório de oftalmologia (geral ou de subespecialidades) poderáencaminhar o paciente quando necessário para realização de Cirurgia de pterígio oucalázio.
+2.CatarataPrioridade/Categoria AvaliaçãoClínica TMAT(dias)
+Prioridade0(P0) Cataratacausandoglaucomafacolíticooufacoanalilático 14
+Prioridade2(P2) Catarata branca bilateral oucataratabilateral comvisãosubnormal oucegueira
+30
+Prioridade3(P3) Cataratabrancaunilateral,Cataratacongênita60dias
+60
+Prioridade4(P4) Catarataunilateral comvisãosubnormal 180
+3.CórneaPrioridade/Categoria AvaliaçãoClínica TMAT(dias)
+Prioridade0(P0) Úlceradecórneaperfurada 48h
+Prioridade1(P1) Úlcera de córnea refratária a tratamento habitual comriscodeperfuração(desmantocele)
+14d
+Prioridade2(P2) Úlceradecórnearefratáriaaotratamentosemriscodeperfuraçãoourejeiçãodetransplante
+30d
+Prioridade3(P3) Leucomacausandocegueiracomindicaçãodetransplante
+180d
+4.EstrabismoPrioridade/Categoria AvaliaçãoClínica TMAT(dias)
+Prioridade0(P0) Estrabismoinfantil congênito(síndromeCiancia) 180
+Prioridade2(P2) Estrabismoinfantil degrandeângulo(>60º) 360
+Prioridade3(P3) Estrabismoinfantil comindicaçãocirúrgica 2a
+Prioridade4(P4) EstrabismoAdulto 3a
+3.Glaucoma
+19
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+Prioridade/Categoria AvaliaçãoClínica TMAT(dias)
+Prioridade0(P0) Glaucoma uveítico, Glaucoma de ângulo estreito, crisedeglaucomaagudo
+14
+Prioridade2(P2) Glaucomadescontrolado(jádiagnosticado) 30
+Prioridade3(P3) Glaucomacontrolado(jádiagnosticado) 60
+4.RetinaPrioridade/Categoria AvaliaçãoClínica TMAT(dias)
+Prioridade0(P0) Complicação pós operatório (endoftalmite, núcleo novítreo)
+48horas
+Prioridade1(P1) DescolamentodeRetinaRegmatogênico 60
+Prioridade2(P2) Descolamentoderetinatracional 180
+Prioridade3(P3) LIOnovítreo,Opacidadevítreapósuveíte 240
+Prioridade4(P4) Afaciapós-cirúrgica,remoçãodeóleodesilicone 360
+5.PlásticaOcularPrioridade/Categoria AvaliaçãoClínica TMAT(dias)
+Prioridade0(P0) Laceraçãodecanal eviaslacrimais 14
+Prioridade2(P2) Tarsorrafia 30
+Prioridade3(P3) Lagoftalmocausandoolhosecosevero,ptosecongênitacomcomprometimentovisual
+60
+Prioridade4(P4) Obstruçãodeviaslacrimais,ptosesemcomprometimentovisual
+360
+20
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+FluxodeRegulaçãodoAcessodeCirurgiaEletivaOftalmológica,AdultoePediátrico
+21
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+PROTOCOLODEREGULAÇÃODEURGÊNCIAEEMERGÊNCIADEPACIENTEPORTADOR DEDOENÇAOFTALMOLÓGICANOMUNICÍPIO
+1.IntroduçãoAs Unidades de Pronto Atendimento (UPAs), Policlínicas, Unidade MistaeHospitaisMunicipais são a porta de entrada para o atendimento inicial de paciente suspeito e/ouportador de doença oftalmológica, emsituação de urgência e emergência. Estes serviçosdevem acolher os casos, classificar o risco, atender, e regular, caso necessário para omunicípio-sededaregião.No município-sede o paciente poderá ser regulado via Central de Regulação deUrgênciaeEmergência(CRUE)àsunidadesterciáriasdasMacrorregiõesdeSaúdeIeII,deacordocomacomplexidadedocaso.O médico regulador da CRUE deverá se municiar de informações referentes aopacientequepretendetransferirutilizandocomoinstrumentodeencaminhamentooFluxodeRegulação de Urgência e/ou Emergência de Paciente Adulto Suspeito e/ou Portador deDoença Oftalmológica, considerando as condições alcançáveis de transporte edisponibilidadeassistencial domomento.
+2.ObjetivoDefinir, implantar e incrementar o fluxo de atendimento de paciente suspeito e/ouportador de doença oftalmológica, às unidades de referência da Rede de Urgência eEmergência(RUE)deRondônia.
+3.IndicaçãoDefinir, implantar e incrementar o fluxo de atendimento de paciente suspeito e/ouportador de doença oftalmológica, oriundos das unidades municipais e estaduais deRondônia,afimdeestabeleceraabordageminicial precoce,garantiroacessoaosHospitaisde referência das Macrorregiões de Saúde I e II, e otimizar a ocupação de leitoshospitalares.
+4.RededeAtençãoHospitalardeReferênciaparaInternaçãoemOftalmologiaA rede estadual de atenção hospitalar em oftalmologia é organizada no estado deRondônia, de maneira regionalizada e descentralizada, com oferta de serviços namacrorregiãoI (PortoVelho) atravésdoHospital deBaseDr. AryPinheiro(HBAP),HospitalInfantil CosmeeDamião(HICD),enamacrorregiãoII(Cacoal)atravésdoHospital EstadualdeUrgênciasdeRondônia(HEURO)eHospital Regional deCacoal (HRC).
+5.RegulaçãoMédicadepacientesuspeitoe/ouportadordedoençaoftalmológica.Toda solicitação de avaliação/internação de paciente com quadro de doençaoftalmológica, com critérios de urgência e emergência, deve ser feita para a CRUE, pelomédicoassistentedaunidadehospitalardoMunicípio-SededaRegião.Omédicoregulador deveclassificar oriscodopaciente,pormeiodecritériosclínicos,definindoaunidadedaredeestadual maisapropriadaparaatransferência,considerandoacapacidade instalada estrutural e de recursos humanos, com o objetivo de garantir aassistênciadequalidadeomaispróximopossível àlocalidadederesidênciadopaciente.
+22
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+5.1 Fluxo de Atendimento ao paciente adulto com Doença Oftalmológica nomunicípio:● Todo paciente adulto apresentando quadro clínico suspeito/confirmado de doençaoftalmológica, emsituaçãodeurgênciaeemergência,nomunicípio-sede,deveráserregulado pelo médico assistente com a Central de Regulação de Urgência eEmergência-CRUE;● Omédicoregulador apósavaliaçãodocasoeconfirmaçãodahipótesediagnóstica,deverá fazer contato como oftalmologista deplantãodesobreavisodaunidadedereferênciaestadual damacrorregião(Hospital deBaseDr. AryPinheiro-HBAPe/ouHospital Regional de Cacoal - HRC Cacoal) e autorizar transferência do pacienteparaavaliação;● O oftalmologista, após avaliação do paciente, deverá definir a necessidade deinternação para acompanhamento cirúrgico e/ou clínico e/ou alta paraacompanhamentoambulatorial;● Naaltahospitalar, ooftalmologistadeveráindicar anecessidadedemanutençãodoacompanhamentoambulatorial;
+5.2CritériosparaSolicitaçãodeVaganaRededeUrgênciaeEmergênciaA Central de Regulação de Urgências e Emergências (CRUE) é a responsável pelaregulação intermunicipal de pacientes para as unidades estaduaisdaRededeUrgênciaeEmergência. O paciente deve estar dentro de uma unidade de saúde SUS e sob aresponsabilidadedomédicoassistente/plantonista.Esquematicamente, podemos citar entre as “emergências” (que exigematendimentoimediato)eas“urgências”(querequeremtratamentoemcurtoprazo)osquadrosseguintes:
+EMERGÊNCIAS ● Olho vermelho: irites, ceratites, glaucomadeângulofechado(“glaucomaagudo”);● Traumatismos: contuso, penetranteselacerantes(palpebraisesuperciliares);● Corposestranhos:epibulbareseintraoculares;● Queimaduras;● Picadasdeinsetos;● Endoftalmite;● Celulitepréepósseptal
+URGÊNCIAS ● Olho vermelho: hordéolo (terçol), conjuntivites nãoinfecciosas, conjuntivite infecciosa, hemorragiassubconjuntivaisedacriocistite;● Corposestranhos:intraorbitários.
+Sãocritériosdeatendimentodeurgênciaeemergênciaospacientesadultossuspeitose/ouportadoresdedoençaoftalmológica:1. Hemorragia na conjuntiva espontânea (comtrauma associado) a avaliação émandatória,nãopelahemorragiaemsi,maspelaslesõesassociadas.2. Hordéolo (terçol), blefarites, calázios associados a edema difuso orbitário comsuspeitadeceluliteorbitária,avaliaçãooftalmológicaurgente.
+23
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+3. Dor ocular aguda, comhiperemiapredominandoaoredor dacórnea: avaliaçãomais imediata, pois há maior risco de glaucomaagudo, uveíte, esclerites, ceratites. Emespecial sehouveralteraçõespupilares.4.Traumaagudoe/oususpeitadeperfuração:avaliaçãoimediata.5.Moscasvolantescomflashdeluzagudo,especialmenteseassociadoàperdadavisãoemcortinadescendo.Necessitadeavaliaçãourgentenomesmodia.6. Queixas súbitas pós-operatórias: acionar o oftalmologista de urgência. Poroutro lado, mostrar exames, ou rever medicações, de glaucoma crônico, ceratocone,retinopatiadiabéticajáemacompanhamento,manteroencaminhamentoambulatorial.7. Lesões químicas: Lavar primeiro, copiosamente com água ou soro, a seguiravaliaçãodeurgênciacomooftalmologista.Ocluir,semremoverbemomaterial,piora.8. Corpoestranho, evitarmanipulaçõescomoclíniconoPS.Encaminhamentoaooftalmologistadeurgência, masaavaliaçãonãoprecisasertãorápidacomoperfuraçãoou queimadura química. Pode levar algumas horas. Queimadura por solda deve seravaliadapor oftalmodeurgênciasim,inclusiveparadescartarcorpoestranhometálicoassociado.Porémnãoprecisasertotalmenteimediata,aceitável odecursodehoras.
+6.RegulaçãoMédicaParaGinecologia/ObstetríciaAregulaçãodepacientesgestantesepuérperassuspeitase/ouportadorasdedoençaoftalmológica, de qualquer localidadedoestado, serárealizadapelasmédicasreguladorasdaGinecologia/ObstetríciadaCRUE(GO-CRUE)vialink,conformefluxodefinido.
+7.RegulaçãoMédicaParaNeonatologia/PediatriaAregulaçãodepacientesneonataisepediátricossuspeitose/ouportadoresdedoençaoftalmológica, de qualquer localidadedoestado, serárealizadapelosmédicosreguladoresdoNúcleodeRegulaçãodeNeonatologiaePediatriadaCRUE(NEO-PEDCRUE) vialink,conformefluxodefinido.
+8.ReferênciasBibliográficas
+1. BRASIL. MinistériodaSaúde. PortariadeConsolidaçãonº 3, de28desetembrode2017,RededeAtençãoàSaúdenoâmbitodoSUS-RAS–MS2017.
+2. BRASIL. Ministério da Saúde. Portaria nº 957, de 15 de maio de 2008. Institui aPolíticaNacional deAtençãoemOftalmologia.
+3. BRASIL. Conselho Federal de Medicina. Parecer do Conselho Federal deMedicina nº 20/14. Critérios para classificação de urgências e Emergências emOftalmologia.CFM2014;
+4. BRASIL. ConselhoFederal deMedicina.ResoluçãoCFMnº2.077/14.Dispõesobrea normatização do funcionamento dos Serviços Hospitalares de Urgência eEmergência, bem como do dimensionamento da equipe médica e do sistema detrabalho.
+24
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+FluxodeAcessoparaAtendimentodeUrgênciaeEmergênciaemOftalmologia
+ANEXOI
+25
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+FormuláriodeClassificaçãodePrioridade-SWALIS
+DADOSDOPACIENTE
+NomeCompleto:CPF:CNS:Endereço:CONTATO1: E-mail:CONTATO2: DIAGNÓSTICO
+CID-10: DESCRIÇÃO:PROCEDIMENTOCIRÚRGICOSOLICITADO
+SIGTAP: DESCRIÇÃO:CATEGORIADEPRIORIDADEClassificaçãodaprioridadedacirurgiadeacordocomocritérioSWALIS(Surgical WaitingListInfoSystem)estratificadoemcincocategorias:
+CategoriaA1:
+Pacientecomriscodedeterioraçãoclínicaiminente.Necessidadedehospitalização.
+CategoriaA2:
+Paciente com as atividades diárias completamente prejudicadas por dor, disfunção ouincapacidade.Riscodeincurabilidade.
+CategoriaB:
+Pacientecomprejuízoacentuadodasatividadesdiáriaspordor,disfunçãoouincapacidade.
+CategoriaC:
+Pacientecomprejuízomínimodasatividadesdiáriaspordor,disfunçãoouincapacidade.
+CategoriaD:
+Nãoháprejuízoparaasatividadesdiárias.
+JUSTIFICATIVADEPRIORIDADE
+Datadaconclusãodaavaliaçãopré-operatória: AssinaturaeCarimbodoMédicoSolicitante:
+Local: Data: / /
+Atenção:Esteformuláriodeveserpreenchidotodosos camposdeformalegívele compatívelcomasinformaçõesdaAIH/APACdesolicitaçãodecirurgia..Casocontrário,o mesmopoderáserdevolvidoparacomplementaçãooucorreçãodasinformaçõessolicitadas.
+26
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+ANEXOII
+PROTOCOLOCLÍNICO
+SolicitaçãodeConsultaAmbulatorialemOftalmologiaAdulto
+Os protocolos clínicos foram desenvolvidos para os motivos de encaminhamentomais comuns para a especialidade oftalmologia. Entretanto, algumas condições clínicaspodemestar sobrepostas. Na presença de doença renal crônicaassociadaaoutromotivodeencaminhamento,sugerimosaaplicaçãodeprotocoloespecífico.As informações solicitadas neste protocolosãodepresençaobrigatória. Têmcomoobjetivodeterminar seopacientenecessitadeencaminhamentoparaoespecialistaedefiniraprioridadenoencaminhamento.Ressaltamos que outras situações clínicas, ou mesmo achados na história e noexame físico dos pacientes, podemjustificar a necessidade deencaminhamentoepodemnão estar contempladas neste protocolo, portanto solicitamos que todas as informaçõesconsideradasrelevantessejamrelatadas.Oagendamentoparaconsultaambulatorial deoftalmologiacomidadeentre0a120anos, deveráserrealizadocompelomenos30diasdeantecedência,conformeosconceitosatribuídos a estes níveisdeprioridade, quandocomparadoscomoutrascondiçõesclínicasprevistasnoprotocoloclínico.Pacientescomriscodeperdapermanentedevisão,jádevidamenteavaliados(comodescolamento de retina, úlcera de córnea, hemorragia vítrea, retinopatia diabéticaproliferativa, entre outras) devem ter preferência no encaminhamento ao oftalmologista,quandocomparadoscomoutrascondiçõesclínicasprevistasnessesprotocolos.
+1.DistúrbiosdeRefraçãoouAcomodaçãoCondições clínicas que indicam a necessidade de encaminhamento para emergênciaoftalmológica:● Diminuiçãodeacuidadevisual agudaouassociadaapercepçãosúbitadesombraoucortina sobre parte do campo de visão, fotopsia (flashes luminosos), moscasvolantes ou metamorfopsia (percepção irreal de tortuosidade ou deformação daimagem).
+Condiçõesclínicasqueindicamanecessidadedeencaminhamentoparaoftalmologia:● Pacientecomqueixadediminuiçãonãoagudadaacuidadevisual;● Paciente com distúrbio de refração (miopia, hipermetropia, astigmatismo) ouacomodação(presbiopia) comnecessidadederevisãopor modificaçãonaacuidadevisual;● Pacienteusuáriodelentedecontato,semacompanhamentocomoftalmologista.
+Conteúdodescritivomínimoqueoencaminhamentodeveter:1. Relatóriomédicoincluindosinaisesintomas(históriaclínicacomdescriçãodoquadrodediminuição visual (alteração na visão para perto ou para longe , história patológicapregressa, medicamentos em uso, hábitos de vida, presença de história familiar, examefísico completo incluindo outros achados do exame físico como: torcicolo, nistagmo,estrabismo,pterígioouachados corneanos);
+27
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+2. Descrever minuciosamenteodiagnósticopréviodedistúrbioderefraçãoouacomodação(qual odistúrbio,graudalentecorretivaequandofoi aúltimarevisãooftalmológica);3. Descrever a medida de acuidade visual (tabela de acuidade visual) em cada olho,informandoseamesmafoi realizadacomousemalentecorretiva;4.Descreverseháprejuízofuncional devidoàdiminuiçãodaacuidadevisual.
+2.CatarataemAdultosO encaminhamento de pessoas com catarata para o oftalmologista se justificaquandohádiminuiçãoda acuidadevisual (emvistasaprocedimentocirúrgicoourevisãodegrau após procedimento). O acompanhamento da acuidade visual pode ser realizado naAPSpormeiodatabeladeacuidadevisual.
+Condiçõesclínicasqueindicamanecessidadedeencaminhamentoparaoftalmologiageral:● Paciente comdiagnóstico de catarata, previamenteoperados, comnecessidadederevisãoporqueixa dediminuiçãodeacuidadevisual;● Pacientecomsuspeitadecatarata.● Pacientes commais de 50 anos combaixaprogressivadavisão, visãoembaçada,compioradaacuidadeparalongeemelhoraparaperto;● Cataratastraumáticasqualqueridade;● Cataratasdeorigemmetabólicaqualqueridade;● Leucocoria(pupilaesbranquiçada).
+Condições clínicas que indicam a necessidade de encaminhamento para oftalmologia(cirúrgica):● Pacientecomdiagnósticodecatarataecom:○ Queixa de diminuição da capacidade visual funcional (queixadediminuiçãovisual que interferenassuasatividadesdavidadiária);○ Diminuição da acuidade visual medida comatabeladeacuidadevisual (AVem20/25oupior).
+Conteúdodescritivomínimoqueoencaminhamentodeveter:1. Relatóriomédicoincluindosinaisesintomas(históriaclínicacomdescriçãodoquadrodediminuição visual e prejuízo funcional e perda de reflexo vermelho, história patológicapregressa, medicamentos em uso, hábitos de vida, presença de história familiar, examefísicocompleto)2. Descrever a medida de acuidade visual (tabela de acuidade visual) em cada olho,informandoseamesmafoi realizadacomousemalentecorretiva;3.Descreverseopacientefoi previamenteoperadodecatarata(simounão);
+3.RetinopatiaououtrasDoençasdeRetinaTodopacientediabéticooupacientesemusocrônicodehidroxicloroquina/cloroquinanecessitamrastreamentopararetinopatia,independentedediminuiçãonaacuidadevisual.
+Condições clínicas que indicam a necessidade de encaminhamento para emergênciaoftalmológica:
+28
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+● Diminuiçãodeacuidadevisual agudaouassociadaapercepçãosúbitadesombraoucortina sobre parte do campo de visão, fotopsia (flashes luminosos), moscasvolantes ou metamorfopsia (percepção irreal de tortuosidade ou deformação daimagem).
+Condições clínicas que indicama necessidade de solicitar retinografia na Atenção PrimáriaàSaúde(seguimentoanual apósprimeiraavaliaçãopresencial comoftalmologista):● Diagnósticoderetinopatiadiabéticanão-proliferativaleve;● Rastreamentoderetinopatiaempacientescomdiabetes(DM1ouDM2).
+Condiçõesclínicasqueindicamanecessidadedeencaminhamentoparaoftalmologia:● Rastreamentoretinopatiadiabética:○ Rastreamento de retinopatia diabética em gestantes com DM1 ou DM2,preferencialmente no primeiro trimestre gestacional (não é necessárioencaminharpararastreamentogestantescom diabetesgestacional);○ Avaliaçãoinicial depacientescomDM2(nomomentododiagnóstico)ouDM1(cincoanosapós odiagnóstico);○ Rastreamentoanual deretinopatiadiabéticaempacientescomDM1ouDM2(naimpossibilidade desolicitarretinografianaAPS).● Retinopatiahipertensiva● Diagnósticoderetinopatiadiabéticaidentificadoporretinografia:○ Edemamaculardiabético;○ Retinopatiaproliferativa;○ Retinopatianãoproliferativamoderada/grave;○ Retinopatia não proliferativa leve na impossibilidade de acompanhar porretinografianaAPS.● Rastreamento de maculopatia em pacientes que utilizamcloroquina/hidroxicloroquina; ou ∙ outras doenças de retina estabelecidas(degeneração macular, descolamento de retina, oclusão de veia central da retina,vitrectomia,distrofias,degeneraçõesretinianasentreoutros).
+Conteúdodescritivomínimoqueoencaminhamentodeveter:1. Relatóriomédicoincluindosinaisesintomas(históriaclínicacomdescriçãodoquadrodediminuição visual e prejuízo funcional e perda de reflexo vermelho, história patológicapregressa, medicamentos em uso, hábitos de vida, presença de história familiar, examefísicocompleto);2.Descreverdiagnósticopréviodedoençaderetinaeexame realizadonodiagnóstico;3.Descrevercomorbidade(diabetestipoIouII,idadedodiagnóstico,medicamentosemusoecomplicações);4.Pacientegestante,descreveridadegestacional;5. Paciente emusodehidroxicloroquina/cloroquina(descrever aindicação, doseequandofoi oiníciodotratamento);6.Realizouretinografiapreviamente(descreverolaudocomdata).
+29
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+4.EstrabismoOestrabismo pode ser constante, intermitente(apareceocasionalmente) oulatente(aparece quando desocluir momentaneamente um dos olhos). Os critérios deencaminhamentoseaplicamatodasessas variações.
+Condições clínicas que indicam a necessidade de encaminhamento para emergênciaclínica:● Estrabismo de início abrupto, especialmente quando associado à cefaléia, diplopiae/ousinaismeníngeos.
+Condiçõesclínicasqueindicamanecessidadedeencaminhamentoparaoftalmologia:● Estrabismo de início recente e/ou queixa de diplopia aguda após avaliação emserviçodeemergência clínica;● Estrabismo associado à diminuição de acuidade visual ou outros sintomas comotorcicolo;● Estrabismo em pessoas assintomáticas que desejam intervenção cirúrgica pormotivoestético.
+Conteúdodescritivomínimoqueoencaminhamentodeveter:1. Relatório médico incluindo sinais e sintomas (história clínica comdescrição do quadro,idade de início, evolução e sintomas associados como diminuição de acuidade visual,torcicolo, diplopia, história patológica pregressa, medicamentos em uso, hábitos de vida,presençadehistóriafamiliar,examefísicocompleto)2. Descrever o tipo de desvio: esodesvio (convergente), exodesvio (divergente) ou desviovertical;3. Medidadeacuidadevisual emcadaolho, informandoseamesmafoi realizadacomousemalentecorretiva(sedisponível).
+5.Oculoplástica(pálpebras),viaslacrimaiseórbitaCondições clínicas que indicam a necessidade de encaminhamento para emergênciaclínica:● Traumaocular(laceraçãopalpebral e/oudeviaslacrimais);● Infecçãoagudadeviaslacrimais(dacriocistite,canaliculite);● Proptosedeinícioagudooususpeitadedoençasinflamatóriasouvascularesagudasdasórbitas.
+Condiçõesclínicasqueindicamanecessidadedeencaminhamentoparaoftalmologia:● Pálpebras○ Lesão palpebral com suspeita de neoplasia (como lesões ulceradas,pigmentares,nodulares,blefarite,xantelasma);○ Alteraçãodaposiçãodaspálpebras(ptose,ectrópio,entrópio)oumáoclusãopalpebral (lagoftalmo);○ Dermatocálase(excessodepeleeflacideznapregapalpebral superior)comobstruçãodoeixovisual;
+30
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+○ Hordéolo recorrente ou calázio sem resposta ao tratamento clínico(compressa morna, massagem e pomada oftálmica de antibiótico por 14dias);○ Simbléfaro(adesãoentreapálpebraeasuperfícieocular).
+● Viaslacrimais○ Epífora(lacrimejamento)crônica;○ Dacriocistite(inflamaçãodosacolacrimal)crônicaourecorrente;○ Dacrioadenite
+● Órbita○ Proptosecrônica(relacionadaounãoaDoençadeGraves).○ Tumoresintraoculares○ Tumoresorbitais
+Conteúdodescritivomínimoqueoencaminhamentodeveter:1. Relatóriomédicoincluindosinaisesintomas(históriaclínicacomdescriçãodaalteraçãopalpebral ou de vias lacrimais, tempo de evolução, recorrência, história patológicapregressa, medicamentos em uso, hábitos de vida, presença de história familiar, examefísicocompleto);2.Descreverocomprometimentofuncional (simounão);3.Descrevertratamentoprévioparaacondição(seindicado).
+6.GlaucomaCondições clínicas que indicam a necessidade de encaminhamento para emergênciaoftalmológica:● Suspeitadeglaucomaagudo(olhovermelhogeralmenteunilateral, dor oculargravedeinícioabrupto, náuseasevômitos,olhotensoapalpação).
+Condiçõesclínicasqueindicamanecessidadedeencaminhamentoparaoftalmologia:● Suspeita (por exemplo, por aumento da pressão intraocular ou aumento daescavaçãododiscoóptico) oudiagnósticodeglaucoma.● Pacientescomhistóriafamiliardeglaucoma,mesmoqueassintomático,acimade35anos.
+Conteúdodescritivomínimoqueoencaminhamentodeveter:1. Relatóriomédicoincluindosinaisesintomas(históriaclínicacomdescriçãodaháquantotempoapresentadiagnósticodeglaucoma,históriapatológicapregressa,medicamentosemuso,hábitosdevida,presençadehistóriafamiliar,examefísicocompleto);2. Medidadeacuidadevisual emcadaolho, informandoseamesmafoi realizadacomousemalentecorretiva(sedisponível).3. Descrever tratamento prévio ou atual para glaucoma (descreva medicamentos eposologiaemuso,realizaçãodecirurgiaouterapiacomlaser).
+31
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+7.DoençasdacórneaedasuperfícieocularCondições clínicas que indicam a necessidade de encaminhamento para emergênciaoftalmológica:● Olho vermelho agudo, principalmente quando a hiperemia predomina ao redor dacórnea (ceratite, úlcera de córnea, corpo estranho, etc.) ou é localizadasetorialmente(episclerite,esclerite);● Conjuntivite hiperaguda – instalação em12 a 24 horas – comsecreção purulentaabundante (suspeita de conjuntivite gonocócica); ou conjuntivite aguda comsecreção catarral ou mucopurulenta sem melhora apóso2° - 3° diadeantibióticotópico;ou● Qualquer sintoma agudo (baixa de visão, dor ou secreção) emusuáriodelentedecontato;● Indicação de transplante de córnea de urgência: úlcera corneana semresposta atratamento clínico, falência primária até 90 dias de pós-operatório de transplante,perfuraçãocorneana,iminênciade perfuraçãooudescemetocele.
+Condiçõesclínicasqueindicamanecessidadedeencaminhamentoparaoftalmologiageral:● Pterígioassociadoadiminuiçãodeacuidadevisual;● Pterígiosintomático(irritaçãoocular) ouolhosecosemalíviocomtratamentoclínico(lubrificante ocular3a6vezesaodia)por1mês;● Pterígiorecidivadocomousemsimbléfaro;● Outras doenças da córnea sintomáticas (ceratocone, distrofia, displasia, leucoma,edemadacórnea,ceratopatiabolhosa,etc.).● Transplantedecórnea;● Ceratoconeemprogressãodocumentadanapopulaçãoadulta:○ Nodiagnósticodeectasiapós-cirurgiarefrativa(ectasiaiatrogênica)○ Nodiagnósticodeceratoconenapopulaçãocommenosde18anos.
+Condições clínicas que indicam a necessidade de encaminhamento para oftalmologia(transplantede córnea-eletivo):● Doenças de córnea (ceratocone, ceratopatia bolhosa, leucoma, distrofia de Fuchs,ceratiteintersticial, degeneraçãocorneana, entreoutras) associadaadiminuiçãodeacuidadevisual,dorocularou desconforto;● Falênciasecundáriaoutardiadetransplanteprévio.
+Conteúdodescritivomínimoqueoencaminhamentodeveter:1. Relatóriomédicoincluindosinaisesintomas(históriaclínicacomdescriçãodaháquantotempoapresentadiagnósticodeglaucoma,históriapatológicapregressa,medicamentosemuso,hábitosdevida,presençadehistóriafamiliar,examefísicocompleto);2.Descreverseapresentadiminuiçãodeacuidadevisual;3. Medidadeacuidadevisual emcadaolho, informandoseamesmafoi realizadacomousemalentecorretiva(sedisponível);4.Descreverotratamentorealizadoparaacondição.
+32
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+8.UveítesCondições clínicas que indicam a necessidade de encaminhamento para emergênciaoftalmológica:● Pacientescomsuspeitadetoxoplasmoseocularagudaoureativada.
+Condiçõesclínicasqueindicamanecessidadedeencaminhamentoparaoftalmologia:● Pacientes com toxoplasmose ocular que necessite acompanhamento ambulatorial,apósavaliação inicial comoftalmologistanaemergência.
+Conteúdodescritivomínimoqueoencaminhamentodeveter:1. Relatóriomédicoincluindosinaisesintomas(históriaclínicacomdescriçãodaháquantotempoapresentadiagnósticodeglaucoma,históriapatológicapregressa,medicamentosemuso,hábitosdevida,presençadehistóriafamiliar,examefísicocompleto);2.AnexaraorelatóriooresultadodesorologiaIgMeIgGparaToxoplasmose;3.Descreverminuciosamenteseopacienteapresentaimunossupressãoeacausadesta;4. Medidadeacuidadevisual emcadaolho, informandoseamesmafoi realizadacomousemalentecorretiva(sedisponível);5.Descreverotratamentorealizadoparaacondição.
+9.NeuroftalmologiaCondiçõesclínicasqueindicamanecessidadedeencaminhamentoparaoftalmologia:● Neuriteeneuropatiaópticaisquêmica;● Perdainexplicável docampovisual;● Perdatransitóriadavisão;● Visãodupla(diplopia);● Movimentosanormaisdosolhos;● Miasteniagravis;● Alteraçõesdotamanhodapupila(anisocoria);● Anormalidadesdaspálpebras(ptosepalpebral);● Doenças no cérebro que afetam a visão (como esclerose múltipla, hipertensãointracraniana,pseudotumorcerebral,aneurismas,tumores,infecções,entreoutros).
+Conteúdodescritivomínimoqueoencaminhamentodeveter:1. Relatóriomédicoincluindosinaisesintomas(históriaclínicacomdescriçãodotempodeapresentaçãoclínica, históriapatológicapregressa, medicamentosemuso,hábitosdevida,presençadehistóriafamiliar,examefísicocompleto);2. Descrever o laudo de exames já realizados (com data do exame): teste de acuidadevisual,refração,tonometria;3.Descreverminuciosamenteseopacienteapresentaimunossupressãoeacausadesta;4.Descreverotratamentorealizadoparaacondição.
+33
+
+GOVERNODOESTADODERONDÔNIASECRETARIADOESTADODASAÚDECOORDENADORIADEREGULAÇÃOASSISTENCIAL
+ReferênciasBibliográficas:
+1. ALVES, M. R. et al. Estrabismo. 3. ed. Rio de Janeiro: Cultura Médica: GuanabaraKoogan,2013.(Série OftalmologiaBrasileira).
+2. ALVES, M. R. et al. Óptica, refração e visão subnormal. 3. ed. Rio de Janeiro: CulturaMédica: GuanabaraKoogan,2013.(SérieOftalmologiaBrasileira).
+3. ALVES, M.R.;MOREIRA,C.A.Semiologiabásicaemoftalmologia.3.ed.RiodeJaneiro:Cultura Médica:GuanabaraKoogan,2013.(SérieOftalmologiaBrasileira).
+4. AMERICAN ACADEMY OF OPHTHALMOLOGY. Preferred Practice Pattern Guidelines:Age-Related Macular Degeneration. San Francisco, CA: American Academy ofOphthalmology,2015.
+5. AMERICAN ACADEMY OF OPHTHALMOLOGY. Preferred Practice Pattern Guidelines:Diabetic Retinopathy.SanFrancisco,CA:AmericanAcademyofOphthalmology,2016.
+6. AMERICAN DIABETES ASSOCIATION. Standards of medical care in diabetes - 2016.DiabetesCare,New York,v.30,Suppl.1,p.S1-S112.
+7. BRASIL. Ministério da Saúde. Portaria nº 2.600, de 21 de outubro de 2009. Aprova oRegulamento Técnico do Sistema Nacional de Transplantes. Diário Oficial da União,Brasília,DF,21deoutubrode 2009,Seção1.
+8. BRASIL. MinistériodaSaúde. SAS/MSnº 1.279, de19denovembrode2013. ProtocoloClínicoe DiretrizesTerapêuticas:Glaucoma.Brasília,DF:MinistériodaSaúde,2013.
+9. BRASIL.MinistériodaSaúde.Portarianº1.559,de1ºdeagostode2008. InstituiaPolíticaNacional deRegulaçãodoSistemaÚnicodeSaúde-SUS.
+10. DUNCAN, B. B. et al. Medicina Ambulatorial: condutas de atenção primáriabaseadasemevidências.4.ed.PortoAlegre:Artmed,2013.
+11. EHLERS, J. P.; SHAH, C. P. Manual de doenças oculares do Wills Eye Hospital:diagnósticoe tratamentonoconsultórioenaemergência.5.ed.PortoAlegre:ArtMed,2009.
+12. JACOBS, D. S.; TROBE, J.; PARK, L. Cataract in adults. Waltham(MA): UpToDate,2016.Disponível em: <http://www.uptodate.com/contents/cataract-in-adults>.
+34

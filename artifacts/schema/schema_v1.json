@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/sisreg-oph-v1.schema.json",
+  "title": "SISREG Ophthalmology Regulation Dataset - V1",
+  "type": "object",
+  "required": [
+    "id",
+    "locale",
+    "context",
+    "input",
+    "targets",
+    "extracted",
+    "rules_eval",
+    "labels",
+    "gold"
+  ],
+  "properties": {
+    "id": { "type": "string", "minLength": 3 },
+    "locale": { "type": "string", "enum": ["pt-BR"] },
+
+    "context": {
+      "type": "object",
+      "required": ["system", "country"],
+      "properties": {
+        "system": { "type": "string", "enum": ["SISREG"] },
+        "country": { "type": "string", "enum": ["BR"] },
+        "municipality_hint": { "type": "string" },
+        "care_level": { "type": "string", "enum": ["APS", "AMB", "HOSP", "OUTRO"] }
+      },
+      "additionalProperties": true
+    },
+
+    "input": {
+      "type": "object",
+      "required": ["texto_solicitacao"],
+      "properties": {
+        "texto_solicitacao": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": false
+    },
+
+    "targets": {
+      "type": "object",
+      "required": ["target_queue"],
+      "properties": {
+        "target_queue": {
+          "type": "string",
+          "enum": ["CATARATA", "GLAUCOMA", "RETINA_DM", "DMRI", "PEDIATRIA"]
+        },
+        "priority_hint": {
+          "type": "string",
+          "enum": ["rotina", "preferencial", "urgente"]
+        }
+      },
+      "additionalProperties": true
+    },
+
+    "extracted": {
+      "type": "object",
+      "required": [
+        "lateralidade",
+        "tempo_evolucao",
+        "acuidade_visual",
+        "pio_mmHg",
+        "fundoscopia",
+        "diabetes_status",
+        "teste_olhinho_reflexo_vermelho"
+      ],
+      "properties": {
+        "lateralidade": { "type": ["string", "null"], "enum": ["OD", "OE", "AO", null] },
+        "tempo_evolucao": { "type": ["string", "null"] },
+
+        "acuidade_visual": {
+          "type": "object",
+          "required": ["od", "oe", "tipo", "com_correcao"],
+          "properties": {
+            "od": { "type": ["string", "null"] },
+            "oe": { "type": ["string", "null"] },
+            "tipo": { "type": ["string", "null"], "enum": ["snellen", "decimal", "outro", null] },
+            "com_correcao": { "type": ["boolean", "null"] }
+          },
+          "additionalProperties": true
+        },
+
+        "refracao_mencao": { "type": ["boolean", "null"] },
+        "refratariedade_nao_melhora_com_oculos": { "type": ["boolean", "null"] },
+        "impacto_funcional": { "type": "array", "items": { "type": "string" } },
+
+        "pio_mmHg": {
+          "type": "object",
+          "required": ["od", "oe"],
+          "properties": {
+            "od": { "type": ["number", "null"], "minimum": 0 },
+            "oe": { "type": ["number", "null"], "minimum": 0 }
+          },
+          "additionalProperties": false
+        },
+
+        "fundoscopia": {
+          "type": "object",
+          "required": ["mencao", "achados"],
+          "properties": {
+            "mencao": { "type": ["boolean", "null"] },
+            "achados": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": ["exsudatos", "hemorragias", "escavacao", "assimetria", "outro"]
+              }
+            }
+          },
+          "additionalProperties": true
+        },
+
+        "diabetes_status": {
+          "type": "object",
+          "required": ["mencao", "tempo_doenca", "hba1c", "insulina"],
+          "properties": {
+            "mencao": { "type": ["boolean", "null"] },
+            "tempo_doenca": { "type": ["string", "null"] },
+            "hba1c": { "type": ["string", "null"] },
+            "insulina": { "type": ["boolean", "null"] }
+          },
+          "additionalProperties": true
+        },
+
+        "metamorfopsia": { "type": ["boolean", "null"] },
+        "teste_olhinho_reflexo_vermelho": {
+          "type": ["string", "null"],
+          "enum": ["alterado", "ausente", "duvidoso", "normal", null]
+        }
+      },
+      "additionalProperties": true
+    },
+
+    "rules_eval": {
+      "type": "object",
+      "required": [
+        "min_length_ok",
+        "has_av",
+        "has_lateralidade",
+        "has_tempo",
+        "requires_pio",
+        "has_pio",
+        "requires_fundoscopia",
+        "has_fundoscopia",
+        "requires_teste_olhinho",
+        "has_teste_olhinho"
+      ],
+      "properties": {
+        "min_length_ok": { "type": "boolean" },
+        "has_av": { "type": "boolean" },
+        "has_lateralidade": { "type": "boolean" },
+        "has_tempo": { "type": "boolean" },
+        "requires_pio": { "type": "boolean" },
+        "has_pio": { "type": "boolean" },
+        "requires_fundoscopia": { "type": "boolean" },
+        "has_fundoscopia": { "type": "boolean" },
+        "requires_teste_olhinho": { "type": "boolean" },
+        "has_teste_olhinho": { "type": "boolean" }
+      },
+      "additionalProperties": true
+    },
+
+    "labels": {
+      "type": "object",
+      "required": ["missing_fields", "completeness", "regulatory_action", "devolucao_motivo_texto"],
+      "properties": {
+        "missing_fields": { "type": "array", "items": { "type": "string" } },
+        "completeness": {
+          "type": "object",
+          "required": ["present", "required", "ratio"],
+          "properties": {
+            "present": { "type": "integer", "minimum": 0 },
+            "required": { "type": "integer", "minimum": 0 },
+            "ratio": { "type": "number", "minimum": 0, "maximum": 1 }
+          },
+          "additionalProperties": false
+        },
+        "regulatory_action": { "type": "string", "enum": ["APROVAR", "DEVOLVER_PENDENCIA"] },
+        "devolucao_motivo_texto": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+
+    "gold": {
+      "type": "object",
+      "required": ["rewrite_justificativa", "feedback_para_solicitante"],
+      "properties": {
+        "rewrite_justificativa": { "type": "string" },
+        "feedback_para_solicitante": { "type": "array", "items": { "type": "string" } }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

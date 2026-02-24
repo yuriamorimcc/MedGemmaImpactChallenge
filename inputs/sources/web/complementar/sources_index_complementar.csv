@@ -1,0 +1,6 @@
+id,label,url,status,error,pdf_path,text_path,pages,title
+COMP_01,Protocolo para o Regulador (RJ),https://subpav.org/SAP/protocolos/arquivos/GUIAS_REFERENCIA/sisreg_%E2%80%93_protocolo_para_o_regulador.pdf,ok,,inputs/sources/web/complementar/COMP_01.pdf,inputs/sources/web/complementar/COMP_01.txt,40,20552_NICE hypertension QRG CG127_HI-RES.pdf
+COMP_02,Manual SISREG Regulador Ambulatorial (SC),https://www.saude.sc.gov.br/edocman/areas-de-atuacao/regulacao-sur/manuais/manual%20sisreg_regulador_ambulatorial-28-06.pdf,ok,,inputs/sources/web/complementar/COMP_02.pdf,inputs/sources/web/complementar/COMP_02.txt,51,Manual de Utilização do Sistema eSUS
+COMP_03,Relatório Auditoria Regulação Ambulatorial (TCM-Rio),https://www.tcmrio.tc.br/Noticias/13211/40_4270_2017_REL_AUD_REGULACAO_AMBULATORIAL.pdf,ok,,inputs/sources/web/complementar/COMP_03.pdf,inputs/sources/web/complementar/COMP_03.txt,48,sms
+COMP_04,Notas Técnicas e T-Protocolos Regulação (PB),https://telessaude.ses.pb.gov.br/wp-content/uploads/2024/07/Notas-Tecnicas-e-T-Protocolos-Regulacao.pdf,ok,,inputs/sources/web/complementar/COMP_04.pdf,inputs/sources/web/complementar/COMP_04.txt,46,NT Protocolos 
+COMP_05,Artigo Physis sobre SISREG,https://www.scielo.br/j/physis/a/kTnZZdQNYXqQWcjHr4B5Snh/?format=pdf&lang=pt,error,Stream has ended unexpectedly,inputs/sources/web/complementar/COMP_05.pdf,,0,

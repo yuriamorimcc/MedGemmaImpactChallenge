@@ -1,0 +1,84 @@
+*** a/backend/app/engine.py
+--- b/backend/app/engine.py
+***************
+*** 1,20 ****
+--- 1,34 ----
++ import time
++ 
++ # V2 additions (LLM optional)
++ from backend.app.llm_repair import repair_llm_extraction_with_meta
++ from backend.app.llm_client import llm_extract, llm_rewrite
++ 
+***************
+*** def analyze_text(*, text: str, queue: str, checklist_path: str | Path) -> AnalyzeResult:
+      cfg = load_checklist(checklist_path)
+
+      q = (queue or "").strip().upper()
+      universal_required = (cfg.get("universal", {}) or {}).get("required_fields", []) or []
+      queue_required = (cfg.get("queues", {}) or {}).get(q, {}).get("required_fields", []) or []
+
+      required_fields = list(dict.fromkeys([*universal_required, *queue_required]))
+--- def analyze_text(*, text: str, queue: str, checklist_path: str | Path) -> AnalyzeResult:
+      cfg = load_checklist(checklist_path)
+
+      q = (queue or "").strip().upper()
++
++     # ---- V2: LLM extraction (optional) + repair pass ----
++     llm_start = time.time()
++     raw_llm_text, llm_meta = llm_extract(text=text, queue=q)
++     if raw_llm_text:
++         llm_extracted, repair_metadata = repair_llm_extraction_with_meta(raw_llm_text)
++     else:
++         llm_extracted, repair_metadata = repair_llm_extraction_with_meta("")
++     llm_runtime_metadata = {
++         **(llm_meta or {}),
++         "latency_ms": int((time.time() - llm_start) * 1000),
++     }
+
+      universal_required = (cfg.get("universal", {}) or {}).get("required_fields", []) or []
+      queue_required = (cfg.get("queues", {}) or {}).get(q, {}).get("required_fields", []) or []
+
+      required_fields = list(dict.fromkeys([*universal_required, *queue_required]))
+***************
+*** def rewrite_text(*, text: str, queue: str, checklist_path: str | Path) -> RewriteResult:
+      analysis = analyze_text(text=text, queue=queue, checklist_path=checklist_path)
+      suggestions = _suggestions_for_queue(queue)
+      missing_lines = [suggestions.get(fid, f"{fid}: <preencher>") for fid in analysis.missing_fields]
+
+      rewritten = (
+          text.strip()
+          + "\n\n---\n"
+          + "COMPLEMENTO (campos obrigatórios):\n"
+          + "\n".join(f"- {line}" for line in missing_lines)
+      ).strip()
+--- def rewrite_text(*, text: str, queue: str, checklist_path: str | Path) -> RewriteResult:
+      analysis = analyze_text(text=text, queue=queue, checklist_path=checklist_path)
+      suggestions = _suggestions_for_queue(queue)
+      missing_lines = [suggestions.get(fid, f"{fid}: <preencher>") for fid in analysis.missing_fields]
++
++     # ---- V2: LLM rewrite (optional) + fallback to template ----
++     rewrite_mode_used = "template"
++     fallback_reason = None
++     llm_rewrite_meta = {}
++     llm_start = time.time()
++     llm_text, llm_rewrite_meta = llm_rewrite(
++         text=text,
++         queue=(queue or "").strip().upper(),
++         missing_fields=list(analysis.missing_fields),
++     )
++     if llm_text and isinstance(llm_text, str) and llm_text.strip():
++         rewritten = llm_text.strip()
++         rewrite_mode_used = "llm"
++     else:
++         fallback_reason = (llm_rewrite_meta or {}).get("error") or "no_compute"
++         rewritten = (
++             text.strip()
++             + "\n\n---\n"
++             + "COMPLEMENTO (campos obrigatórios):\n"
++             + "\n".join(f"- {line}" for line in missing_lines)
++         ).strip()
++
++     llm_rewrite_runtime = {
++         **(llm_rewrite_meta or {}),
++         "latency_ms": int((time.time() - llm_start) * 1000),
++     }

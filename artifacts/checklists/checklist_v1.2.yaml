@@ -1,0 +1,92 @@
+version: "1.2"
+name: "sisreg_oph_checklist_v1_2"
+
+# Regras refatoradas para evitar vazamento entre filas.
+
+detection:
+  age_patterns:
+    - "(?i)\\b(\\d{1,3})\\s*anos?\\b"
+    - "(?i)\\b(\\d{1,2})\\s*mes(es)?\\b"
+    - "(?i)\\b(\\d{1,3})a\\b"
+
+  visual_acuity_patterns:
+    snellen:
+      - "(?i)\\b\\d{1,2}\\s*/\\s*\\d{2,3}\\b"
+    decimal:
+      - "(?i)\\b0[\\.,]\\d+\\b"
+
+  time_patterns:
+    - "(?i)\\bh[áa]\\s*\\d+\\s*(dias?|semanas?|mes(es)?|anos?)\\b"
+    - "(?i)\\bin[ií]cio\\s*(s[úu]bito|agudo)\\b"
+
+  laterality_tokens:
+    - "OD"
+    - "OE"
+    - "AO"
+    - "olho direito"
+    - "olho esquerdo"
+    - "bilateral"
+    - "ambos os olhos"
+
+  pio_patterns:
+    - "(?i)\\bPIO\\b[^\\d]{0,20}(\\d{1,2})\\s*mmhg\\b"
+    - "(?i)\\bpress[aã]o\\b[^\\d]{0,20}(\\d{1,2})\\s*mmhg\\b"
+
+  fundoscopy_tokens:
+    - "fundoscopia"
+    - "fundo de olho"
+    - "mapeamento"
+    - "retinografia"
+    - "biomicroscopia"
+
+  red_reflex_tokens:
+    - "teste do olhinho"
+    - "reflexo vermelho"
+
+  diagnostic_hypothesis_tokens:
+    - "suspeita"
+    - "hipótese"
+    - "hipotese"
+    - "dx"
+    - "diagnóstico"
+    - "diagnostico"
+    - "catarata"
+    - "glaucoma"
+    - "retinopatia"
+    - "dmri"
+    - "retina"
+
+# Obrigatórios universais reais
+universal:
+  required_fields:
+    - idade
+    - hipotese_diagnostica
+    - tempo_evolucao
+    - justificativa
+
+queues:
+  GLAUCOMA:
+    required_fields:
+      - pio_mmHg
+      - acuidade_visual
+      - lateralidade
+
+  CATARATA:
+    required_fields:
+      - acuidade_visual
+      - lateralidade
+
+  RETINA_DM:
+    required_fields:
+      - acuidade_visual
+      - fundoscopia_descricao
+
+  PEDIATRIA:
+    required_fields:
+      - idade
+      - teste_olhinho_reflexo_vermelho
+
+  DMRI:
+    required_fields:
+      - acuidade_visual
+      - lateralidade

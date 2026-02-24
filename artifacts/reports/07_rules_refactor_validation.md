@@ -1,0 +1,456 @@
+# 07_rules_refactor_validation
+
+Rules/checklist refactor aplicado: v1.2
+- Checklist: `artifacts/checklists/checklist_v1.2.yaml`
+- Engine: `scripts/rules_engine_v1_2.py`
+
+## Dataset: baseline
+- arquivo: `artifacts/datasets/dataset_v1_1.jsonl`
+- registros: 300
+- labels alterados: 181
+- vazamento pediátrico em filas adultas: 0
+- pio_mmHg fora de GLAUCOMA: 0
+
+### Registros afetados (id | queue | action old->new)
+- oph_v1_000002 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000005 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000006 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000008 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000010 | DMRI | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000011 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000013 | RETINA_DM | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000016 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000018 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000021 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000023 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000025 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000028 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000029 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000032 | GLAUCOMA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000035 | RETINA_DM | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000039 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000041 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000042 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000044 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000045 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000048 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000049 | PEDIATRIA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000050 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000052 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000055 | PEDIATRIA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000056 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000057 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000058 | DMRI | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000059 | PEDIATRIA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000061 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000065 | RETINA_DM | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000067 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000068 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000069 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000071 | RETINA_DM | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000072 | RETINA_DM | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000073 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000074 | DMRI | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000077 | DMRI | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000079 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000080 | DMRI | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000082 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000083 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000084 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000087 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000090 | PEDIATRIA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000091 | PEDIATRIA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000093 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000094 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000095 | RETINA_DM | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000096 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000097 | RETINA_DM | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000100 | DMRI | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000101 | PEDIATRIA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000102 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000105 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000107 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000110 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000111 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000112 | DMRI | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000113 | DMRI | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000115 | PEDIATRIA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000116 | PEDIATRIA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000117 | RETINA_DM | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000118 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000120 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000121 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000122 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000123 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000124 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000127 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000128 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000129 | GLAUCOMA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000130 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000131 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000133 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000135 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000137 | RETINA_DM | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000138 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000139 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000140 | DMRI | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000141 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000143 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000144 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000145 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000146 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000149 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000151 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000152 | DMRI | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000153 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000157 | RETINA_DM | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000158 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000159 | RETINA_DM | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000161 | GLAUCOMA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000162 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000163 | RETINA_DM | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000164 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000167 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000168 | RETINA_DM | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000169 | PEDIATRIA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000171 | RETINA_DM | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000174 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000177 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000179 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000181 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000182 | RETINA_DM | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000183 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000186 | RETINA_DM | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000189 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000191 | PEDIATRIA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000192 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000194 | RETINA_DM | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000197 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000198 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000199 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000201 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000202 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000204 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000206 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000207 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000208 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000210 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000211 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000212 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000213 | PEDIATRIA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000215 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000216 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000217 | GLAUCOMA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000218 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000221 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000223 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000224 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000225 | PEDIATRIA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000227 | PEDIATRIA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000228 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000232 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000234 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000236 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000237 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000238 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000240 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000241 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000244 | DMRI | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000245 | RETINA_DM | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000246 | RETINA_DM | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000248 | RETINA_DM | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000250 | DMRI | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000251 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000252 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000254 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000255 | PEDIATRIA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000256 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000257 | GLAUCOMA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000258 | DMRI | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000259 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000260 | PEDIATRIA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000262 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000263 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000264 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000268 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000269 | RETINA_DM | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000272 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000273 | PEDIATRIA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000274 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000275 | PEDIATRIA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000278 | RETINA_DM | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000279 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000283 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000284 | RETINA_DM | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000285 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000286 | PEDIATRIA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000287 | GLAUCOMA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000288 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000290 | RETINA_DM | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000291 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000294 | PEDIATRIA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000295 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_000296 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000297 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_000300 | PEDIATRIA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+
+### Diff missing_fields (old -> new)
+- oph_v1_000002: ['refraction_mentioned', 'refractoriness_no_improvement'] -> []
+- oph_v1_000005: ['refractoriness_no_improvement', 'functional_impact'] -> []
+- oph_v1_000006: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000008: ['acuidade_visual', 'lateralidade', 'pio_mmHg', 'teste_olhinho_reflexo_vermelho'] -> ['pio_mmHg', 'acuidade_visual', 'lateralidade']
+- oph_v1_000010: ['lateralidade', 'tempo_evolucao', 'fundoscopia'] -> ['tempo_evolucao', 'lateralidade']
+- oph_v1_000011: ['lateralidade', 'refractoriness_no_improvement'] -> ['lateralidade']
+- oph_v1_000013: ['lateralidade', 'fundoscopia'] -> ['fundoscopia_descricao']
+- oph_v1_000016: ['lateralidade', 'refractoriness_no_improvement'] -> ['lateralidade']
+- oph_v1_000018: ['lateralidade', 'refractoriness_no_improvement'] -> ['lateralidade']
+- oph_v1_000021: ['lateralidade', 'refractoriness_no_improvement'] -> ['lateralidade']
+- oph_v1_000023: ['refraction_mentioned', 'refractoriness_no_improvement'] -> []
+- oph_v1_000025: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000028: ['acuidade_visual', 'teste_olhinho_reflexo_vermelho'] -> ['acuidade_visual']
+- oph_v1_000029: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000032: ['lateralidade'] -> []
+- oph_v1_000035: ['lateralidade'] -> []
+- oph_v1_000039: ['teste_olhinho_reflexo_vermelho', 'refraction_mentioned', 'refractoriness_no_improvement'] -> []
+- oph_v1_000041: ['acuidade_visual', 'lateralidade', 'pio_mmHg', 'current_therapy'] -> ['pio_mmHg', 'acuidade_visual', 'lateralidade']
+- oph_v1_000042: ['teste_olhinho_reflexo_vermelho', 'refractoriness_no_improvement', 'functional_impact'] -> []
+- oph_v1_000044: ['refractoriness_no_improvement', 'functional_impact'] -> []
+- oph_v1_000045: ['teste_olhinho_reflexo_vermelho', 'refractoriness_no_improvement', 'functional_impact'] -> []
+- oph_v1_000048: ['teste_olhinho_reflexo_vermelho', 'refractoriness_no_improvement', 'functional_impact'] -> []
+- oph_v1_000049: ['acuidade_visual', 'lateralidade', 'tempo_evolucao'] -> ['idade', 'hipotese_diagnostica', 'tempo_evolucao']
+- oph_v1_000050: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000052: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000055: ['acuidade_visual', 'lateralidade', 'tempo_evolucao', 'teste_olhinho_reflexo_vermelho'] -> ['hipotese_diagnostica', 'tempo_evolucao', 'teste_olhinho_reflexo_vermelho']
+- oph_v1_000056: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000057: ['lateralidade', 'refractoriness_no_improvement'] -> ['lateralidade']
+- oph_v1_000058: ['fundoscopia'] -> []
+- oph_v1_000059: ['acuidade_visual', 'tempo_evolucao'] -> ['hipotese_diagnostica', 'tempo_evolucao']
+- oph_v1_000061: ['teste_olhinho_reflexo_vermelho', 'refraction_mentioned', 'refractoriness_no_improvement'] -> []
+- oph_v1_000065: ['lateralidade', 'fundoscopia'] -> ['fundoscopia_descricao']
+- oph_v1_000067: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000068: ['acuidade_visual', 'lateralidade', 'pio_mmHg', 'current_therapy'] -> ['pio_mmHg', 'acuidade_visual', 'lateralidade']
+- oph_v1_000069: ['acuidade_visual', 'current_therapy'] -> ['acuidade_visual']
+- oph_v1_000071: ['acuidade_visual', 'lateralidade'] -> ['acuidade_visual']
+- oph_v1_000072: ['fundoscopia'] -> ['fundoscopia_descricao']
+- oph_v1_000073: ['acuidade_visual', 'lateralidade', 'pio_mmHg', 'fundoscopia'] -> ['pio_mmHg', 'acuidade_visual', 'lateralidade']
+- oph_v1_000074: ['acuidade_visual', 'lateralidade', 'tempo_evolucao', 'fundoscopia'] -> ['tempo_evolucao', 'acuidade_visual', 'lateralidade']
+- oph_v1_000077: ['lateralidade', 'tempo_evolucao', 'fundoscopia'] -> ['tempo_evolucao', 'lateralidade']
+- oph_v1_000079: ['lateralidade', 'current_therapy'] -> ['lateralidade']
+- oph_v1_000080: ['acuidade_visual', 'lateralidade', 'tempo_evolucao', 'fundoscopia'] -> ['tempo_evolucao', 'acuidade_visual', 'lateralidade']
+- oph_v1_000082: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000083: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000084: ['acuidade_visual', 'lateralidade', 'pio_mmHg', 'fundoscopia'] -> ['pio_mmHg', 'acuidade_visual', 'lateralidade']
+- oph_v1_000087: ['tempo_evolucao', 'refractoriness_no_improvement'] -> ['tempo_evolucao']
+- oph_v1_000090: ['acuidade_visual', 'lateralidade', 'tempo_evolucao'] -> ['hipotese_diagnostica', 'tempo_evolucao']
+- oph_v1_000091: ['acuidade_visual', 'lateralidade', 'tempo_evolucao', 'teste_olhinho_reflexo_vermelho'] -> ['idade', 'hipotese_diagnostica', 'tempo_evolucao', 'teste_olhinho_reflexo_vermelho']
+- oph_v1_000093: ['acuidade_visual', 'lateralidade', 'teste_olhinho_reflexo_vermelho', 'refractoriness_no_improvement'] -> ['acuidade_visual', 'lateralidade']
+- oph_v1_000094: ['acuidade_visual', 'lateralidade', 'teste_olhinho_reflexo_vermelho'] -> ['acuidade_visual']
+- oph_v1_000095: ['lateralidade'] -> []
+- oph_v1_000096: ['acuidade_visual', 'lateralidade'] -> ['acuidade_visual']
+- oph_v1_000097: ['fundoscopia'] -> ['fundoscopia_descricao']
+- oph_v1_000100: ['fundoscopia'] -> []
+- oph_v1_000101: ['acuidade_visual', 'tempo_evolucao'] -> ['hipotese_diagnostica', 'tempo_evolucao']
+- oph_v1_000102: ['acuidade_visual', 'lateralidade', 'pio_mmHg', 'fundoscopia', 'current_therapy'] -> ['pio_mmHg', 'acuidade_visual', 'lateralidade']
+- oph_v1_000105: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000107: ['teste_olhinho_reflexo_vermelho', 'refraction_mentioned', 'refractoriness_no_improvement'] -> []
+- oph_v1_000110: ['tempo_evolucao', 'refractoriness_no_improvement'] -> ['tempo_evolucao']
+- oph_v1_000111: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000112: ['fundoscopia'] -> []
+- oph_v1_000113: ['fundoscopia'] -> []
+- oph_v1_000115: ['acuidade_visual', 'lateralidade', 'tempo_evolucao'] -> ['hipotese_diagnostica', 'tempo_evolucao']
+- oph_v1_000116: ['acuidade_visual', 'lateralidade', 'tempo_evolucao', 'teste_olhinho_reflexo_vermelho'] -> ['hipotese_diagnostica', 'tempo_evolucao', 'teste_olhinho_reflexo_vermelho']
+- oph_v1_000117: ['acuidade_visual', 'lateralidade'] -> ['acuidade_visual']
+- oph_v1_000118: ['acuidade_visual', 'lateralidade', 'pio_mmHg', 'fundoscopia'] -> ['pio_mmHg', 'acuidade_visual', 'lateralidade']
+- oph_v1_000120: ['tempo_evolucao', 'refractoriness_no_improvement'] -> ['tempo_evolucao']
+- oph_v1_000121: ['acuidade_visual', 'lateralidade', 'pio_mmHg', 'teste_olhinho_reflexo_vermelho'] -> ['pio_mmHg', 'acuidade_visual', 'lateralidade']
+- oph_v1_000122: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000123: ['acuidade_visual', 'lateralidade', 'teste_olhinho_reflexo_vermelho'] -> ['acuidade_visual']
+- oph_v1_000124: ['lateralidade', 'teste_olhinho_reflexo_vermelho', 'refractoriness_no_improvement'] -> ['lateralidade']
+- oph_v1_000127: ['refraction_mentioned', 'refractoriness_no_improvement'] -> []
+- oph_v1_000128: ['acuidade_visual', 'lateralidade', 'refractoriness_no_improvement'] -> ['acuidade_visual', 'lateralidade']
+- oph_v1_000129: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000130: ['tempo_evolucao', 'refractoriness_no_improvement'] -> ['tempo_evolucao']
+- oph_v1_000131: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000133: ['lateralidade', 'refractoriness_no_improvement'] -> ['lateralidade']
+- oph_v1_000135: ['tempo_evolucao', 'refractoriness_no_improvement'] -> ['tempo_evolucao']
+- oph_v1_000137: ['lateralidade'] -> []
+- oph_v1_000138: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000139: ['acuidade_visual', 'lateralidade', 'teste_olhinho_reflexo_vermelho', 'refractoriness_no_improvement'] -> ['acuidade_visual', 'lateralidade']
+- oph_v1_000140: ['lateralidade', 'tempo_evolucao', 'fundoscopia'] -> ['tempo_evolucao', 'lateralidade']
+- oph_v1_000141: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000143: ['acuidade_visual', 'lateralidade', 'refractoriness_no_improvement'] -> ['acuidade_visual', 'lateralidade']
+- oph_v1_000144: ['refraction_mentioned', 'refractoriness_no_improvement'] -> []
+- oph_v1_000145: ['acuidade_visual', 'lateralidade'] -> ['acuidade_visual']
+- oph_v1_000146: ['acuidade_visual', 'fundoscopia'] -> ['acuidade_visual']
+- oph_v1_000149: ['tempo_evolucao', 'refractoriness_no_improvement'] -> ['tempo_evolucao']
+- oph_v1_000151: ['lateralidade', 'teste_olhinho_reflexo_vermelho', 'refractoriness_no_improvement'] -> ['lateralidade']
+- oph_v1_000152: ['fundoscopia'] -> []
+- oph_v1_000153: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000157: ['fundoscopia'] -> ['fundoscopia_descricao']
+- oph_v1_000158: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000159: ['lateralidade', 'fundoscopia'] -> ['fundoscopia_descricao']
+- oph_v1_000161: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000162: ['refraction_mentioned', 'refractoriness_no_improvement'] -> []
+- oph_v1_000163: ['lateralidade'] -> []
+- oph_v1_000164: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000167: ['refractoriness_no_improvement', 'functional_impact'] -> []
+- oph_v1_000168: ['acuidade_visual', 'lateralidade'] -> ['acuidade_visual']
+- oph_v1_000169: ['acuidade_visual', 'tempo_evolucao'] -> ['hipotese_diagnostica', 'tempo_evolucao']
+- oph_v1_000171: ['fundoscopia'] -> ['fundoscopia_descricao']
+- oph_v1_000174: ['acuidade_visual', 'lateralidade', 'refractoriness_no_improvement'] -> ['acuidade_visual', 'lateralidade']
+- oph_v1_000177: ['acuidade_visual', 'lateralidade', 'teste_olhinho_reflexo_vermelho', 'refractoriness_no_improvement'] -> ['acuidade_visual', 'lateralidade']
+- oph_v1_000179: ['refractoriness_no_improvement', 'functional_impact'] -> []
+- oph_v1_000181: ['acuidade_visual', 'current_therapy'] -> ['acuidade_visual']
+- oph_v1_000182: ['lateralidade'] -> []
+- oph_v1_000183: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000186: ['acuidade_visual', 'lateralidade'] -> ['acuidade_visual']
+- oph_v1_000189: ['refractoriness_no_improvement', 'functional_impact'] -> []
+- oph_v1_000191: ['acuidade_visual', 'lateralidade', 'tempo_evolucao', 'teste_olhinho_reflexo_vermelho'] -> ['hipotese_diagnostica', 'tempo_evolucao', 'teste_olhinho_reflexo_vermelho']
+- oph_v1_000192: ['acuidade_visual', 'lateralidade', 'refractoriness_no_improvement'] -> ['acuidade_visual', 'lateralidade']
+- oph_v1_000194: ['lateralidade'] -> []
+- oph_v1_000197: ['teste_olhinho_reflexo_vermelho', 'refraction_mentioned', 'refractoriness_no_improvement'] -> []
+- oph_v1_000198: ['acuidade_visual', 'lateralidade', 'pio_mmHg', 'teste_olhinho_reflexo_vermelho'] -> ['pio_mmHg', 'acuidade_visual', 'lateralidade']
+- oph_v1_000199: ['acuidade_visual', 'lateralidade', 'teste_olhinho_reflexo_vermelho', 'refractoriness_no_improvement'] -> ['acuidade_visual', 'lateralidade']
+- oph_v1_000201: ['acuidade_visual', 'lateralidade', 'teste_olhinho_reflexo_vermelho', 'refractoriness_no_improvement'] -> ['acuidade_visual', 'lateralidade']
+- oph_v1_000202: ['acuidade_visual', 'lateralidade', 'refractoriness_no_improvement'] -> ['acuidade_visual', 'lateralidade']
+- oph_v1_000204: ['acuidade_visual', 'teste_olhinho_reflexo_vermelho'] -> ['acuidade_visual']
+- oph_v1_000206: ['acuidade_visual', 'lateralidade', 'pio_mmHg', 'current_therapy'] -> ['pio_mmHg', 'acuidade_visual', 'lateralidade']
+- oph_v1_000207: ['refractoriness_no_improvement', 'functional_impact'] -> []
+- oph_v1_000208: ['acuidade_visual', 'lateralidade', 'pio_mmHg', 'fundoscopia'] -> ['pio_mmHg', 'acuidade_visual', 'lateralidade']
+- oph_v1_000210: ['refractoriness_no_improvement', 'functional_impact'] -> []
+- oph_v1_000211: ['acuidade_visual', 'lateralidade', 'pio_mmHg', 'teste_olhinho_reflexo_vermelho'] -> ['pio_mmHg', 'acuidade_visual', 'lateralidade']
+- oph_v1_000212: ['acuidade_visual', 'lateralidade', 'pio_mmHg', 'current_therapy'] -> ['pio_mmHg', 'acuidade_visual', 'lateralidade']
+- oph_v1_000213: ['acuidade_visual', 'tempo_evolucao'] -> ['hipotese_diagnostica', 'tempo_evolucao']
+- oph_v1_000215: ['refractoriness_no_improvement', 'functional_impact'] -> []
+- oph_v1_000216: ['teste_olhinho_reflexo_vermelho', 'refraction_mentioned', 'refractoriness_no_improvement'] -> []
+- oph_v1_000217: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000218: ['acuidade_visual', 'lateralidade', 'pio_mmHg', 'teste_olhinho_reflexo_vermelho', 'current_therapy'] -> ['pio_mmHg', 'acuidade_visual', 'lateralidade']
+- oph_v1_000221: ['tempo_evolucao', 'refractoriness_no_improvement'] -> ['tempo_evolucao']
+- oph_v1_000223: ['lateralidade', 'refractoriness_no_improvement'] -> ['lateralidade']
+- oph_v1_000224: ['refractoriness_no_improvement', 'functional_impact'] -> []
+- oph_v1_000225: ['acuidade_visual', 'lateralidade', 'tempo_evolucao'] -> ['idade', 'hipotese_diagnostica', 'tempo_evolucao']
+- oph_v1_000227: ['acuidade_visual', 'lateralidade', 'tempo_evolucao', 'teste_olhinho_reflexo_vermelho'] -> ['hipotese_diagnostica', 'tempo_evolucao', 'teste_olhinho_reflexo_vermelho']
+- oph_v1_000228: ['tempo_evolucao', 'refractoriness_no_improvement'] -> ['tempo_evolucao']
+- oph_v1_000232: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000234: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000236: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000237: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000238: ['lateralidade', 'refraction_mentioned', 'refractoriness_no_improvement'] -> ['lateralidade']
+- oph_v1_000240: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000241: ['lateralidade', 'pio_mmHg', 'teste_olhinho_reflexo_vermelho'] -> ['pio_mmHg', 'lateralidade']
+- oph_v1_000244: ['tempo_evolucao', 'fundoscopia', 'metamorphopsia_or_equivalent'] -> ['tempo_evolucao']
+- oph_v1_000245: ['lateralidade'] -> []
+- oph_v1_000246: ['lateralidade'] -> []
+- oph_v1_000248: ['lateralidade'] -> []
+- oph_v1_000250: ['lateralidade', 'tempo_evolucao', 'fundoscopia', 'metamorphopsia_or_equivalent'] -> ['tempo_evolucao', 'lateralidade']
+- oph_v1_000251: ['lateralidade', 'teste_olhinho_reflexo_vermelho', 'refractoriness_no_improvement'] -> ['lateralidade']
+- oph_v1_000252: ['refraction_mentioned', 'refractoriness_no_improvement'] -> []
+- oph_v1_000254: ['acuidade_visual', 'lateralidade', 'pio_mmHg', 'fundoscopia'] -> ['pio_mmHg', 'acuidade_visual', 'lateralidade']
+- oph_v1_000255: ['acuidade_visual', 'tempo_evolucao'] -> ['hipotese_diagnostica', 'tempo_evolucao']
+- oph_v1_000256: ['teste_olhinho_reflexo_vermelho', 'refraction_mentioned', 'refractoriness_no_improvement'] -> []
+- oph_v1_000257: ['current_therapy'] -> []
+- oph_v1_000258: ['fundoscopia'] -> []
+- oph_v1_000259: ['teste_olhinho_reflexo_vermelho', 'refraction_mentioned', 'refractoriness_no_improvement'] -> []
+- oph_v1_000260: ['acuidade_visual', 'tempo_evolucao'] -> ['hipotese_diagnostica', 'tempo_evolucao']
+- oph_v1_000262: ['acuidade_visual', 'lateralidade', 'refractoriness_no_improvement'] -> ['acuidade_visual', 'lateralidade']
+- oph_v1_000263: ['acuidade_visual', 'lateralidade', 'pio_mmHg', 'teste_olhinho_reflexo_vermelho'] -> ['pio_mmHg', 'acuidade_visual', 'lateralidade']
+- oph_v1_000264: ['tempo_evolucao', 'refractoriness_no_improvement'] -> ['tempo_evolucao']
+- oph_v1_000268: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000269: ['lateralidade', 'fundoscopia'] -> ['fundoscopia_descricao']
+- oph_v1_000272: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000273: ['acuidade_visual', 'lateralidade', 'tempo_evolucao', 'teste_olhinho_reflexo_vermelho'] -> ['idade', 'hipotese_diagnostica', 'tempo_evolucao', 'teste_olhinho_reflexo_vermelho']
+- oph_v1_000274: ['refraction_mentioned', 'refractoriness_no_improvement'] -> []
+- oph_v1_000275: ['acuidade_visual', 'lateralidade', 'tempo_evolucao', 'teste_olhinho_reflexo_vermelho'] -> ['hipotese_diagnostica', 'tempo_evolucao', 'teste_olhinho_reflexo_vermelho']
+- oph_v1_000278: ['lateralidade'] -> []
+- oph_v1_000279: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000283: ['tempo_evolucao', 'refractoriness_no_improvement'] -> ['tempo_evolucao']
+- oph_v1_000284: ['lateralidade', 'fundoscopia'] -> ['fundoscopia_descricao']
+- oph_v1_000285: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000286: ['acuidade_visual', 'tempo_evolucao'] -> ['hipotese_diagnostica', 'tempo_evolucao']
+- oph_v1_000287: ['lateralidade', 'teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000288: ['refractoriness_no_improvement', 'functional_impact'] -> []
+- oph_v1_000290: ['lateralidade'] -> []
+- oph_v1_000291: ['acuidade_visual', 'lateralidade', 'pio_mmHg', 'fundoscopia'] -> ['pio_mmHg', 'acuidade_visual', 'lateralidade']
+- oph_v1_000294: ['acuidade_visual', 'lateralidade', 'tempo_evolucao', 'teste_olhinho_reflexo_vermelho'] -> ['hipotese_diagnostica', 'tempo_evolucao', 'teste_olhinho_reflexo_vermelho']
+- oph_v1_000295: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_000296: ['acuidade_visual', 'teste_olhinho_reflexo_vermelho', 'fundoscopia'] -> ['acuidade_visual']
+- oph_v1_000297: ['acuidade_visual', 'lateralidade', 'tempo_evolucao', 'pio_mmHg', 'fundoscopia'] -> ['tempo_evolucao', 'pio_mmHg', 'acuidade_visual', 'lateralidade']
+- oph_v1_000300: ['acuidade_visual', 'tempo_evolucao'] -> ['hipotese_diagnostica', 'tempo_evolucao']
+
+## Dataset: edge
+- arquivo: `artifacts/datasets/dataset_v1_1_edge.jsonl`
+- registros: 30
+- labels alterados: 25
+- vazamento pediátrico em filas adultas: 0
+- pio_mmHg fora de GLAUCOMA: 0
+
+### Registros afetados (id | queue | action old->new)
+- oph_v1_1_edge_0002 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_1_edge_0003 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_1_edge_0004 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_1_edge_0005 | RETINA_DM | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_1_edge_0006 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_1_edge_0007 | RETINA_DM | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_1_edge_0008 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_1_edge_0009 | PEDIATRIA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_1_edge_0010 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_1_edge_0011 | RETINA_DM | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_1_edge_0013 | RETINA_DM | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_1_edge_0014 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_1_edge_0015 | RETINA_DM | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_1_edge_0016 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_1_edge_0017 | CATARATA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_1_edge_0018 | RETINA_DM | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_1_edge_0019 | RETINA_DM | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_1_edge_0020 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_1_edge_0021 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_1_edge_0022 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_1_edge_0023 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_1_edge_0024 | RETINA_DM | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_1_edge_0025 | RETINA_DM | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_1_edge_0027 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_1_edge_0030 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+
+### Diff missing_fields (old -> new)
+- oph_v1_1_edge_0002: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_1_edge_0003: ['teste_olhinho_reflexo_vermelho', 'refractoriness_no_improvement', 'functional_impact'] -> []
+- oph_v1_1_edge_0004: ['acuidade_visual', 'pio_mmHg'] -> ['hipotese_diagnostica', 'pio_mmHg', 'acuidade_visual']
+- oph_v1_1_edge_0005: ['lateralidade'] -> []
+- oph_v1_1_edge_0006: ['tempo_evolucao'] -> ['idade', 'hipotese_diagnostica']
+- oph_v1_1_edge_0007: ['acuidade_visual', 'lateralidade', 'tempo_evolucao', 'fundoscopia'] -> ['idade']
+- oph_v1_1_edge_0008: ['acuidade_visual', 'lateralidade', 'tempo_evolucao', 'current_therapy'] -> ['tempo_evolucao', 'acuidade_visual', 'lateralidade']
+- oph_v1_1_edge_0009: ['acuidade_visual', 'lateralidade', 'tempo_evolucao', 'teste_olhinho_reflexo_vermelho'] -> ['idade', 'hipotese_diagnostica', 'tempo_evolucao', 'teste_olhinho_reflexo_vermelho']
+- oph_v1_1_edge_0010: ['tempo_evolucao', 'refractoriness_no_improvement', 'functional_impact'] -> ['idade']
+- oph_v1_1_edge_0011: ['pio_mmHg', 'fundoscopia'] -> ['fundoscopia_descricao']
+- oph_v1_1_edge_0013: ['pio_mmHg'] -> []
+- oph_v1_1_edge_0014: ['pio_mmHg', 'teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_1_edge_0015: ['pio_mmHg'] -> []
+- oph_v1_1_edge_0016: ['acuidade_visual', 'lateralidade', 'tempo_evolucao'] -> ['acuidade_visual']
+- oph_v1_1_edge_0017: ['acuidade_visual', 'lateralidade', 'tempo_evolucao', 'refractoriness_no_improvement', 'functional_impact'] -> ['lateralidade']
+- oph_v1_1_edge_0018: ['acuidade_visual', 'lateralidade', 'tempo_evolucao', 'fundoscopia'] -> ['idade', 'tempo_evolucao', 'acuidade_visual', 'fundoscopia_descricao']
+- oph_v1_1_edge_0019: ['acuidade_visual', 'lateralidade', 'tempo_evolucao'] -> ['idade', 'tempo_evolucao', 'acuidade_visual']
+- oph_v1_1_edge_0020: ['acuidade_visual', 'lateralidade', 'tempo_evolucao', 'pio_mmHg', 'fundoscopia'] -> ['pio_mmHg', 'acuidade_visual', 'lateralidade']
+- oph_v1_1_edge_0021: ['tempo_evolucao'] -> []
+- oph_v1_1_edge_0022: ['tempo_evolucao', 'refractoriness_no_improvement', 'functional_impact'] -> []
+- oph_v1_1_edge_0023: ['tempo_evolucao', 'refractoriness_no_improvement', 'functional_impact'] -> []
+- oph_v1_1_edge_0024: ['lateralidade', 'fundoscopia'] -> []
+- oph_v1_1_edge_0025: ['fundoscopia'] -> []
+- oph_v1_1_edge_0027: ['refraction_mentioned', 'refractoriness_no_improvement'] -> []
+- oph_v1_1_edge_0030: ['refraction_mentioned', 'refractoriness_no_improvement'] -> []
+
+## Dataset: edge_plus3
+- arquivo: `artifacts/datasets/dataset_v1_1_edge_plus3.jsonl`
+- registros: 3
+- labels alterados: 3
+- vazamento pediátrico em filas adultas: 0
+- pio_mmHg fora de GLAUCOMA: 0
+
+### Registros afetados (id | queue | action old->new)
+- oph_v1_1_edge_plus3_0001 | GLAUCOMA | DEVOLVER_PENDENCIA -> DEVOLVER_PENDENCIA
+- oph_v1_1_edge_plus3_0002 | CATARATA | DEVOLVER_PENDENCIA -> APROVAR
+- oph_v1_1_edge_plus3_0003 | RETINA_DM | DEVOLVER_PENDENCIA -> APROVAR
+
+### Diff missing_fields (old -> new)
+- oph_v1_1_edge_plus3_0001: ['acuidade_visual', 'fundoscopia'] -> ['acuidade_visual']
+- oph_v1_1_edge_plus3_0002: ['teste_olhinho_reflexo_vermelho'] -> []
+- oph_v1_1_edge_plus3_0003: ['pio_mmHg'] -> []

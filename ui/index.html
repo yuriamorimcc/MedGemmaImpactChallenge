@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SISREGINA</title>
+    <link rel="icon" href="/ui/assets/sisregina.png" />
+    <link rel="stylesheet" href="/ui/styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="app-header__overlay"></div>
+      <div class="app-header__inner">
+        <div class="brand-lockup">
+          <img class="brand-lockup__mark" src="/ui/assets/sisregina.png" alt="SISREGINA" />
+          <div>
+            <div class="brand-lockup__name">SISREGINA</div>
+            <div class="brand-lockup__tagline" data-i18n="brand_tagline">Clinical Regulation Copilot</div>
+          </div>
+        </div>
+
+        <nav class="top-nav" aria-label="Primary navigation">
+          <button id="navIntroBtn" class="top-nav__btn" type="button" data-i18n="nav_intro">Intro</button>
+          <button id="navDemoBtn" class="top-nav__btn" type="button" data-i18n="nav_demo">Demo</button>
+          <button id="navRoadmapBtn" class="top-nav__btn" type="button" data-i18n="nav_roadmap">Roadmap</button>
+        </nav>
+
+        <div class="header-tools">
+          <div class="ai-mode-wrap">
+            <div class="ai-mode-line">
+              <span id="modeBadge" class="badge badge--neutral" data-i18n="ai_ready">AI ready</span>
+              <button
+                id="modeTooltip"
+                class="tooltip-btn"
+                type="button"
+                aria-label="AI mode information"
+                data-i18n-title="ai_tooltip_title"
+                title="AI Mode"
+                aria-expanded="false"
+                aria-controls="modePopover"
+              >
+                i
+              </button>
+              <div id="modePopover" class="ai-popover hidden" role="dialog" aria-modal="false" aria-label="AI mode details">
+                <div class="ai-popover__title" data-i18n="ai_tooltip_title">AI Mode</div>
+                <p class="ai-popover__text" data-i18n="ai_tooltip_p1">
+                  Uses MedGemma, a medical language model optimized to run locally on consumer devices.
+                </p>
+                <p class="ai-popover__text" data-i18n="ai_tooltip_p2">
+                  AI mode assists rewriting clinical justifications while preserving regulatory completeness.
+                </p>
+                <p class="ai-popover__text" data-i18n="ai_tooltip_p3">
+                  If AI becomes unavailable, SISREGINA automatically switches to a deterministic rules engine, ensuring safe and reliable operation without blocking workflow.
+                </p>
+                <p class="ai-popover__text" data-i18n="ai_tooltip_p4">No patient data leaves the device.</p>
+              </div>
+            </div>
+            <div id="fallbackReassurance" class="caption fallback-note hidden"></div>
+          </div>
+
+          <div class="lang-switch" aria-label="Language selector">
+            <button id="langEnBtn" class="lang-switch__btn" type="button">EN</button>
+            <span class="lang-switch__sep">|</span>
+            <button id="langPtBtn" class="lang-switch__btn" type="button">PT-BR</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="app-main">
+      <section id="viewIntro" class="view view--intro">
+        <div class="intro-story">
+          <div class="hero hero--global">
+            <img class="hero__mark" src="/ui/assets/sisregina.png" alt="SISREGINA" />
+            <h1 class="hero__title" data-i18n="intro_global_title">SISREGINA</h1>
+            <p class="hero__lead hero__lead--subtitle" data-i18n="intro_global_subtitle">Clinical Regulation Copilot</p>
+            <p class="hero__lead hero__lead--value" data-i18n="intro_global_value">
+              AI-assisted preparation of structured clinical referrals that reduces avoidable returns by validating regulatory completeness at the point of care.
+            </p>
+          </div>
+
+          <section class="intro-shell intro-shell--content">
+            <article id="introPaneProblem" class="intro-pane" role="tabpanel" aria-labelledby="introDotProblem">
+              <h2 class="intro-pane__title" data-i18n="intro_tab_problem_title">The Problem</h2>
+              <p class="intro-pane__text" data-i18n="intro_problem_p1">
+                Brazil’s public health system coordinates specialist access through SISREG.
+              </p>
+              <p class="intro-pane__text" data-i18n="intro_problem_p2">
+                A significant portion of referrals are returned not because of lack of capacity — but because clinical justification is incomplete.
+              </p>
+              <p class="intro-pane__text" data-i18n="intro_problem_p3">
+                Public studies indicate that more than 60% of returned referrals are associated with missing mandatory clinical information.
+              </p>
+              <p class="intro-pane__text" data-i18n="intro_problem_p4">
+                This creates an invisible backlog:
+              </p>
+              <p class="intro-pane__text" data-i18n="intro_problem_p5">
+                not a shortage of appointments — but a loop of correction and delay.
+              </p>
+              <div class="intro-list-block">
+                <div class="intro-list-block__title" data-i18n="intro_problem_consequences_label">Consequences:</div>
+                <ul class="intro-list">
+                  <li data-i18n="intro_problem_c1">longer waiting times</li>
+                  <li data-i18n="intro_problem_c2">unnecessary administrative workload</li>
+                  <li data-i18n="intro_problem_c3">avoidable disease progression</li>
+                </ul>
+              </div>
+              <p class="intro-pane__text" data-i18n="intro_problem_p6">
+                SISREGINA acts before referrals reach the queue — validating regulatory completeness at the point of care.
+              </p>
+            </article>
+
+            <article id="introPaneSpecialty" class="intro-pane hidden" role="tabpanel" aria-labelledby="introDotSpecialty">
+              <h2 class="intro-pane__title" data-i18n="intro_tab_specialty_title">Specialty</h2>
+              <p class="intro-pane__text" data-i18n="intro_specialty_p1">
+                The pilot starts with Ophthalmology because it combines high referral volume with highly structured regulatory criteria.
+              </p>
+              <p class="intro-pane__text" data-i18n="intro_specialty_p2">
+                Public regulatory documentation shows that more than 60% of SISREG referral returns are caused by missing Minimum Descriptive Content (MDC) — objective clinical data required for triage such as visual acuity, intraocular pressure, laterality, and evolution time.
+              </p>
+              <p class="intro-pane__text" data-i18n="intro_specialty_p3">
+                Ophthalmology is particularly suitable for assisted validation because:
+              </p>
+              <ul class="intro-list">
+                <li data-i18n="intro_specialty_c1">regulatory decisions rely on measurable variables</li>
+                <li data-i18n="intro_specialty_c2">protocols clearly define mandatory data</li>
+                <li data-i18n="intro_specialty_c3">checklists can be derived directly from normative sources</li>
+                <li data-i18n="intro_specialty_c4">the main failure is data completeness, not clinical diagnosis</li>
+              </ul>
+            </article>
+
+            <article id="introPaneMethodology" class="intro-pane hidden" role="tabpanel" aria-labelledby="introDotMethodology">
+              <h2 class="intro-pane__title" data-i18n="intro_tab_methodology_title">Methodology</h2>
+              <p class="intro-pane__text" data-i18n="intro_methodology_p1">
+                SISREGINA follows a normative-first approach:
+              </p>
+              <ul class="intro-list">
+                <li data-i18n="intro_methodology_c1">official documents define ground truth</li>
+                <li data-i18n="intro_methodology_c2">criteria become structured checklists</li>
+                <li data-i18n="intro_methodology_c3">supervised synthetic datasets simulate complete and incomplete referrals</li>
+                <li data-i18n="intro_methodology_c4">the system validates information presence and consistency before submission</li>
+              </ul>
+              <p class="intro-pane__text" data-i18n="intro_methodology_p2">
+                The goal is not clinical decision replacement, but information quality assurance, reducing avoidable returns and accelerating access to specialized care.
+              </p>
+              <p class="intro-pane__text" data-i18n="intro_methodology_p3">
+                The same methodology can scale to other specialties with structured regulatory criteria.
+              </p>
+            </article>
+
+            <article id="introPaneSolution" class="intro-pane hidden" role="tabpanel" aria-labelledby="introDotSolution">
+              <div class="intro-solution">
+                <p class="intro-pane__text intro-pane__text--summary" data-i18n="intro_solution_summary">
+                  SISREGINA improves referral preparation by combining structured regulatory validation with optional AI assistance — ensuring clarity, completeness, and safe decision support without replacing clinical judgment.
+                </p>
+                <ul class="hero__bullets intro-solution__boxes">
+                  <li data-i18n="intro_solution_b1">Improves referral quality for specialist triage</li>
+                  <li data-i18n="intro_solution_b2">Combines AI rewrite support with deterministic checklist safety</li>
+                  <li data-i18n="intro_solution_b3">Supports clear and auditable clinical communication</li>
+                </ul>
+                <div class="intro-trust">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M12 3l7 3v6c0 4.5-2.9 8.4-7 9.8C7.9 20.4 5 16.5 5 12V6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+                    <path d="M9 12.5l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <div class="intro-trust__text">
+                    <p data-i18n="intro_solution_trust_1">Clinical authority remains with healthcare professionals.</p>
+                    <p data-i18n="intro_solution_trust_2">
+                      SISREGINA supports regulatory quality — it does not replace medical judgment.
+                    </p>
+                  </div>
+                </div>
+                <div class="hero__actions">
+                  <button id="startDemoBtn" class="btn btn--primary btn--large" type="button" data-i18n="intro_cta_demo">Start demo</button>
+                  <button id="introRoadmapBtn" class="btn btn--secondary btn--large" type="button" data-i18n="intro_cta_roadmap">View roadmap</button>
+                </div>
+              </div>
+            </article>
+
+            <div class="intro-nav" aria-label="Intro storytelling navigation">
+              <button
+                id="introPrevBtn"
+                class="intro-nav__arrow"
+                type="button"
+                data-i18n-title="intro_prev_title"
+                data-i18n-aria="intro_prev_title"
+                title="Previous step"
+                aria-label="Previous step"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+
+              <div class="intro-nav__dots" role="tablist" aria-label="Intro steps">
+                <button
+                  id="introDotProblem"
+                  class="intro-dot intro-dot--active"
+                  type="button"
+                  role="tab"
+                  aria-selected="true"
+                  aria-controls="introPaneProblem"
+                  data-intro-tab="problem"
+                  data-i18n-title="intro_dot_problem"
+                  data-i18n-aria="intro_dot_problem"
+                  title="The Problem"
+                  aria-label="The Problem"
+                ></button>
+                <button
+                  id="introDotSpecialty"
+                  class="intro-dot"
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="introPaneSpecialty"
+                  data-intro-tab="specialty"
+                  data-i18n-title="intro_dot_specialty"
+                  data-i18n-aria="intro_dot_specialty"
+                  title="Specialty"
+                  aria-label="Specialty"
+                ></button>
+                <button
+                  id="introDotMethodology"
+                  class="intro-dot"
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="introPaneMethodology"
+                  data-intro-tab="methodology"
+                  data-i18n-title="intro_dot_methodology"
+                  data-i18n-aria="intro_dot_methodology"
+                  title="Methodology"
+                  aria-label="Methodology"
+                ></button>
+                <button
+                  id="introDotSolution"
+                  class="intro-dot"
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="introPaneSolution"
+                  data-intro-tab="solution"
+                  data-i18n-title="intro_dot_solution"
+                  data-i18n-aria="intro_dot_solution"
+                  title="The Solution"
+                  aria-label="The Solution"
+                ></button>
+              </div>
+
+              <button
+                id="introNextBtn"
+                class="intro-nav__arrow"
+                type="button"
+                data-i18n-title="intro_next_title"
+                data-i18n-aria="intro_next_title"
+                title="Next step"
+                aria-label="Next step"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section id="viewDemo" class="view view--demo hidden">
+        <div class="demo-layout">
+          <div class="demo-layout__left">
+            <section class="card card--primary">
+              <h2 data-i18n="demo_title">Referral demo workflow</h2>
+
+              <div class="field">
+                <label for="queue" data-i18n="queue_label">Queue</label>
+                <select id="queue" aria-describedby="queueHint">
+                  <option value="" data-i18n="queue_placeholder">Select a queue…</option>
+                  <option value="CATARATA"></option>
+                  <option value="GLAUCOMA"></option>
+                  <option value="RETINA_DM"></option>
+                  <option value="PEDIATRIA"></option>
+                  <option value="DMRI"></option>
+                </select>
+                <div id="queueHint" class="hint" data-i18n="queue_hint">
+                  Queue = Brazilian regulatory specialty queue used for deterministic checklist matching.
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="text" data-i18n="input_label">Clinical justification</label>
+                <textarea
+                  id="text"
+                  data-i18n-placeholder="input_placeholder"
+                  placeholder="Paste the clinical justification here (without personal identifiers)."
+                ></textarea>
+              </div>
+
+              <div class="demo-controls-row">
+                <div class="field field--inline">
+                  <label for="rewriteStyle" data-i18n="style_label">Rewrite style</label>
+                  <select id="rewriteStyle">
+                    <option value="concise" data-i18n="style_concise">Concise</option>
+                    <option value="detailed" data-i18n="style_detailed">Detailed</option>
+                  </select>
+                </div>
+
+                <div class="demo-inline">
+                  <div class="demo-inline__title" data-i18n="demo_cases_title">Demo cases</div>
+                  <div class="demo-inline__subtitle" data-i18n="demo_cases_subtitle">
+                    Synthetic dataset for demonstration purposes.
+                  </div>
+                </div>
+              </div>
+
+              <div class="actions-row">
+                <div class="actions actions--main">
+                  <button id="analyzeBtn" class="btn btn--primary" type="button" data-i18n="btn_analyze" disabled>Analyze</button>
+                  <button id="rewriteBtn" class="btn btn--secondary" type="button" data-i18n="btn_rewrite" disabled>Generate rewrite</button>
+                  <button id="resetBtn" class="btn btn--ghost" type="button" data-i18n="btn_reset">Reset</button>
+                </div>
+                <div class="actions actions--demo">
+                  <button id="demoBaselineBtn" class="btn btn--secondary" type="button" data-i18n="demo_btn_baseline">Baseline</button>
+                  <button id="demoAdversarialBtn" class="btn btn--secondary" type="button" data-i18n="demo_btn_adversarial">Adversarial</button>
+                  <button id="demoMixedBtn" class="btn btn--secondary" type="button" data-i18n="demo_btn_mixed">Mixed</button>
+                </div>
+              </div>
+
+              <div class="status-row">
+                <span id="loadingSpinner" class="spinner hidden" aria-hidden="true"></span>
+                <span id="statusText" class="caption" data-i18n="status_ready">Ready.</span>
+              </div>
+            </section>
+
+          </div>
+
+          <div class="demo-layout__right">
+            <section class="card card--results">
+              <h2 data-i18n="result_title">Checklist review</h2>
+
+              <div id="emptyState" class="empty">
+                <div class="empty__watermark" aria-hidden="true">SISREGINA</div>
+                <div class="empty__text" data-i18n="empty_text">Select a queue, paste text, and run Analyze.</div>
+              </div>
+
+              <div id="result" class="result hidden">
+                <div class="result__top">
+                  <div id="actionBadge" class="badge badge--neutral">—</div>
+                  <div class="score">
+                    <div class="score__label" data-i18n="score_label">Completeness</div>
+                    <div class="score__bar"><div id="scoreFill" class="score__fill"></div></div>
+                    <div id="scoreText" class="score__text">0%</div>
+                  </div>
+                </div>
+
+                <div class="card card--inner">
+                  <div class="card__title" data-i18n="missing_title">Missing checklist items</div>
+                  <ul id="missingList" class="list"></ul>
+                </div>
+
+                <div class="card card--inner">
+                  <div class="card__title" data-i18n="feedback_title">Feedback</div>
+                  <div id="feedback" class="mono"></div>
+                </div>
+
+                <div class="card card--inner">
+                  <div class="card__head">
+                    <div class="card__title" data-i18n="rewrite_title">Suggested rewrite</div>
+                    <button
+                      id="copyRewriteBtn"
+                      class="icon-btn"
+                      type="button"
+                      data-i18n-title="copy_tooltip"
+                      title="Copy"
+                      disabled
+                    >
+                      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M9 9h9v11H9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                        <path d="M6 15H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                      <span data-i18n="btn_copy">Copy</span>
+                    </button>
+                  </div>
+
+                  <pre id="rewriteText" class="mono pre"></pre>
+                  <button id="rewriteExpandBtn" class="link-btn hidden" type="button" data-i18n="show_more">Show more</button>
+                  <div id="copyInlineFeedback" class="caption copy-inline hidden"></div>
+                  <div id="rewriteNotes" class="caption"></div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section id="viewRoadmap" class="view view--roadmap hidden">
+        <div class="roadmap-wrap">
+          <h1 class="roadmap__title" data-i18n="roadmap_title">SISREGINA Evolution</h1>
+          <p class="roadmap__subtitle" data-i18n="roadmap_subtitle">
+            Next capabilities designed to strengthen reliability, speed, and regulatory clarity.
+          </p>
+
+          <div class="roadmap-grid">
+            <article class="roadmap-card">
+              <div class="roadmap-card__head">
+                <svg class="roadmap-card__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="4" y="3.5" width="16" height="17" rx="2" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M8 8h8M8 12h8M8 16h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+                <h3 data-i18n="rm1_title">Structured Extraction</h3>
+              </div>
+              <p data-i18n="rm1_benefit">Faster and more consistent triage preparation from free-text referrals.</p>
+              <details>
+                <summary data-i18n="roadmap_tech_note">Technical note</summary>
+                <div data-i18n="rm1_note">Schema-safe repair layer ensures stable key normalization before rule validation.</div>
+              </details>
+            </article>
+
+            <article class="roadmap-card">
+              <div class="roadmap-card__head">
+                <svg class="roadmap-card__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3.5" y="5" width="17" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M6 13.5l1.7-2.2 1.8 3.2 1.6-5.1 1.8 4 1.6-1.8 1.6 1.9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="14.2" y="7.1" width="4.2" height="2.9" rx="0.6" fill="none" stroke="currentColor" stroke-width="1.3" />
+                </svg>
+                <h3 data-i18n="rm2_title">Multimodal Expansion</h3>
+              </div>
+              <p data-i18n="rm2_benefit">Richer clinical evidence through audio capture and multimodal inputs.</p>
+              <details>
+                <summary data-i18n="roadmap_tech_note">Technical note</summary>
+                <div data-i18n="rm2_note">
+                  Future integration of consultation audio transcription to pre-fill regulatory fields while preserving clinician review authority.
+                </div>
+              </details>
+            </article>
+
+            <article class="roadmap-card">
+              <div class="roadmap-card__head">
+                <svg class="roadmap-card__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="6.5" cy="7" r="2" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <circle cx="17.5" cy="6.5" r="2" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <circle cx="12" cy="17" r="2" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M8.4 7.5l7.1-0.3M7.6 8.7l3.2 6.3M16.4 8l-3.3 6.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+                <h3 data-i18n="rm3_title">SISREG Integration Path</h3>
+              </div>
+              <p data-i18n="rm3_benefit">Seamless integration with existing regulatory infrastructure.</p>
+              <details>
+                <summary data-i18n="roadmap_tech_note">Technical note</summary>
+                <div data-i18n="rm3_note">API-gateway ready architecture compatible with municipal SISREG deployments.</div>
+              </details>
+            </article>
+
+            <article class="roadmap-card">
+              <div class="roadmap-card__head">
+                <svg class="roadmap-card__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 18h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  <path d="M7 18v-5M12 18V9M17 18v-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  <path d="M6 11.5l4-3 3 1.8 4-3.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <h3 data-i18n="rm4_title">Quality Monitoring</h3>
+              </div>
+              <p data-i18n="rm4_benefit">Transparent operational monitoring for regulatory reliability.</p>
+              <details>
+                <summary data-i18n="roadmap_tech_note">Technical note</summary>
+                <div data-i18n="rm4_note">Telemetry loop tracks latency, request_id and fallback events for auditing.</div>
+              </details>
+            </article>
+
+            <article class="roadmap-card">
+              <div class="roadmap-card__head">
+                <svg class="roadmap-card__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M6.5 7.6a5.6 5.6 0 0 1 10.2 0c1.5 1.1 2.4 2.8 2.4 4.7 0 3.2-2.5 5.7-5.7 5.7H10.6a5.7 5.7 0 0 1-5.7-5.7c0-1.9 0.9-3.6 2.4-4.7z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                  <path d="M4.3 9.4l1.8-2.1 2.6.2M19.7 14.6l-1.8 2.1-2.6-.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M7.5 6.3A8 8 0 0 1 19 8.5M16.5 17.7A8 8 0 0 1 5 15.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+                <h3 data-i18n="rm5_title">Continuous Learning Layer</h3>
+              </div>
+              <p data-i18n="rm5_benefit">Professional development through feedback and regulatory pattern reinforcement.</p>
+              <details>
+                <summary data-i18n="roadmap_tech_note">Technical note</summary>
+                <div data-i18n="rm5_note">
+                  Gamified compliance signals and longitudinal performance feedback encourage structured referral improvement.
+                </div>
+              </details>
+            </article>
+
+            <article class="roadmap-card">
+              <div class="roadmap-card__head">
+                <svg class="roadmap-card__icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="4" y="4" width="16" height="4.2" rx="1.2" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <rect x="5" y="10" width="14" height="4.2" rx="1.2" fill="none" stroke="currentColor" stroke-width="1.8" />
+                  <rect x="6" y="16" width="12" height="4.2" rx="1.2" fill="none" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+                <h3 data-i18n="rm6_title">Multi-Specialty Expansion</h3>
+              </div>
+              <p data-i18n="rm6_benefit">
+                Scalable expansion to additional clinical specialties using the same regulatory validation core.
+              </p>
+              <details>
+                <summary data-i18n="roadmap_tech_note">Technical note</summary>
+                <div data-i18n="rm6_note">Checklist-driven architecture allows rapid onboarding of new specialty rule sets.</div>
+              </details>
+            </article>
+          </div>
+
+          <div class="roadmap-actions">
+            <button id="backToDemoBtn" class="btn btn--primary" type="button" data-i18n="roadmap_back">Back to demo</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+    <script src="/ui/app.js"></script>
+  </body>
+</html>

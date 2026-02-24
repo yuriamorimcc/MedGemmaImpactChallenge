@@ -1,0 +1,1260 @@
+PROTOCOLOS DEREGULAÇÃO DO ACESSO
+S e c r e t a r i a  d o  E s t a d o  d a  S a ú d e
+2024
+N O T A  T É C N I C A  P A R A
+O P E R A C I O N A L I Z A Ç Ã O
+
+
+S e c r e t á r i a  d o  E s t a d o  d a  S a ú d e
+JOÃO AZEVEDO LINS FILHO
+GOVERNADOR DO ESTADO DA
+PARAÍBA
+ARIMATHEUS DA SILVA REIS
+SECRETÁRIO DE ESTADO DA
+SAÚDE
+PATRICK AUREO LACERDA
+ALMEIDA
+SECRETÁRIO EXECUTIVO DE 
+GESTÃO DA REDE
+LIDIANE CASIMIRO
+NASCIMENTO
+GERÊNCIA EXECUTIVA DE
+REGULAÇÃO E AVALIAÇÃO DA
+ASSISTÊNCIA (GERAV)
+LUCAS LIMA ROCHA
+DIRETOR DA REGULAÇÃO
+HOSPITALAR DA CENTRAL
+ESTADUAL DE REGULAÇÃO
+HOSPITALAR
+VANESSA MONTEIRO COSTA
+COORDENAÇÃO DE
+REGULAÇÃO AMBULATORIAL DO
+ESTADO
+ELABORAÇÃO DA NOTA TÉCNICA
+ALANE ANDRELINO RIBEIRO
+ANA AMÉLIA DA FONSECA P. DE SÁ
+ANGÉLICA COSTA VICENTE
+ARTHUR DANTAS
+CLEITON CHARLES DA SILVA
+EMMANUEL VINICIUS DOS SANTOS
+PEREIRA 
+IZANILDE BARBOSA DA SILVA 
+JANAÍNA LÚCIO DANTAS
+JANIZA CARVALHO DA COSTA
+JUCIVÂNIA PEREIRA DE SOUZA
+LUCAS LIMA ROCHA
+MARA SINTHYA DE SOUSA
+MARTINS
+MARIA DAS NEVES SILVA NETA
+MATHEUS SPRICIDO
+MERLAYNE PÂMELA DE O. E SILVA 
+PAULIANY ALENCAR DE SOUZA
+PEREIRA
+RAFAELA RAULINO NOGUEIRA
+SOFIA DE ARAÚJO MONTEIRO
+WANDRESOM INÁCIO MARTINS
+VANESSA MONTEIRO COSTA
+VANESSA RODRIGUES FERNANDES
+
+   A Regulação é uma das macrofunções a serem desempenhadas pelo gestor da saúde
+e o Estado da Paraíba entende a regulação como ferramenta estratégica de gestão
+do Sistema Único de Saúde (SUS).  A Secretaria de Estado da Saúde - SES/PB, por
+meio do seu Complexo Regulador Estadual, sob a direção técnica da Gerência
+Executiva de Regulação e Avaliação da Assistência (GERAV) tem a competência de
+garantir a equidade do acesso a serviços e procedimentos de saúde do SUS.
+Adicionalmente, a GERAV tem a missão de aperfeiçoar e organizar a relação entre a
+oferta e a demanda e qualificar o acesso, o mais próximo do seu local de moradia, em
+menor tempo e com o recurso mais adequado. 
+   Os Protocolos de Regulação do Acesso são diretrizes que propõem garantir o acesso,
+a circulação e o acompanhamento dos pacientes entre os diversos níveis de atenção,
+orientados por um sistema de referência e contrarreferência municipal e
+intermunicipal. Tais protocolos devem ser implementados em toda a Rede de Atenção
+à Saúde (RAS) no território da Paraíba, de modo a possibilitar o ingresso da população
+aos serviços de saúde e regular as necessidades conforme o nível de assistência
+exigido, a fim de que o resultado alcançado seja adequado, organizado e efetivo.  
+   O conteúdo aqui apresentado é a materialização do esforço do trabalho em equipe,
+técnicos, assessores, diretores e coordenador, para melhor organização da rede de
+assistência, consolidando o compromisso de todos com as boas práticas em gestão.
+Com este instrumento espera-se organizar e qualificar os fluxos de encaminhamentos
+aos recursos em saúde, estabelecendo critérios para encaminhamento dos pacientes e
+criando ferramentas de priorização para regulação adequada dos casos. O
+estabelecimento destes protocolos é um relevante passo introduzir ou ampliar as
+atividades e estratégias relativas ao desempenho da regulação, pretende fortalecer a
+gestão estadual e o sistema de saúde como um todo. 
+   Entendemos que os protocolos apresentados deverão ser revisados periodicamente,
+de acordo com a evolução da RAS e as necessidades da população, bem como diante
+de desafios que demandem novas ações, levando em consideração a capacidade de
+oferta dos serviços, as mudanças na legislação, as incorporações de novas tecnologias,
+avaliação dos dados do sistema de informação e atualização técnico-científica. 
+APRESENTAÇÃO
+Gerência Executiva de Regulação e Avaliação da Assistência (GERAV) 
+
+Sumário
+Introdução 5
+Regulação do acesso 6
+Complexo Regulador Estadual 8
+Protocolo - Consultas com especialistas 11
+Protocolo - Telemedicina em cardiologia 14
+Protocolo - Pediatria 16
+Protocolo - Síndrome respiratória na pediatria 18
+Protocolo - Acesso hospitalar 20
+Protocolo - Exames de média e alta complexidade 22
+Protocolo - Cirurgia de endometriose 24
+Protocolo - Cirurgia bariátrica 26
+Protocolo - Mamoplastia redutora 28
+Protocolo - Cirurgia vascular por doença arterial periférica 30
+Protocolo - Cirurgia de catarata 32
+Protocolo - Cirurgia de pterígio 34
+Manual - Programa Estadual Opera Paraíba 36
+Definições 39
+Monitoramento e Avaliação - ferramentas 43
+Apoio matricial da regulação 45
+Referências 46
+
+Introdução
+Conforme estabelecido na Política Nacional de Regulação do SUS, a
+regulação do sistema de saúde tem como objeto os sistemas municipais,
+estaduais e nacional de saúde; definindo, a partir dos princípios e diretrizes
+do SUS, as diretrizes para a regulação da atenção à saúde e executando
+ações de monitoramento, controle, avaliação, auditoria e vigilância desses
+sistemas. 
+Por sua vez, a regulação da atenção à saúde está relacionada à execução
+das ações que definem, articulam e pactuam referências e
+contrarreferências nos diferentes níveis da atenção à saúde, que elaboram o
+planejamento e a programação das ações de saúde, inclusive as que
+complementam a oferta dos serviços públicos, dentre outras. 
+A regulação do acesso à saúde, por sua vez, em articulação com as ações
+executadas na Atenção Primária e na Atenção Especializada deve focar,
+quando exercida, a busca pela melhor opção assistencial a ser direcionada
+em tempo oportuno, ao usuário. Efetivada pela disponibilização da
+alternativa assistencial mais adequada à necessidade do cidadão por meio
+de atendimentos às urgências, consultas, leitos e outros que se fizerem
+necessários, contempla as seguintes ações:
+05
+Regulação médica da atenção pré-hospitalar e hospitalar às
+urgências;
+Controle dos leitos disponíveis e das agendas de consultas e
+procedimentos especializados;
+Padronização das solicitações de procedimentos por meio dos
+protocolos assistenciais; e
+Estabelecimento de referências entre unidades de diferentes níveis
+de complexidade e abrangência  segundo fluxos e protocolos
+pactuados. 
+Regulação das referências intermunicipais, expressa na
+programação pactuada e integrada da atenção em saúde, do
+processo de regionalização, do desenho das redes.
+Por fim, esta Nota técnica abrange a regulação do acesso à saúde por  
+meio de protocolos assistenciais estabelecidos para o SUS na Paraíba.
+
+07
+DEMANDA OFERTA
+ANÁLISE DA DEMANDA:
+Por tipo de demanda: consulta, exame e
+internação.
+Por unidade e médico da APS.
+Análise das pessoas hiperutilizadoras de
+serviços da APS.
+Quantificação da demanda.
+RACIONALIZAÇÃO DA DEMANDA:
+Normalização dos processos e
+habilidades.
+Programação da demanda.
+Mecanismos de supervisão direta.
+Dispositivos de articulação (matriciamento
+horizontal entre profissionais, segunda
+opnião à distância, comunicação com
+usuários do sistema)
+Controle do absenteísmo (contato pré
+atendimento e pós ausência no
+atendimento).
+Adensamento tecnológico da APS
+Prevenção quaternária.
+Lista de espera.
+ANÁLISE DA OFERTA:
+Por tipo de demanda: consultas, exames
+e internação.
+Por unidade de atenção especializada.
+Por médico especialista.
+Quantificação da oferta por capacidade
+instalada.
+RACIONALIZAÇÃO DA OFERTA:
+Normalização dos processos e
+habilidades.
+Programação da demanda.
+Mecanismos de supervisão direta.
+Dispositivos de articulação
+(regionalização da atenção especializada,
+matriciamento vertical entre médicos
+especialistas e generalistas, trabalho
+conjunto, segunda opnião e
+compartilhamento de plano de cuidados).
+Substituição de competências e
+eliminação do efeito velcro.
+Aumento da oferta de atenção
+especializada.
+ANÁLISE DA LOGÍSTICA:
+Análise situacional da gestão da informação entre APS e atenção especializada
+Análise situacional do transporte sanitário.
+RACIONALIZAÇÃO DA LOGÍSTICA: 
+Infraestrutura de comunicação das Centrais de Regulação
+Prontuários eletrônicos integrados.
+Sistema de transporte sanitário.
+REGULAÇÃO DOACESSO
+Matriz de regulação da demanda e da oferta.
+Adaptado de Mendes (2015)
+
+06
+REGULAÇÃO DOACESSOENFRENTANDO O DESAFIO DA QUALIFICAÇÃO 
+DA REGULAÇÃO DO ACESSO À SAÚDE NA PARAÍBA
+• Ter um processo e fluxos regulatórios que
+possuam processos de decisão, agendamento,
+regras e critérios definidos, transparentes e
+compartilhados por todos os envolvidos em sua
+execução;
+• Promover maior co-responsabilização do
+demandante, seja ele da APS ou não, pelo
+processo regulatório, possibilitando a tomada de
+decisões compartilhadas, especialmente quando
+elas resultam na agilização e priorização do
+acesso e redução da realização de procedimentos
+desnecessários;
+• Buscar a redução, ao mínimo possível, do tempo
+de espera e da taxa absenteísmo de
+procedimentos considerados necessários e
+oportunos;
+• Funcionar por meio de um processo passível de
+monitoração, que maximize as possibilidades de
+comunicação e tomada de decisões
+compartilhadas.
+
+08
+COMPLEXOREGULADORESTADUAL
+Compete ao Complexo Regulador Estadual da Paraíba (CER - PB), realizar a  
+gestão e gerência da Secretaria de Estado da Saúde da Paraíba, regulando o
+acesso às unidades de saúde sob gestão estadual e interestadual, bem como
+intermediando o acesso da população referenciada às unidades de saúde sob
+gestão municipal, no âmbito do Estado. A atuação do CRE - PB busca estar
+alinhada às normas e diretrizes do Ministério da Saúde; apoiar tecnicamente e
+monitorar a execução da regulação a nível estadual e municipal.
+Solicitação de cancelamento de solicitações bem como envio de ofícios:
+demanda.gerav@gmail.com
+Solicitação de cirurgias cardíacas e neurológicas, bem como procedimentos
+endovasculares da hemodinâmica e exames eletivos invasivos:
+regulacaoestadual.pb@gmail.com
+Contato
+Gerente Executiva de Regulação e Avaliação da Assistência: 
+Lidiane Nascimento Cassimiro 
+Direção da Regulação Hospitalar: 
+Dr. Lucas Lima Rocha
+Coordenação da Regulação Ambulatorial: 
+Dra. Vanessa Monteiro Costa
+O CER - PB conta com três Centrais de Regulação Estaduais, sendo uma por
+macrorregional de saúde: 
+I Macrorregião -  João Pessoa; 
+II Macrorregião - Campina Grande;
+III Macrorregião - Patos.
+
+PROTOCOLOS
+09
+Conforme descrito na POLÍTICA NACIONAL DE ATENÇÃO ESPECIALIZADA EM SAÚDE
+(PNAES) (Portaria GM/MS nº 1.604, de 18 de outubro de 2023):
+A regulação assistencial deve estar centrada no usuário e ser produtora de
+cuidado, na garantia da integralidade com critérios claros, equânimes e baseados
+em diretrizes clínicas compartilhadas pelos serviços da RAS, visando monitorar,
+reduzir os tempos de espera, minimizar o absenteísmo, evitar a realização de
+procedimentos desnecessários, aumentar a transparência, fortalecer a
+coordenação do cuidado e promover a vinculação, corresponsabilização e
+comunicação entre equipes demandantes, ofertantes e usuários, são diretrizes da
+PNAES.
+A regulação do acesso aos diversos prestadores deve:
+   I - possuir base regional, a partir da gestão compartilhada entre estado e
+municípios, sem prejuízo da autonomia de cada ente;
+       II - ter comando único; e
+       III - ordenar e regular o acesso aos diversos prestadores em um processo dinâmico
+de regulação, monitoramento e avaliação.
+Os protocolos de acesso e os processos e fluxos regulatórios devem possuir
+regras, critérios, processos de decisão e de agendamento pactuados,
+transparentes e compartilhados por todos os envolvidos em sua execução.
+
+Classificação de risco
+10
+Cor Classificação Definição
+Vermelho P1 
+(prioridade um)
+“Emergência: Constatação médica de
+condições de agravo a saúde que
+impliquem sofrimento intenso ou risco
+iminente de morte, exigindo, portanto,
+tratamento médico imediato.” “Urgência:
+Ocorrência imprevista de agravo a saúde
+com ou sem risco potencial a vida, cujo
+portador necessita de assistência médica
+imediata.”
+CONSULTAS AMBULATORIAIS
+Classificação de prioridade ambulatorial 
+A matriz de prioridades proposta nesta Nota Técnica estabelece definições
+para viabilizar a equidade no acesso baseado em estratificação de risco e
+redução no tempo de espera para a consulta.
+Matriz de Prioridade – Emergência/Urgência
+Matriz de Prioridade – Ambulatorial
+Cor Classificação Definição
+Amarelo P2
+(prioridade dois)
+Paciente com prejuízo acentuado das
+atividades diárias por dor e/ou disfunção
+e/ou incapacidade. Pode desenvolver
+agravos a saúde a curto prazo.
+Verde P3
+(prioridade três)
+Paciente com prejuízo moderado das
+atividades diárias por dor e/ou disfunção
+e/ou incapacidade. Pode desenvolver
+agravos a saúde a médio prazo
+Azul P4
+(prioridade azul)
+Há prejuízo mínimo para as atividades
+diárias. Pode desenvolver agravos a saúde
+a longo prazo.
+Fonte: Fato et al, 2008
+
+11
+Especificações do protocolo
+Contexto
+Nefrologia
+Cardiologia em adulto
+Cardiologia em adulto – alta complexidade 
+Distúrbios de ritmo cardíaco - taquiarritmias 
+Cirurgias torácicas 
+Consultas e/ou avaliação em cirurgia de cabeça e pescoço
+Endocrinologia – adulto
+Hematologia
+Neurologia adulto 
+Neurocirurgia adulto
+Urologia adulto
+Consulta em cirurgia vascular adulto - média complexidade 
+Cirurgias vasculares de alta complexidade
+Ortopedia adulto
+Psiquiatria 
+Oncologia clínica e cirúrgica
+Mastologia
+Infectologia 
+Oftalmologia
+Cirurgias no aparelho digestivo
+Proctologia
+Reumatologia adulto
+Cirurgias plásticas– não estética
+O Protocolo de Acesso à Consultas Ambulatoriais com Especialistas foi aprovado pela  
+Resolução CIB-PB nº 23 de 05/03/2024 e tem como intuito facilitar o fluxo
+operacional da Central de Regulação; contactar e discutir o recebimento de
+pacientes, junto aos profissionais das unidades executoras baseado em informações
+periodicamente atualizadas.
+PROTOCOLO
+CONSULTAS COM ESPECIALISTAS
+Resolução CIB-PB nº 23, de 05 de março de 2024
+
+12
+CONSULTAS COM ESPECIALISTAS
+Fluxo assistencial
+Descrição do caso clínico pelo médico assistente: atentar para a
+descrição da temporalidade dos fatos, medicamentos já em uso e
+presença de comorbidades associadas.
+Análise pelo médico regulador: Esta etapa é diretamente
+dependente da anterior, uma vez que a descrição incompleta do
+caso irá gerar, necessariamente, uma ou mais pendências,
+atrasando a análise adequada do caso.
+Agendamento da consulta com o especialista: Existem vagas
+selecionadas nas unidades de saúde de Atenção Secundária e
+Terciária para os casos nos quais o médico regulador considere
+que caiba avaliação por parte do especialista.
+Orientaçõesbásicas
+A história clínica e
+achados de exame
+físico são o  suficiente?
+Solicitou exames mais
+simples antes?
+Trata-se de
+diagnóstico clínico? É
+necessário exames?
+A especialidade do
+médico solicitante
+permite a solicitação
+do exame?
+
+13
+Informações importantes para cada patologia
+CONSULTAS COM ESPECIALISTAS
+Cada protocolo de acesso é composto por critérios de
+encaminhamento ou indicação, conteúdo descritivo mínimo e
+profissionais solicitantes (que pode ser médicos e enfermeiros da APS
+e médicos especialistas, a depender de cada protocolo).
+Os critérios de encaminhamento ou indicação levam em
+consideração a abordagem inicial do paciente com a descrição do
+quadro clínico, a idade e a presença ou  não de complicações ou
+doenças associadas; tratamento e medicamentos em uso; fornecer
+laudos dos exames já realizados;
+Cada protocolo possui especificidades que estão descritas
+minuciosamente no protocolo de consultas ambulatoriais. 
+Obs: Dependendo da especialidade alguns critérios são modificados. 
+Ver Resolução CIB Nº 23 - Protocolo, nas páginas 12 a 115. 
+Orientaçõesbásicas
+Atenção
+O médico regulador atua sobre a demanda reprimida de
+procedimentos regulados e  aplica critérios de prioridade
+conforme classificação de risco;
+O regulador estadual também funciona dentro do processo de
+educação permanente com o médico da APS;
+O médico assistente deverá ressaltar os dados da história que são
+relevantes para se analisar a pertinência e prioridade da
+solicitação, hipótese diagnóstica isolada deve ser questionada;
+Letras ilegíveis e abreviação dificultam a compreensão da
+solicitação, usar termos técnicos adequados e registro do médico
+solicitante;
+Lembrar que se for uma transcrição de exame ou consulta pelo
+médico da APS, o pedido do médico especialista deve ser
+anexado;
+Diante de solicitações com inconsistências e/ou informações
+incompletas, deve-se devolvê-las ao estabelecimento solicitante.
+
+14
+• Melhoria de acesso à serviços especializados;
+• Diminuição do número de encaminhamentos de pacientes a outros municípios
+para atendimento especializado;
+• Aumento da resolutividade do nível básico;
+• Redução de tempo para o diagnóstico, com diminuição do risco de complicações
+• Racionalização dos custos e tempo para o paciente;
+• Redução de internações e utilização de unidades de urgência;
+• Melhoria na continuidade dos cuidados clínicos;
+• Economia para o sistema de saúde.
+TELEMEDICINA EM CARDIOLOGIA
+PROTOCOLO
+Com o objetivo de dar celeridade ao atendimento de pacientes portadores de
+cardiopatias, foi aprovado em CIB (Resolução no 18 de 05 de março de 2024), o
+Protocolo de Encaminhamento de Pacientes ao Programa de Telemedicina em
+Cardiologia da Paraíba.
+• Hipertensão Arterial Sistêmica (HAS)
+• Coronariopatias 
+• Insuficiência Cardíaca (IC)
+• Arritmias
+• Valvulopatias
+• Doenças da aorta
+• Miocardiopatias
+Contexto
+Objetivos
+Especificações do protocolo
+Resolução CIB-PB nº 18, de 05 de março de 2024
+
+Fluxo de acesso
+TELEMEDICINA EM CARDIOLOGIA
+Orientaçõesbásicas
+Observação: Pacientes com doença de base descompensada grave devem ser encaminhadas
+ao serviço de urgência e emergência.
+15
+
+
+16
+PEDIATRIA
+PROTOCOLO
+A perspectiva de atenção integral é exigente e pressupõe vínculos muito bem
+estabelecidos entre a criança, o cuidador/família e o profissional responsável.
+Nesse sentido, fala-se em corresponsabilização como um dos princípios
+fundamentais desta abordagem. A opção de atuação em linhas de cuidado
+contempla uma visão global das dimensões da vida, numa perspectiva de
+integração de experiências, em que se inclui a articulação do trabalho em rede e
+das práticas dos profissionais que compõem uma equipe, tomada também como
+fator determinante de saúde. 
+Assim, é importante a organização de ações e serviços para a criança e sua família,
+articulados com a rede de atenção à saúde como potencializadora dos recursos
+disponíveis para oferecer a resposta mais adequada, completa e resolutiva à sua
+necessidade, garantindo a continuidade do cuidado integral, desde as ações de
+promoção, diagnóstico, tratamento e de reabilitação, com fluxo ágil e oportuno em
+cada nível de atenção até a recuperação completa da criança (BRASIL, 2005a).
+Cardiologia em Pediatria;
+Cirurgia Geral em Pediatria;
+Urologia em Pediatria;
+Endocrinologia em Pediatria;
+Otorrinolaringologia em Pediatria;
+Hematologia em Pediatria;
+Gastroenterologia em Pediatria;
+Neurologia em Pediatria;
+Infectologia em Pediatria;
+Nutrologia em Pediatria;
+Pneumologia em Pediatria.
+Contexto
+Especificações do protocolo
+Resolução CIB-PB nº 21, de 05 de março de 2024
+
+17
+Cada protocolo possui especificidades que estão descritas
+minuciosamente no documento Protocolo de Regulação do
+SUS da Paraíba; 
+Se necessário, solicitar teleinterconsulta.
+PEDIATRIA
+Fluxo de acesso à consultas com especialistas em Pediatria
+Orientaçõesbásicas
+
+18
+Fluxo da I Macrorregião01
+FLluxo da II Macrorregião02
+SÍNDROME RESPIRATÓRIA AGUDA 
+NA PEDIATRIA
+PROTOCOLO
+Resolução CIB-PB nº 66, de 07 de maio de 2024
+
+19
+SÍNDROME RESPIRATÓRIA AGUDA 
+NA PEDIATRIA
+Fluxo da III Macrorregião03
+Orientaçõesbásicas
+
+20
+ACESSO HOSPITALAR
+PROTOCOLO
+Os hospitais são responsáveis pela assistência aos usuários com condições agudas ou
+crônicas, que apresentem potencial de instabilização e de complicações de seu
+estado de saúde. A Assistência Hospitalar deve estar  vinculado a uma população de
+referência definida, com acesso regulado e atendimento por demanda referenciada
+e/ou espontânea.
+Tanto a Atenção Ambulatorial Especializada (AAE) quanto a Atenção Hospitalar (AH),
+é  realizada em ambulatórios de estabelecimentos hospitalares, sendo o fator
+internação o diferenciador.
+Acesso em urgências de nefrologia 
+Urgências na ortopedia/traumatologia (adulto e criança)
+Acesso em urgências de cirurgia geral 
+Urgências em urologia
+Cirurgia pediátrica
+Urgências na coloproctologia
+Urgências na endocrinologia
+Urgências na infectologia 
+Urgências na otorrinolaringologia
+Urgências psiquiátricas 
+Acidente vascular encefálico
+Protocolo de tromboembolismo pulmonar 
+Urgências oftalmológicas
+Oclusão arterial aguda 
+Contexto
+Especificações do protocolo
+Resolução CIB-PB nº 22, de 05 de março de 2024
+
+Requisitos comuns a todas as patologias01
+História clínica, assim como sua evolução e sinais e sintomas
+(duração, gravidade dos sintomas, presença ou não de
+evacuações);
+Exame físico abdominal detalhado, assim como manobras e
+testes com boa valia para suspeita diagnóstica;
+Indicar tratamentos já realizados (se houver);
+Presença de comorbidades;
+Descrever exames prévios de interesse clínico (laboratoriais ou
+de imagem);
+Sinais vitais atuais (FC, HGT, Tax, PA);
+Indicar se uso de oxigênio complementar, elencando o
+dispositivo e fluxo;
+Elencar como procede-se o trauma (se houver – elencando o
+material);
+Elencar terapia realizada pela unidade solicitante.
+21
+ACESSO HOSPITALAR
+Observação: Dependendo da especialidade alguns critérios são
+modificados. Ver Resolução CIB Nº 22 - Protocolo. 
+Fluxo de acesso02
+Em caso de urgência: o médico plantonista  avalia,
+considera os critérios de elegibilidade e exclusão, solicita o
+encaminhamento ou avaliação diretamente para a Central
+Estadual de Regulação Hospitalar (CERH), que determinará
+o Hospital de Referência para encaminhamento, conforme
+tomada de decisão da CERH.
+Orientaçõesbásicas
+
+22
+EXAMES DE MÉDIA E ALTA COMPLEXIDADE
+PROTOCOLO
+TOMOGRAFIA DE CRÂNIO
+TOMOGRAFIA DE TÓRAX 
+TOMOGRAFIA DE COLUNA
+TOMOGRAFIA DE SEIOS DA FACE
+TOMOGRAFIA DO ABDOME SUPERIOR
+TOMOGRAFIA DE PELVE
+TOMOGRAFIA DE ARTICULAÇÕES
+TOMOGRAFIA DE ARTICULAÇÕES 
+ANGIOTOMOGRAFIA
+CATETERISMO CARDÍACO
+COLANGIOPANCREATOGRAFIA
+ENDOSCÓPICA RETRÓGRADA (CPRE)
+RESSONACIA NUCLEAR MAGNÉTICA DE
+ABDOMEN
+RESSONACIA NUCLEAR MAGNÉTICADE
+ARTICULAÇÕES
+RESSONACIA NUCLEAR MAGNÉTICA DE
+COLUNA VERTEBRAL
+RESSONACIA NUCLEAR MAGNÉTICA DE
+CRÂNIO E ENCÉFALO 
+RESSONACIA NUCLEAR MAGNÉTICA DE
+PELVE
+RESSONACIA NUCLEAR MAGNÉTICA DE
+TÓRAX 
+TESTE ERGOMÉTRICO
+USG ABDOMINA
+USG DE ARTICULAÇÕES
+USG COM DOPPLER DE BOLSA ESCROTAL 
+USG DE REGIÃO CERVICAL
+USG GINECOLÓGICO 
+USG DE GLÂNDULAS PARÓTIDAS 
+USG INGUINAL / PAREDE ABDOMINAL
+USG DE MAMAS
+USG OBSTÉTRICO
+USG OBSTÉTRICO COM
+DOPPLER/MORFOLÓGICA
+USG OSTEOMUSCULAR 
+USG DE PARTES MOLES
+USG PÉLVICO MASCULINO - PRÓSTATA
+USG DE TIREÓIDE
+USG TRANSRETAL COM BIÓPSIA DE
+PRÓSTATA 
+USG DE VIAS URINÁRIAS
+USG TRANSFONTANELA/CRÂNIO
+USG COM DOPPLER COLORIDO DE VASOS
+HOLTER 24 HORAS 
+ESTUDO URODINÂMICO
+UROGRAFIA EXCRETORA
+ECOCARDIOGRAMA TRANSTORÁCICO
+MONITORIZAÇÃO AMBULATORIAL DA
+PRESSÃO ARTERIAL (MAPA)
+ECOCARDIOGRAMA DE ESTRESSE
+ECOCARDIOGRAMA TRANSESOFÁGICO 
+Resolução CIB-PB nº 20, de 05 de março de 2024
+
+Pré- requisitos mínimos para asolicitação dos exames:01
+História clínica sucinta, elencando algum dos pontos que
+se enquadre como indicação, elucidando data e
+evolução dos sintomas, perfil do paciente e
+comorbidades;
+Medicamentos em uso ou terapia já realizada
+previamente;
+Exame físico detalhado, com uso de escalas e scores;
+Exames de imagem prévios (se existentes);
+O paciente deve ter como suspeita diagnóstica uma
+das indicações contidas no protocolo.
+Observações02
+Cada exame da MAC tem uma indicação específica;
+A história clínica detalhada é necessária;
+Observar os pré-requisitos mínimos de cada exame;
+Identificar os profissionais que podem solicitar;
+Inserir o paciente no SISREG com as informações
+pertinentes presentes no protocolo, observando os EAS
+(Estabelecimentos de Assistência à Saúde) de
+referência no Estado da Paraíba.
+23
+EXAMES DE MÉDIA E ALTA COMPLEXIDADE
+Orientaçõesbásicas
+
+24
+CIRURGIA ENDOMETRIOSE
+PROTOCOLO
+Contexto
+A endometriose é uma ginecopatia benigna comum, definida pela presença de
+glândulas e estroma endometriais fora da cavidade uterina com predomínio, mas
+não exclusivo, na pelve feminina. Assim, frequentemente é encontrada no peritônio
+pélvico, mas também pode ser vista em ovários, septo retovaginal e ureter, sendo
+raro na bexiga, pericárdio e na pleura.
+O reconhecimento clínico dos sintomas relacionados a endometriose é um
+instrumento imprescindível para o diagnóstico da doença, mas é necessário a
+utilização de ferramentas auxiliares para a confirmação do diagnóstico. 
+O marcador sorológico CA-125 não é usado para diagnóstico, mas é importante
+para o acompanhamento e evolução da doença.
+Os exames de imagem utilizados para fins de diagnóstico são: a ultrassom
+transvaginal com preparo intestinal e a ressonância magnética de abdome e pelve
+com preparo intestinal, e a videolaparoscopia que atualmente é indicada, para o
+diagnóstico apenas em pacientes que apresentam exames normais e falha no
+tratamento clínico.
+CID-10 contempladas:
+N80.0 Endometriose do útero
+N80.1 Endometriose do ovário
+N80.2 Endometriose da trompa de
+Falópio
+N80.3 Endometriose do peritônio
+pélvico
+•N80.4 Endometriose do septo
+retovaginal e da vagina
+• N80.5 Endometriose do intestino
+• N80.8 Outras endometriose
+Resolução CIB-PB nº 17, de 05 de março de 2024
+
+25
+Orientaçõesbásicas
+CIRURGIA ENDOMETRIOSE
+Fluxograma de de elegibilidade ao tratamento cirúrgico de endometriose
+Fluxo regulatório
+• Hemograma;
+• Ureia e Creatinina;
+• Enzimas hepáticas (AST, ALT, FA, GGT);
+• Coagulograma;
+• Eletrólitos;
+• Glicemia;
+• Sorologias para hepatite B, C e HIV;
+• Beta-HCG para mulheres em idade fértil;
+• Sumário de urina;
+• USG transvaginal com preparo intestinal;
+• Ressonância magnética com preparo
+intestinal;
+• Eletrocardiograma;
+• Colpocitologia oncótica.
+Exames pré - peratórios obrigatórios
+
+26
+CIRURGIA BARIÁTRICA
+PROTOCOLO
+Contexto
+Critérios de Elegibilidade
+Critérios de exclusão 
+Limitação intelectual significativa;
+Pacientes com transtornos
+psiquiátricos não controlados;
+Presença de condução clínica que se
+oponha à sobrevida do procedimento
+cirúrgico;
+Falta de compreensão por parte do
+paciente e dos familiares sobre o
+procedimento que irá realizar.
+Exames pré-operatórios mínimos obrigatórios
+Hemograma, eletrólitos, coagulograma, glicemia,
+perfil lipídico, enzimas hepáticas, ureia e
+creatinina, ácido úrico, ferro, ferritina, TSH e T4
+livre, sorologias para Hepatite B, C e HIV, Beta-
+HCG para mulheres em idade fértil.
+Outros exames: endoscopia digestiva alta
+compesquisa de H. Pilory, USG de abdômen total,
+eletrocardiograma, Raio-x de
+tórax, espirometria.
+A obesidade, doença crônica classificada como pandemia, tem sua etiologia  multifatorial
+e é relacionada a fatores genéticos, sociais, endócrinos e ambientais. É entendida como um
+estado de armazenamento excessivo de gordura corporal em que há na sua grande
+maioria um aumento excessivo do apetite. Estima-se que no mundo haja mais de 1,5 bilhão
+de pessoas com critérios para obesidade.
+Resolução CIB-PB nº 19, de 05 de março de 2024
+
+27
+CIRURGIA BARIÁTRICA
+Fluxograma de elegibilidade e encaminhamento a programa de cirurgia
+bariátrica:
+Orientaçõesbásicas
+
+28
+MAMOPLASTIA REDUTORA
+PROTOCOLO
+Contexto
+Conforme Resulução CIB-PB nº 97 de 2024, a hipertrofia mamária comumente associada
+à sofrimento físico, é caracterizada por mamas de volume exagerado e desproporcional
+ao biotípo da pessoa. A hipertrofia mamária interfere na qualidade de vida, pois além de
+causar disfunções físicas, pode também trazer transtornos psicológicos, como a sensação
+de inadequação, baixa autoestima e imagem corporal negativa.
+Critérios de inclusão Critérios de exclusão
+Desejo de ser submetida à cirurgia;
+IMC  ≤ 30
+Indicação para mamoplastia redutora
+(pelo menos dois critérios dos citados
+abaixo:
+-> Dor recorrente nas costas,
+pescoço ou ombros;
+-> Lesões cutâneas crônicas
+recorrente nas mamas ou no tórax;
+-> Sulco de pressão da alça do sutiã
+nos ombros devido ao peso do tecido
+mamário;
+-> Sintomas neurológicos associados
+à compressão do plexo braquial dos
+membros superiores;
+-> Prejuízo psicossocial e baixa
+autoestima associada ao tamanho
+das mamas.
+Lactação atual ou recente;
+Presença de nódulos mamários não
+avaliados ou microcalcificações
+suspeitas;
+Risco cirúrgico devido à doenças
+sistêmicas;
+Incapacidade de compreender as
+limitações e possíveis complicações do
+procedimento;
+Tabagismo;
+IMC > 30;
+Uso crônico de corticóides;
+Mamoplastia prévia;
+Doença mamária/nódulo mamário à
+esclarecer ou com necessidade de
+tratamento complementar.
+Resolução CIB-PB nº 97, de 05 de junho de 2024
+
+29
+Fluxo de acesso
+MAMOPLASTIA REDUTORA
+Orientaçõesbásicas
+Hemograma
+Coagulograma 1 e 2
+Glicemia
+Ureia
+Creatinina
+Eletrocardiograma
+Ultrassonografia de mamas e/ou mamografia (acima de 40 anos);
+Espirometria (se paciente de alto risco ou doença pulmonar grave);
+Eletroforese de hemoglobina
+Exames pré-operatórios obrigatórios
+Observação: Deve ser considerado o pactuado no PAES
+
+30
+DOENÇA ARTERIAL OBSTRUTIVA
+PERIFÉRICA (DAOP)
+PROTOCOLO
+Contexto
+Conforme Resolução CIB-PB nº 98 de 2024, a doença arterial periférica (DAP),
+também conhecida como doença arterial obstrutiva crônica (DAOP), é uma doença
+potencialmente grave, marcada pela obstrução ou redução do fluxo em um ou mais
+segmentos arteriais responsáveis pela nutrição dos membros inferiores. O
+reconhecimento da DAOP é crucial, dado o seu frequente vínculo com eventos como
+infarto do miocárdio e acidente vascular encefálico (AVE).
+Classificação (CID-10) contemplada:
+I70 Aterosclerose
+I70.0 Aterosclerose da aorta
+I70.2 Aterosclerose das artérias das extremidades
+I70.8 Aterosclerose de outras artérias
+I70.9 Aterosclerose generalizada e não especificada
+I73 Outras doenças vasculares periféricas
+I73.1 Tromboangeíte obliterante (Doença de Buerger)
+I73.8 Outras doenças vasculares periféricas especificadas
+I73.9 Doença vascular periférica não especificada
+A regulação é feita pelo município onde o paciente reside. A Atenção Primária à
+Saúde (APS) realiza o primeiro atendimento ao paciente, verificando a necessidade
+de encaminhamento para a atenção especializada. O encaminhamento médico
+deve descrever o quadro clínico completo do paciente, bem como os exames
+complementares realizados. A regulação municipal insere o paciente no SISREG
+estadual e aguarda a liberação da vaga para consulta.
+Fluxo de acesso
+Resolução CIB-PB nº 98, de 05 de junho de 2024
+
+Consulta com o cirurgião vascular
+Macro I: Hospital Edson Ramalho
+Macro II: Hospital de Clínicas de Campina Grande
+Macro III: Hospital Distrital Deputado Manoel Gonçalves
+de Abrantes (Sousa)
+Obs 1: Acesso via SISREG.
+Obs 2: Em caso de dúvidas fazer contato via Núcleo
+Interno de Regulação (NIR) para providência de
+teleinterconsulta com especialista (Telemedicina).
+Procedimentos endovasculares
+Macro I: Hospital Metropolitano
+Macro II: Hospital de Trauma de Campina Grande
+Macro III: Hospital Janduhy Carneiro
+Obs: Deverá ser anexado a APAC de encaminhamento,
+assinado pelo médico especialista (cirurgião
+vascular/angiologista) juntamente aos exames
+complementares, documentos pessoais e comprovante de
+residência.
+A regulação de procedimentos endovasculares, tais como
+arteriografia de membros, arteriografia cerebral,
+aortografia, flebografia, angioplastia de membros e
+revascularização de membros é realizada por meio do e-
+mail regulacaoestadual.pb@gmail.com
+31
+CIRURGIA  DAOP
+Orientaçõesbásicas
+
+32
+CIRURGIA DE CATARATA
+PROTOCOLO
+Contexto
+Conforme Resolução CIB-PB nº 94 de 2024, se for identificado opacificação da
+cápsula posterior do cristalino (OCP) (diminuição da acuidade visual) após cirurgia
+de catarata, pode ser realizado encaminhamento para procedimento não cirúrgico
+de capsulotomia Yale Laser.
+Pacientes com baixa progressiva da
+visão, visão embaçada, com piora da
+acuidade para longe e melhora para
+perto;
+Cataratas traumáticas;
+Cataratas de origem metabólica;
+Acuidade visual mínima de 20/40;
+Leucocoria.
+Pacientes com outras patologias oculares
+que inviabilizem a melhora da acuidade
+visual após a cirurgia de catarata;
+Pacientes com patologias sistêmicas que
+de acordo com a avaliação realizada
+pelo protocolo de risco cirúrgico
+cardiovascular não estejam aptos para
+realização da cirurgia.
+Exames pré-operatórios
+Hemograma;
+Glicemia;
+Coagulograma;
+Biometria ocular;
+ECG+risco cirúrgico.
+Critérios de inclusão Critérios de exclusão
+Resolução CIB-PB nº 95, de 05 de junho de 2024
+Resolução CIB-PB nº 94, de 05 de junho de 2024
+Conforme Resolução CIB-PB nº 95 de 2024, a grande maioria dos casos de catarata
+acontece como parte do processo de envelhecimento, chamada catarata senil, mas
+é possível desenvolver a doença como consequência de traumatismos oculares, de
+origem genética, do uso inadequado de medicamentos, complicações ou excesso de
+exposição à luz solar. Algumas doenças, como rubéola, sífilis ou toxoplasmose durante
+a gravidez, podem fazer com que o bebê nasça com catarata (catarata congênita).
+Observação: Verifique também outras indicações e fluxograma no Protocolo de
+capsulotomia Yag laser (Resolulçao CIB-PB 94/2024)
+Capsulotomia Yag laser
+
+33
+Fluxo de acesso
+CIRURGIA DE CATARATA
+Orientaçõesbásicas
+Observação 1: Pacientes portadores de catarata em ambos os olhos e que irão realizar
+a terapia cirúrgica em ambos os olhos, devem aguardar um intervalo de no mínimo 15
+dias entre os dois procedimentos cirúrgicos.
+Observação 2: Pacientes que possuem ambas as condições, catarata e pterígio, ou irão
+se submeter à terapia cirúrgica em ambas as condições, devem ser submetidos
+inicialmente a terapia cirúrgica de pterígio, havendo um intervalo de no mínimo 30 dias,
+para o  tratamento cirúrgico de catarata (Catarata e Pterígio apenas via REGNUTES).
+Observação 3: A solicitação para a regulação estadual deve conter a classificação em
+relação à localização e maturidade da catarata, conforme descrito no protocolo.
+
+
+34
+CIRURGIA DE PTERÍGIO
+PROTOCOLO
+Contexto
+Conforme Resolução CIB-PB nº 96 de 2024, o pterígio é um crescimento subpitelial
+fibrovascular triangular de tecido conjuntivo bulbar degenerativo sobre limbo com
+invasão até a córnea, tanto em extensão quanto em profundidade. O pterígio forma
+uma adulteração da conjuntiva que cresce sobre a superfície da córnea em direção
+à pupila. Por esta razão, muitas vezes, os doentes referem-se ao pterígio como uma
+espécie de “carne crescida nos olhos” ou simplesmente, “carne nos olhos”.
+Desconforto ocular;
+Inflamação conjuntival;
+Diminuição da visão secundária ao astigmatismo induzido;
+Progressão do pterígio em direção ao eixo visual;
+Motilidade ocular restrita.
+ 
+Exames pré-operatórios
+Hemograma;
+Glicemia;
+Coagulograma 1 e 2;
+ECG+risco cirúrgico.
+Critérios de inclusão
+Resolução CIB-PB nº 96, de 05 de junho de 2024
+Acompanhamento pós-operatório
+Para garantir a continuidade do cuidado e evitar complicações decorrentes da
+cirurgia, o acompanhamento pós-operatório deve ser realizado com 1, 15 e 30
+dias após a cirurgia. 
+
+35
+Fluxo de acesso
+CIRURGIA DE PTERÍGIO
+Orientaçõesbásicas
+Observação 1: Pacientes portadores de pterígio em ambos os olhos e que irão realizar a
+terapia cirúrgica em ambos os olhos, devem aguardar um intervalo de no mínimo 15 dias
+entre os dois procedimentos cirúrgicos.
+Observação 2: Pacientes que possuem ambas as condições, catarata e pterígio, ou irão
+se submeter à terapia cirúrgica em ambas as condições, devem ser submetidos
+inicialmente a terapia cirúrgica de pterígio, havendo um intervalo de no mínimo 30 dias,
+para o  tratamento cirúrgico de catarata (Catarata e Pterígio apenas via REGNUTES).
+Observação 3: A solicitação para a regulação estadual deve conter a classificação em
+relação ao grau de lesão conforme descrito no protocolo.
+
+36
+CIRURGIA ELETIVAS - Programa Opera Paraíba
+MANUAL
+Contexto
+O Programa Estadual Opera Paraíba foi criado com o propósito de promover
+capacidade de resposta satisfatória às demandas de cirurgias eletivas e reduzir as
+filas de espera. O Programa contempla todo o processo cirúrgico, incluindo
+avaliação, pré-operatório, avaliação especializada e pós-operatório. Nesse
+contexto, o manual com orientações para as cirurgias eletivas do Programa Estadual
+Opera Paraíba foi pactuado por meio da Resolução CIB- PB nº 99 de 2024.
+Lista de especialidades contempladas:
+I Macrorregião
+Cirurgia geral
+Ginecologia
+Urologia
+Pequenas cirurgias
+Oftalmologia
+Ortopedia
+Vascular
+Coloproctologia
+Cirurgia pediátrica
+Cirurgia do aparelho
+digestivo
+Mastologia 
+Endoscopia
+ginecológica
+Otorrinolaringologia
+Cirurgia vascular
+Cirurgia toráxica
+Resolução CIB-PB nº 99, de 05 de junho de 2024
+Observações: 
+Verificar no respectivo protocolo os procedimentos ofertados para cada
+especialidade e hospital executante.
+Cirurgias oftalmológicas de maior complexidade serão realizadas em clínicas
+terceirizadas, respeitando o princípio de regionalização.
+II Macrorregião
+Cirurgia geral
+Cirurgia do aparelho
+digestivo
+Cirurgia pediátrica
+Otorrinolaringologia
+Mastologia
+Urologia
+Cirurgia de cabeça e
+pescoço
+Coloproctologia
+Ginecologia
+Ortopedia
+Cirurgia vascular
+Pequenas cirurgias
+Neurologia
+Odontologia
+Proctologia
+ 
+III Macrorregião
+Cirurgia geral
+Pequenas cirurgias
+Cirurgia do aparelho
+digestivo
+Cirurgia vascular
+Urologia
+Ginecologia
+Oftalmologia
+Otorrinolaringologia
+Cirurgia pediátrica
+Coloproctologia
+Ortopedia
+Cirurgia plástica
+
+37
+Orientaçõesbásicas
+Cadastro do paciente no sistema regulatório
+Fluxo de acesso
+CIRURGIA ELETIVAS - Programa Opera Paraíba
+Observação 1: Cirurgias do grupo 1 podem ser inseridas diretamente no SISREG;
+Observação 2: Cirurgias do grupo 2 é necessária a inserção de solicitação via SISREG e
+só após retornarem aptos das avaliações que devem ser inseridos no REGNUTES.
+Observação 3: Cirurgias do grupo 3 podem ser realizadas no momento da avaliação
+pré-operatória, se considerado apto.
+
+38
+Orientaçõesbásicas
+Fluxograma de atendimento
+CIRURGIA ELETIVAS - Programa Opera Paraíba
+
+39
+Definições
+Absenteísmo no SUS 
+O absenteísmo é identificado em diversos contextos, sendo definido, no setor
+saúde, como a falha no atendimento ou o não atendimento do usuário nos
+serviços de saúde. E, ainda, o absenteísmo de usuários consiste no ato de não
+comparecer às consultas e/ou aos procedimentos agendados, sem qualquer
+comunicação prévia ao local de realização.
+Classificação de risco
+Processo sistemático, que identifica e classifica a necessidade do usuário,
+baseado em critérios ou protocolos previamente estabelecidos, considerando o
+potencial de risco, agravos à saúde, grau de sofrimento e vulnerabilidade.
+Complexo regulador
+Forma de organização das ações de regulação do acesso, sendo composto
+pelo conjunto articulado de estruturas operacionais, denominadas centrais de
+regulação, que podem estar organizadas em Central de Regulação
+Ambulatorial, Central de Regulação Hospitalar e Central de Regulação das
+Urgências.
+Acolhimento
+Escuta ética e adequada das necessidades de saúde do usuário no momento de
+procura ao serviço de saúde e na prestação de cuidados com a finalidade de
+atender à demanda com resolutividade e responsabilidade.
+Apoio matricial 
+Suporte técnico especializado que é ofertado a uma equipe interdisciplinar de
+saúde a fim de ampliar seu campo de atuação e qualificar suas ações,
+invertendo a lógica da fragmentação dos saberes;
+Critérios de encaminhamento
+Padrões estabelecidos com objetivo de referenciar os usuários para outros
+serviços e/ou níveis de atenção, conforme organização da Rede de Atenção à
+Saúde.
+
+40
+Definições
+Fluxo de acesso 
+Desenho do acesso às ações e serviços de saúde, pactuados no território, com
+base nas necessidades da população e na organização da Rede de Atenção à
+Saúde.
+Emergência
+Constatação médica de condições de agravo a saúde que impliquem
+sofrimento intenso ou risco iminente de morte, exigindo, portanto,
+tratamento médico imediato
+Fila de espera 
+Processo ativo e dinâmico que organiza, prioriza e monitora a relação dos
+usuários que necessitam de um mesmo atendimento, considerando a
+classificação de risco e os critérios de encaminhamento, de acordo com os
+protocolos de regulação e a gestão do cuidado. A fila de espera ocorre sempre
+que a procura por determinado serviço é maior que a capacidade do sistema
+de prover os serviços. 
+Gestão da clínica
+Práticas assistenciais e gerenciais, com a finalidade de melhorar a qualidade da
+atenção e construir práticas clínicas eficazes e com menos riscos ao usuário e
+aos profissionais, sendo desenvolvidas a partir da caracterização do perfil do
+usuário e por meio da corresponsabilização das equipes e avaliação de
+indicadores assistenciais.
+Gerenciamento de leito
+Dispositivo para otimização da utilização dos leitos, aumentando a rotatividade
+dentro de critérios técnicos, visando diminuir o tempo de internação
+desnecessário e abrir novas vagas para demandas represadas;
+Efeito velcro
+Vinculação definitiva dos usuários na atenção ambulatorial especializada,
+independente da gravidade do seu quadro. A falta de coordenação entre a APS
+e a atenção ambulatorial especializada gera uma propensão para que o
+especialista se aproprie definitivamente da pessoa a ele referida.
+
+41
+Núcleo Interno de Regulação (NIR)
+Estrutura operacional de regulação da unidade hospitalar, que atua na
+interface com as centrais de regulação, executando práticas de regulação em
+seu âmbito.
+Oferta
+Quantidade de ações e serviços de saúde disponíveis no território, em
+determinado espaço de tempo.
+Portas de entrada
+Serviços de atendimento inicial à saúde do usuário do SUS, tais como os serviços
+de atenção primária, de atenção às urgências e emergências, de atenção
+psicossocial e os serviços especiais de acesso aberto.
+Práticas de regulação
+Atividades articuladas entre as estruturas operacionais de regulação e os pontos
+de atenção, de modo a definir, organizar e acompanhar o fluxo dos usuários e o
+acesso às ações e serviços de saúde.
+Protocolo de regulação do acesso
+Conjunto de diretrizes destinado a subsidiar a organização do processo de
+regulação, promovendo a utilização adequada e racional das ações e serviços
+de saúde, nos diversos níveis de atenção, sendo composto por critérios de
+encaminhamento, classificação de risco, fluxo de acesso e outros instrumentos,
+de acordo com a necessidade local.
+Ponto de atenção
+Espaços onde se ofertam determinados serviços de saúde, por meio de uma
+produção singular, como uma unidade ambulatorial especializada, uma unidade
+de atenção domiciliar, uma unidade de atenção paliativa, etc.;
+Refere-se ao leito específico (de UTI, enfermaria clínica e cuidados
+prolongados), dedicado às portas de entrada de urgência, que possui o suporte
+necessário para os usuários com indicação do cuidado definida e/ou com
+necessidade de internação para continuidade da assistência.
+Leito de retaguarda
+Definições
+
+42
+Protocolo Clínico e Diretrizes Terapêuticas (PCDT) 
+Documento que estabelece: critérios para o diagnóstico da doença ou do agravo
+à saúde; o tratamento preconizado, com os medicamentos e demais produtos
+apropriados, quando couber; as posologias recomendadas; os mecanismos de
+controle clínico; e o acompanhamento e a verificação dos resultados
+terapêuticos, a serem seguidos pelos gestores do SUS.
+Tratamento Fora do Domicílio (TFD) 
+Ajuda de custo a ser fornecida aos pacientes que dependam de tratamento fora
+de seu domicílio, mediante garantia de atendimento no município de referência.
+As despesas permitidas pelo TFD são relativas ao transporte aéreo, terrestre e
+fluvial do paciente e seu acompanhante, bem como diárias para alimentação e
+pernoite, devendo ser autorizadas de acordo com a disponibilidade orçamentária
+do município ou estado concedente. 
+Urgência
+Ocorrência imprevista de agravo a saúde com ou sem risco potencial a vida, cujo
+portador necessita de assistência médica imediata.
+Malha que integra os diversos pontos de atenção em determinado território,
+organizando-os sistematicamente para que os diferentes níveis e densidades
+tecnológicas estejam articulados e adequados de forma regulada para o
+atendimento ao usuário;
+Rede de Atenção à Saúde
+Definições
+
+43
+MONITORAMENTO E AVALIAÇÃOFERRAMENTAS
+Cadastro Nacional de Estabelecimentos de Saúde (CNES) 
+Trata-se do cadastro oficial do Ministério da Saúde (MS) no tocante à
+realidade da capacidade instalada e mão-de-obra assistencial de saúde no
+Brasil em estabelecimentos de saúde públicos ou privados, com convênio SUS ou
+não.
+Boletim de Produção Ambulatorial (BPA)
+Aplicativo de captação do atendimento ambulatorial composto de dois módulos
+de captação, BPA consolidado (BPA-C) e BPA individualizado (BPA-I).
+Autorização de Procedimentos Ambulatoriais (APAC)
+Aplicativo de captação do atendimento ambulatorial no qual são registrados os
+procedimentos que exigem autorização prévia do gestor local para sua
+execução. Neste aplicativo é digitada a maioria dos procedimentos da alta
+complexidade (AC) e alguns da média complexidade (MC)
+Sistema de Gerenciamento da Tabela de Procedimentos do SUS
+(SIGTAP)
+Permite o acompanhamento sistemático, inclusive com série histórica, das
+alterações realizadas a cada competência/mês, detalhando os atributos de
+cada procedimento, bem como compatibilidades e relacionamentos.
+Registro de Ações Ambulatoriais de Saúde (RAAS)
+Aplicativo de captação do atendimento ambulatorial no qual são registrados
+procedimentos de atenção psicossocial financiados por meio de incentivos da
+política da Rede de Atenção Psicossocial (RAPS).
+
+44
+MONITORAMENTO E AVALIAÇÃOFERRAMENTAS
+Ficha de Programação Orçamentária (FPO)
+Aplicativo que possibilita ao gestor local registrar a programação física-
+orçamentária ambulatorial de cada estabelecimento de saúde, sob sua gestão, que
+presta atendimento ao SUS. A programação deve estar coerente com o
+planejamento anual das ações e serviços e baseada em contrato/convênio com o
+SUS.
+Banco de Dados do Sistema de Informação Ambulatorial (BDSIA)
+Tabela que contém todos os procedimentos, atributos e regras vigentes na
+competência de processamento, definidas no Sistema de Gerenciamento da
+Tabela de Procedimentos do SUS - SIGTAP a cada mês, e que possibilitam o
+processamento da produção ambulatorial. O BDSIA é disponibilizado no (Portal
+do SIA) para download
+mensalmente, possibilitando a atualização mensal dos sistemas.
+Transmissor
+Aplicativo que possibilita o envio dos arquivos do banco de dados local dos
+sistemas de processamento dos dados de atendimentos no SUS, visando alimentar
+o Banco de Dados Nacional dos Sistemas de Informação da Atenção à Saúde.
+Autorização de Internação Hospitalar (AIH)
+Instrumento de registro utilizado por todos os gestores e prestadores de serviços
+do SUS e apresenta como característica a proposta de pagamento por valores
+fixos dos procedimentos médico hospitalares onde estão inseridos os materiais que
+devem ser utilizados, os procedimentos que são realizados, os profissionais de
+saúde envolvidos e estrutura de hotelaria. Utilizado no monitoramento da
+utilização e qualidade da atenção curativa individual e morbidade e mortalidade
+hospitalar
+
+Apoio Matricial da Regulação
+Projeto REAP QUALI/PB
+45
+I MACRORREGIÃO
+Angélica Costa Vicente
+ Izanilde Barbosa da Silva 
+Janiza Carvalho da Costa 
+Rafaela Raulino Nogueira
+II MACRORREGIÃO
+ Merlayne Pâmela de Oliveira e Silva 
+Cleiton Charles da Silva
+Maria das Neves Silva Neta
+Sofia de Araújo Monteiro
+III MACRORREGIÃO
+Janaína Lúcio Dantas
+ Jucivânia Pereira de Souza
+ Wandresom Inácio Martins
+Mara Sinthya de Sousa Martins
+ Ana Amélia da Fonseca Pinheiro de Sá
+Vanessa Rodrigues Fernandes
+Pauliany Alencar de Souza Pereira 
+Coordenação 
+Alane Andrelino Ribeiro
+contato: apoiadoresgerav@gmail.com 
+
+46
+S e c r e t á r i a  d o  E s t a d o  d a
+S a ú d e
+Referências
+Brasil. Portaria GM/MS nº 1.604, de 18 de outubro de 2023. Política Nacional de
+Atenção Especializada em Saúde (PNAES). 
+Brasil. Documento Disparador. Subsídios para construção da Política Nacional
+de Atenção Especializada em Saúde. Seminário Internacional de Atenção
+Especializada em Saúde. 2023.
+Fato, Marco & Tanfani, Elena & Testi, Angela & Valente, Roberto. SWALIS: A Web-
+based System to Manage and Audit Elective Surgery Waiting Lists. 2008.
+Resoluções da Comissão Intergestores Bipartite - CIB. 2024. Disponível em:
+https://paraiba.pb.gov.br/diretas/saude/consultas/resolucoes-
+cib/resolucoes-2024 
+Mendes EV. A construção social da atenção primária à saúde. Brasília: Conselho
+Nacional dos Secretários de Saúde, 2015
+S e c r e t á r i a  d o  E s t a d o  d a
+S a ú d e

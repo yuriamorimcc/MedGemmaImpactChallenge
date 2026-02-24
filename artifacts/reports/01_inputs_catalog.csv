@@ -1,0 +1,31 @@
+path,ext,bytes,classification,md5_10
+Apresentação.md,.md,7289,artifact,9e7faab31c
+Checklist Oftalmologico + Schema V1.md,.md,24283,artifact,2459127381
+Fundamentação tecnica.md,.md,8084,artifact,71b689e57a
+JSON Schema + Mapa de regras.md,.md,19255,artifact,34cc4f6c72
+Plano checklist + Schema.md,.md,5606,artifact,3ea1505371
+Plano de ação.md,.md,7901,artifact,3cf446eb15
+artifacts/checklists/checklist_v1.yaml,.yaml,2730,artifact,0bb262b9a4
+artifacts/reports/00_phase0_setup.md,.md,873,artifact,fa62df671a
+artifacts/schema/schema_v1.json,.json,6216,artifact,c9f0a31b3c
+generate_dataset.py.md,.md,27176,artifact,85df512364
+inputs/docs_raw/Apresentação.md,.md,7289,input,9e7faab31c
+inputs/docs_raw/Checklist Oftalmologico + Schema V1.md,.md,24283,input,2459127381
+inputs/docs_raw/Fundamentação tecnica.md,.md,8084,input,71b689e57a
+inputs/docs_raw/JSON Schema + Mapa de regras.md,.md,19255,input,34cc4f6c72
+inputs/docs_raw/Plano checklist + Schema.md,.md,5606,input,3ea1505371
+inputs/docs_raw/Plano de ação.md,.md,7901,input,3cf446eb15
+inputs/docs_raw/generate_dataset.py.md,.md,27176,input,85df512364
+inputs/docs_raw/rules_engine.py.md,.md,16609,input,a8a9e13b27
+inputs/docs_raw/validate_dataset.py.md,.md,15986,input,9d6b89ef25
+knowledge/context/IA Médica na Ponta do Cuidado_ Rio.pdf,.pdf,354087,artifact,49f347f94b
+knowledge/core/Mapeamento de Dados para IA Médica SUS.pdf,.pdf,272888,artifact,4064c9cdf5
+knowledge/core/MedGemma SISREG_ Seleção de Modelo.pdf,.pdf,310303,artifact,5cf265ef0d
+knowledge/core/Pesquisa Regulação SUS_ Fontes Públicas.pdf,.pdf,323090,artifact,30196ab25e
+knowledge/core/Regulação Oftalmológica SUS_ Base Normativa.pdf,.pdf,317295,artifact,020d1a9595
+requirements.txt,.txt,371,artifact,0dc14cd8b6
+rules_engine.py.md,.md,16609,artifact,a8a9e13b27
+scripts/generate_dataset.py,.py,24567,artifact,1d6dbe91fe
+scripts/rules_engine.py,.py,14786,artifact,255c868d32
+scripts/validate_dataset.py,.py,11839,artifact,18d438e499
+validate_dataset.py.md,.md,15986,artifact,9d6b89ef25

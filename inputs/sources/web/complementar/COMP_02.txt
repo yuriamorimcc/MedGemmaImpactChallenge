@@ -1,0 +1,1705 @@
+ 
+ 
+ 
+Manual de Utilização do SISREG 
+Manual de Utilização SISREG 
+Diretoria de Planejamento, Controle e Avaliação do SUS 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+ 
+ 
+ 
+Manual de          
+Utilização SISREG 
+ 
+ 
+                                                Perfil Regulador 
+ 
+
+
+ 
+ 
+ 
+Página 2 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+Manual de Utilização do SISREG – Perfil Regulador 
+SUMÁRIO 
+ 
+1. NOMENCLATURAS .............................................................................................................. 4 
+2. ORIENTAÇÕES GERAIS ........................................................................................................ 5 
+3. RESUMO - DIRETRIZES PARA OPERACIONALIZAÇÃO DAS CENTRAIS DE REGULAÇÃO .... 7 
+3.1 Objetivo das Diretrizes – SISREG .................................................................................... 7 
+3.2 Onde é a porta de entrada do usuário ........................................................................... 7 
+3.3 Quem é o Complexo Regulador Estadual....................................................................... 7 
+3.4 Conceitos: Rotina, Prioridade e Urgência ...................................................................... 7 
+3.4.1 Rotina ........................................................................................................................... 8 
+3.4.2 Prioridade .................................................................................................................... 8 
+3.4.3 Urgência ....................................................................................................................... 9 
+3.4.4 Procedimentos 100% regulados ................................................................................. 9 
+3.5 Lista de Espera e Marcação de Consultas e Exames .................................................... 10 
+3.5.1 Lista de Espera ........................................................................................................... 10 
+3.5.2 Marcação de Consultas e Exames ............................................................................. 10 
+3.6 Agendamento de Retorno para Consultas Especializadas .......................................... 10 
+3.6.1 Critérios ..................................................................................................................... 10 
+3.7 Situações em que podem ocorrer Cancelamento de Solicitações .............................. 11 
+3.7.1 Procedimentos (solicitações) pendentes na lista de espera ................................... 11 
+3.7.2 Procedimentos (solicitações) aprovadas .................................................................. 11 
+3.7.3 Procedimentos (solicitações) inseridas inadequadamente na regulação............... 12 
+3.7.4 Tempo para cancelamento ....................................................................................... 12 
+3.8 Atribuições da Central de Regulação Ambulatorial .................................................... 12 
+4. SISREG - SISTEMA NACIONAL DE REGULAÇÃO ................................................................ 13 
+4.1 O que é o SISREG ........................................................................................................... 13 
+4.2 Adesão ........................................................................................................................... 13 
+4.3 Perfis de Acesso ............................................................................................................ 14 
+5. PERFIL: REGULADOR ......................................................................................................... 15 
+5.1 Acesso ao sistema ......................................................................................................... 15 
+5.2 Tela Inicial ..................................................................................................................... 15 
+5.2.1 Menus de Acesso ....................................................................................................... 15 
+5.2.2 Informações em tela ................................................................................................. 16 
+6. MENU AUTORIZAR ............................................................................................................ 17 
+6.1 Autorizar – Consulta Solicitações Ambulatoriais ......................................................... 17 
+6.2 Como abrir/autorizar a solicitação de procedimento ambulatorial ........................... 19 
+6.3 Enviar para a Fila de Espera .......................................................................................... 24 
+6.4 Enviar para a Regulação................................................................................................ 25 
+6.4.1 Agendamento do procedimento: com vagas disponíveis ....................................... 25 
+6.4.2 Vaga não encontrada ................................................................................................ 27 
+6.5 Deixar uma solicitação pendente ................................................................................. 28 
+
+ 
+ 
+ 
+Página 3 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+6.6 Devolver uma solicitação .............................................................................................. 28 
+6.7 Negar uma solicitação................................................................................................... 29 
+7. MENU SOLICITAR .............................................................................................................. 30 
+7.1. Como solicitar um Exame/Procedimento .................................................................... 30 
+8. MENU CONSULTA GERAL ................................................................................................. 32 
+8.1 CNS – Cartão Nacional de Saúde (CADWEB). ............................................................... 32 
+8.2 Unidades ........................................................................................................................ 33 
+8.3 Tabela SIGTAP ............................................................................................................... 33 
+9. MENU CONSULTA AMBULATORIAL ................................................................................. 34 
+9.1 CONSULTA AMB  - SOLICITAÇÕES................................................................................. 34 
+9.1.1 Como consultar uma Solicitação .............................................................................. 34 
+9.1.2 Como visualizar o histórico do campo Observações................................................ 35 
+9.1.3 Como cancelar uma solicitação na Fila de Espera .................................................... 36 
+9.1.4 Como enviar uma solicitação na Fila de Espera para a Regulação .......................... 36 
+9.2 CONSULTA AMB – PPI - COTAS ..................................................................................... 37 
+9.2.1 Como consultar a PPI ................................................................................................ 37 
+9.3 CONSULTA AMB – LIMITES/OCUPAÇÃO ...................................................................... 38 
+9.3.1 Como consultar a PPI ................................................................................................ 38 
+9.4 CONSULTA AMB – PROCEDIMENTOS ........................................................................... 40 
+9.5 CONSULTA AMB – TETOS/UNIDADES .......................................................................... 40 
+9.6 CONSULTA AMB – TETOS/PROCEDIMENTOS ............................................................... 41 
+9.7 CONSULTA AMB – COMPARATIVO PPI/TETO .............................................................. 41 
+9.8 CONSULTA AMB – AGENDADOS PELA REGULAÇÃO .................................................... 42 
+9.9 CONSULTA AMB – DEVOLVIDOS PELA REGULAÇÃO .................................................... 43 
+9.10 CONSULTA AMB – AGENDADOS PELA FILA DE ESPERA ............................................... 43 
+9.11 CONSULTA AMB – PENDENTES PELA FILA DE ESPERA ................................................. 44 
+9.12. CONSULTA AMB – MÉDIA DE ESPERA EM FILA ........................................................ 44 
+9.13. CONSULTA AMB – TRANSFERÊNCIA DE AGENDA .................................................... 45 
+9.14. CONSULTA AMB – CANCELAMENTOS ....................................................................... 45 
+9.15. CONSULTA AMB – SOLICITAÇÕES NÃO CONFIRMADAS – GERAL (FALTAS) ............ 46 
+9.16. CONSULTA AMB – SOLICITAÇÕES NÃO CONFIRMADAS – UNIDADES (FALTAS) ..... 46 
+9.17. CONSULTA AMB – BPA GERADO .............................................................................. 47 
+9.18. CONSULTA AMB – SOLICITAÇÕES PENDENTES NA FILA DE ESPERA ........................ 47 
+9.19. CONSULTA AMB – OFERTA DE VAGAS (DE PROCEDIMENTOS) ............................... 48 
+9.20. CONSULTA AMB – ARQUIVO DE AGENDAMENTO (TXT) ......................................... 50 
+10. RELATÓRIOS DE PRODUÇÃO ........................................................................................ 51 
+10.1 Relatórios de Produção: Ambulatorial ......................................................................... 51 
+10.2 Relatórios de Produção: Hospitalar ............................................................................. 51 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+Página 4 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+ 
+ 
+ 
+1. NOMENCLATURAS  
+ 
+ 
+ 
+ 
+Perfis de Acesso 
+ADMINISTRADOR: Configura o sistema. 
+SOLICITANTE: Realiza agendamentos e cancelamentos, solicita 
+para a regulação e inclui fila de espera.  
+EXECUTANTE: Confirma atendimentos via chave gerada pelo 
+sistema e imprime agendas diariamente. 
+EXECUTOR/SOLICITANTE: Realiza agendamentos e confirma 
+atendimentos e imprime agendas. 
+REGULADOR: Autoriza agendamento, devolve as solicitações 
+para exclusão ou inclusão de mais dados clínicos, verifica 
+diariamente as solicitações classificando o risco (de todas as 
+solicitações). Retira os pacientes da fila jogando-os para 
+regulação. 
+VIDEOFONISTA: Realiza agendamentos complementares 
+(suporte). 
+COORDENADOR DE UNIDADE: Realiza o gerenciamento da fila 
+de espera, cadastra afastamento, escalas, horários, etc. 
+ 
+ 
+ 
+  
+
+ 
+ 
+ 
+Página 5 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+2. ORIENTAÇÕES GERAIS 
+ 
+ 
+Filtros nas colunas : Nos 
+resultados das consultas é 
+possível fazer filtros 
+selecionando a própria coluna. 
+ 
+Campos de preenchimento 
+obrigatório que não foram 
+preenchidos: sistema mostra 
+mensagem informando os 
+campos obrigatórios. 
+ 
+Múltipla escolha. 
+ 
+Opção de única escolha. 
+ 
+Data: digite a data ou clique no 
+símbolo no canto direito do 
+campo que será mostrado o 
+calendário, com a data atual 
+selecionada. 
+ Para avançar/retroceder o 
+mês: clicar nas setas 
+  ou 
+. 
+ Para avançar/retroceder o 
+ano: clicar na seta 
+  e 
+selecionar o ano desejado. 
+ 
+
+
+ 
+ 
+ 
+Página 6 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+Caixa de Seleção: digite parte 
+do texto desejado e o sistema 
+trará automaticamente todos 
+registros que contém o texto. 
+Selecione o item desejado. 
+ Para avançar/retroceder: 
+clicar na seta 
+  ou 
+ . 
+ Para avançar para 
+próxima/ultima página: 
+clicar na seta 
+  ou 
+ . 
+ Para avançar para 
+anterior/primeira página: 
+clicar na seta 
+  ou 
+ . 
+ 
+Significado de um ícone ou 
+botão: passe o mouse sobre o 
+campo e o sistema mostrará 
+uma breve descrição. 
+ 
+ 
+Paginação: mostrada na parte 
+inferior da tela e indica a 
+quantidade de páginas. 
+ Para avançar/retroceder: 
+clicar na seta 
+  ou 
+ . 
+ O número da página 
+selecionada fica em negrito. 
+ 
+ 
+ 
+ 
+ 
+  
+
+
+ 
+ 
+ 
+Página 7 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+3. RESUMO - DIRETRIZES PARA OPERACIONALIZAÇÃO DAS CENTRAIS DE REGULAÇÃO 
+ 
+3.1 Objetivo das Diretrizes – SISREG 
+Regulamentar o processo de agendamento de consultas e exames especializados através 
+do Sistema Nacional de Regulação – SISREG em Santa Catarina 
+ 
+3.2 Onde é a porta de entrada do usuário 
+A porta de entrada do usuário no Sistema Municipal de Saúde é a Estratégia de Saúde da 
+Família e o Centro de Saúde de sua área de abrangência, sendo responsável pela 
+ordenação do acesso aos serviços especializados, tendo o SISREG como ferramenta para 
+o gerenciamento de suas cotas, organização das suas listas de espera, bem como do 
+agendamento das consultas e exames especializados da garantia de acesso; 
+ 
+3.3 Quem é o Complexo Regulador Estadual 
+O Complexo Regulador Estadual é o coordenador do acesso aos serviços especializados 
+de saúde, ambulatorial e hospitalar, sob gestão estadual e a Centrais de Regulação 
+Ambulatoriais Municipais, do acesso aos serviços especializados de saúde, ambulatoriais, 
+sob gestão municipal, incluindo todas as referências no âmbito do Estado, de acordo 
+com as pactuações previstas na PPI – Programação Pactuada e Integrada, PDR – Plano 
+Diretor de Regionalização e PDI - Plano Diretor de Investimentos de SC;  
+ 
+3.4 Conceitos: Rotina, Prioridade e Urgência 
+O acesso aos serviços especializados de saúde será definido a partir da aplicação de três 
+conceitos, que são: Rotina, Prioridade e Urgência e é a escolha do conceito que define se 
+o acesso será disponibilizado através da Regulação , ou da fila de espera. No entanto, 
+caberá ao profissional regulador classificar o risco. As cores serão aplicadas no perfil 
+regulador do SISREG.  
+ 
+ 
+ 
+
+ 
+ 
+ 
+Página 8 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+3.4.1 Rotina 
+São considerados “encaminhamentos de rotina”, todos aqueles que não possuem 
+nenhuma referência quanto à gravidade e/ou prioridade de marcação.  
+ Para os encaminhamentos de rotina haverá apenas um critério de inserção na 
+lista de espera, que é o cronológico (ordem de chegada). 
+ Os Centros de Saúde devem inserir todos os encaminhamentos de rotina na lista 
+de espera do SISREG. 
+ Os casos considerados rotina serão aqueles que obtiveram a cor verde e/ou azul 
+na classificação de risco e devem ser integralmente regulad os pela equipe da 
+Atenção Básica. 
+ 
+3.4.2 Prioridade 
+ São aqueles encaminhamentos: 
+I. Em que a demora na marcação altere sobremaneira a conduta a ser seguida; 
+ou  
+II. Cuja demora implique em quebra do acesso a outros procedimentos como, 
+por exemplo: a realização de cirurgias; 
+III. Gestantes (para atendimento aos procedimentos inerentes ao pré -natal ou 
+situações clínicas que podem agravar a gestação). 
+ Caberá aos reguladores avaliar cada situação e decidir com base nos critérios 
+clínicos e de prioridade pela aprovação, devolução, ou negação, devendo aplicar a 
+classificação de risco e ordenamento do pacientes em espera no perfil regulador.  
+ Os Centros de Saúde devem inserir todos os encaminhamentos prioritários na 
+Regulação, com justificativa clínica e hipótese diagnóstica. 
+ A prioridade no atendimento deve ser registrada pelo médico, enfermeiro,  
+outros profissionais de nível superior, ou indicada pelo Coordenador do Centro de 
+Saúde, sendo obrigatório o preenchimento da justificativa. 
+ 
+ 
+
+ 
+ 
+ 
+Página 9 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+3.4.3 Urgência 
+São os encaminhamentos que não podem, em hipótese alguma, ser inseridos e 
+aguardar em lista de espera, sob pena de graves comprometimentos clínicos e/ou 
+físicos ao usuário. São os procedimentos que o regulador classificará como vermelho 
+ou amarelo. 
+ Os Centros de Saúde devem inserir todos os encaminhamentos de urgência na 
+Regulação, com justificativa clínica e hipótese diagnóstica, fornecidas pelo médico 
+assistente. 
+ 
+3.4.4 Procedimentos 100% regulados 
+São os procedimentos que não podem ser inseridos em fila de espera e necessitam 
+da descrição da hipótese diagnóstica, justificativa clínica, além do nome do 
+profissional e o número do Conselho Profissional  correspondente. 
+ Os e ncaminhamentos prioritários e urgentes devem ser inseridos na regulação, 
+obedecendo aos fluxos de acesso vigentes, com descrição da hipótese 
+diagnóstica, justificativa clínica, além do nome do profissional e o número do 
+Conselho Profissional correspondente. 
+ O regulador aplicará a classificação de risco e somente para os procedimentos 
+100% regulados deverá ordenar no ambiente da regulação todos os casos, quais 
+sejam vermelhos, amarelos, verde ou azuis, sendo facultativo a devolução dos 
+casos azuis de volta para a atenção básica. 
+Atenção: É vetada a inserção de casos urgentes e procedimentos  100% regulados na 
+lista de espera. 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+Página 10 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+3.5 Lista de Espera e Marcação de Consultas e Exames 
+3.5.1 Lista de Espera 
+Todos os procedimentos conceituados como rotina e classificados como verde ou 
+azul, deverão ser inseridos na Lista de Espera do SISREG, gerando uma organização 
+por Centro de Saúde e por especialidade, que resultará em agendamentos de acordo 
+com a ordem cronológica e a cota de cada unidade.  
+ 
+3.5.2 Marcação de Consultas e Exames 
+A utilização do SISREG através da Central Estadual de Regulação Ambulatorial deverá 
+ser procedida somente para os procedimentos ainda sem oferta no SISREG 
+Municipal, devendo neste caso, seguir as regras de inserção da Central Estadual e 
+estar de acordo com as pactuações da PPI vigentes. 
+ 
+3.6 Agendamento de Retorno para Consultas Especializadas 
+3.6.1 Critérios 
+O agendamento de retornos será realizado, pelo marcador, obedecendo aos 
+seguintes critérios: 
+ O marcador deve verificar junto ao usuário, se  existem exames para serem 
+mostrados e se já está com os resultados; 
+ Verificar o prazo mínimo para a marcação da consulta de retorno; 
+ A solicitação de retorno deverá ser realizada com o mesmo número de cartão 
+nacional de saúde que foi realizado a primeira consulta. 
+Atenção: É facultativo para cada Central de Regulação Ambulatorial o agendamento 
+dos retornos. Podendo ser agendado pela Central de Regulação ou pelo prestador de 
+serviço.   
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+Página 11 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+3.7 Situações em que podem ocorrer Cancelamento de Solicitações 
+ 
+3.7.1 Procedimentos (solicitações) pendentes na lista de espera 
+São aqueles que ainda não foram agendados, mas guardam um lugar na lista de 
+espera para um determinado procedimento. O cancelamento desses procedimentos 
+deve ser feito pela Central de Regulação, por  meio de solicitação via email, 
+obrigatório o encaminhamento do nome do usuário, código da solicitação e o motivo 
+do cancelamento; 
+ 
+Será permitido ao Centro de Saúde excluir o usuário da Lista de Espera, quando: 
+ Ao contatá -lo, o telefone for inexistente, n ão completar a ligação ou ter sido 
+modificado por qualquer natureza; 
+ Na tentativa de localização, por meio do Agente Comunitário de Saúde, seu 
+endereço estiver errado, impedindo a sua localização; 
+ Desistir da realização do procedimento (consulta ou exame); 
+ De seu falecimento; 
+ De mudança de cidade;  
+ Houver comprovadamente, duplicidade na inserção da lista de espera. 
+ 
+3.7.2 Procedimentos (solicitações) aprovadas 
+ São aqueles que foram agendados e possuem local, data e hora de atendimento. 
+Podem ter sido marcados pela lista de espera, pela regulação, ou pelo marcador com 
+vaga na tela. O cancelamento desses procedimentos deve ser feito atendendo 
+solicitação do usuário, (que deverá devolver a autorização do SISREG) ou quando as 
+tentativas de localização do usuário nã o obtiveram sucesso. Devem ser realizados 
+pela Unidade Solicitante, sendo obrigatória a retenção da autorização do 
+agendamento na Unidade. 
+ 
+ 
+
+ 
+ 
+ 
+Página 12 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+3.7.3 Procedimentos (solicitações) inseridas inadequadamente na regulação 
+E que tenham sido devolvidos pelos reguladores com a indicação de cancelamento. 
+Para esta situação, o cancelamento deve ser feito pelo marcador, na opção 
+“CANCELAR. Será obrigatório o preenchimento do motivo do cancelamento. 
+  
+3.7.4 Tempo para cancelamento 
+Os Cen tros de Saúde devem realizar o cancelamento no SISREG com antecedência 
+mínima de 72 horas da data de realização do procedimento.  
+ 
+ 
+3.8 Atribuições da Central de Regulação Ambulatorial 
+Ver Instrução Normativa na Íntegra, no Portal da Secretaria de Estado da Sa úde de SC, 
+através do link: 
+http://portalses.saude.sc.gov.br/index.php?option=com_phocadownload&view=categor
+y&id=19&Itemid=518. 
+ 
+  
+
+ 
+ 
+ 
+Página 13 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+4. SISREG - SISTEMA NACIONAL DE REGULAÇÃO 
+ 
+4.1 O que é o SISREG 
+O sistema Nacional de Regulação – SISREG é um sistema web, criado para o 
+gerenciamento de todo complexo regulatório, através de módulo que permitem desde 
+inserção de oferta até a solicitação, pela rede básica, de consultas, exames e procedimentos 
+na média e alta complexidade, bem como a regulação de leitos hospitalares, objetivando 
+maior organização e controle do fluxo de acesso aos serviços de saúde, otimização na 
+utilização dos recursos assistenciais e visando a humanização no atendimento. 
+Trata-se da ferramenta oficial de Regulação, fornecida pelo Ministério da Saúde, de forma 
+gratuita sendo sua utilização não compulsória. 
+ 
+4.2 Adesão 
+ 
+Para que seja implantado no município ou estado é necessário manifestação do  Gestor 
+da Saúde (secretário municipal/estadual) por meio de um ofício, que deverá ser enviado 
+para o e -mail para sisregsc@saude.sc.gov.br. O modelo do ofício poderá ser encontrado no 
+Portal da Secretaria Est adual de Saúde de SC, no menu ‘REGULAÇÃO/FORMULARIOS/OFICIO 
+SENHA ADM MUNICIPAL SISREG - MODELO’, através do link: 
+http://portalses.saude.sc.gov.br/index.php?option=com_phocadownload&view=category&i
+d=41&Itemid=673. 
+ Tipo de Central de Regulação (ambulatorial e/ou hospitalar) 
+ Indicação de um operador administrador com os seguintes dados: nome completo, 
+CPF, e-mail, telefone e CNES da unidade de saúde a qual estará vinculada . 
+Observação: o cadastro do perfil administrador só será liberado  pelo DRAC –
+Departamento de Regulação, Avaliação e Controle de Sistema,  após Treinamento do 
+SISREG, comprovado através de lista de presença. 
+ 
+ 
+ 
+
+ 
+ 
+ 
+Página 14 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+4.3 Perfis de Acesso 
+Os perfis de acesso são: 
+ Administrador Municipal 
+ Coordenador de Unidade 
+ Executante 
+ Executante/Solicitante 
+ Regulador/Autorizador 
+ Solicitante 
+ Videofonista 
+  
+
+ 
+ 
+ 
+Página 15 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+5. PERFIL: REGULADOR 
+ 
+5.1 Acesso ao sistema 
+ Acesse o sistema através do link http://sisregiii.saude.gov.br 
+ A seguinte janela será mostrada: 
+ 
+5.2 Tela Inicial 
+ 
+ 
+5.2.1 Menus de Acesso 
+A. AUTORIZAR: possibilita realizar a autorização dos laudos/procedimentos 
+ambulatoriais e hospitalares. 
+B. SOLICITAR: possibilita que o operador solicitante realize os agendamentos de 
+Consultas e Procedimentos Ambulatoriais e/ou Hospitalares.  
+A B C D 1 2 
+3 5 4 
+Botão Entrar: acesso ao 
+sistema 
+Login: usuário e 
+senha 
+Versão do sistema 
+E 
+F 
+
+ 
+ 
+ 
+Página 16 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+C. CONSULTA GERAL : possibilita que o operador administrador realize consulta no 
+Cartão Nacional de Saúde, nas Unidades de Saúde e consulte os procedimentos 
+cadastrados na central de regulação, etc. 
+D. CONSULTA AMB : permite a verificação dos dados cadastrados ou configurados 
+pelo Operador Administrador, Tais Como: Solicitações, 
+Autorizações/Cancelamentos, PPI/Cotas, Limites/Ocupação, 
+Grupos/Procedimentos, Agendas, Escalas, Comparativos PPI/Teto, etc. 
+E. RELATÓRIOS DE PRODUÇÃO: oferece ao operador a possibilidade de gerar vários 
+relatórios simples pré-definidos para auxiliar na gestão da central de regulação. 
+ 
+5.2.2 Informações em tela 
+1. OPERADOR: informa o nome usado como login pelo operador conectado. 
+2. PERFIL: informa na tela o perfil de acesso do operador conectado. 
+3. PRINCIPAL: ao clicar, o usuário é encaminhado para a página inicial. 
+4. CONTATO: atalho para o envio de e-mail para suporte técnico. 
+5. SAIR: desconecta o operador do sistema. 
+ 
+ 
+  
+  
+
+ 
+ 
+ 
+Página 17 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+6. MENU AUTORIZAR 
+ 
+Permite o operador Regulador/Autorizador inserir informações de Laudos Ambulatoriais 
+e de AIH no sistema para a realização de Solicitações Ambulatoriais ou de Internação 
+Hospitalar, conforme a configuração do operador. 
+ Ambulatorial – Identifica que o operador terá acesso a realizar solicitações ambulatoriais 
+e apresenta a configuração dos campos na tela para preenchimento apenas em caso de 
+solicitações ambulatoriais; 
+ Internação – Indica que o operador terá acesso a reali zar solicitações de Internação 
+Hospitalar e apresenta a configuração dos campos na tela para preenchimento apenas 
+em caso de solicitações de Internação Hospitalar. 
+ 
+6.1 Autorizar – Consulta Solicitações Ambulatoriais 
+ Após efetuar o login no sistema, vá no menu ‘Autorizar’ e clique na opção ‘Ambulatorial’. 
+ Preencha um dos dados solicitados  e clique em ‘PESQUISAR’. 
+As pesquisas poderão ser realizadas da seguinte forma: 
+Por número do Cartão Nacional/Nome do Paciente 
+ Digite o ‘CNS’; 
+ Clique em ‘OK’; 
+ Será mostrada a tela com o usuário pesquisado.  
+ 
+Por Unidade Solicitante 
+ Digite o ‘CNES’; 
+ Clique em ‘OK’; 
+• Será mostrada a tela com lista de todos usuários referente a unidade solicitante. 
+ 
+Por Código do Procedimento/Procedimento unificado 
+ Indique a opção ‘CÓDIGO DO PROCEDIMENTO’; 
+ Preencha o código de 8 dígitos; 
+
+ 
+ 
+ 
+Página 18 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+ Clique em ‘OK’; 
+ Será mostrada a tela com lista de todos usuários referente a o procedimento 
+selecionado. 
+ 
+Pelo Período 
+ Preencha ‘PERÍODO INICIAL’; 
+ Preencha ‘PERÍODO FINAL’; 
+ Clique em ‘OK’; 
+ Será mostrada a tela com lista de todos usuários referente ao período selecionado. 
+ Após clicar no botão ‘PESQUISAR’ a seguinte tela será mostrada: 
+ 
+Notas:  
+ Contador: ao lado do campo ‘SOLICITAÇÕES’ será mostrado a quantidade de laudos de 
+acordo com a pesquisa realizada. 
+ Clique em cada coluna para realizar os respectivos filtros, por exemplo: 
+ Se clicar na coluna ‘RISCO’ serão mostrados todos usuários de acordo com a cor; 
+ Se clicar na coluna ‘IDADE’ serão mostrados todos usuários em ordem 
+crescente/descrescnete de idade; e assim respectivamente para cada coluna. 
+
+
+ 
+ 
+ 
+Página 19 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+ Legenda de Classificação de Risco : os conceitos atribuídos a estes níveis de 
+prioridade/cores ocorrerão da seguinte forma:  
+ 
+6.2 Como abrir/autorizar a solicitação de procedimento ambulatorial 
+ Selecione o usuário desejado e a tela da SOLICITAÇÃO DE PROCEDIMENTO 
+AMBULATORIAL será mostrada conforme abaixo: 
+
+
+ 
+ 
+ 
+Página 20 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+Página 21 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+Identificação dos campos: 
+1. Nº Solicitação: Número para identificação e localização de um laudo de solicitação de 
+procedimento ambulatorial; 
+ 
+Identificação da Unidade: 
+2. Nome: Nome da unidade de saúde onde o Laudo de Solicitação foi inserido no 
+sistema; 
+3. CNES: Código de identificação da unidade de saúde junto ao Cadastro Nacional de 
+Estabelecimentos de Saúde; 
+4. Operador: Identificação do operador responsável pela inserção dos dados da 
+solicitação no sistema; 
+5. Videofonista: Identificação do operador que receb eu as informações via telefone e 
+realizou sua inserção no sistema (apenas para localidades onde não haja possibilidades 
+de informatização); 
+ 
+Dados do Paciente: 
+6. Nome do Paciente : Nome do Usuário SUS que será beneficiado em caso de 
+aprovação da solicitação de procedimento ambulatorial; 
+7. CNS: Número do Cartão Nacional de Saúde para identificação do paciente (Usuário 
+SUS); 
+8. Nome do Responsável: Identificação do responsável pelo paciente (Usuário SUS); 
+9. UF: Identificação da Unidade Federativa de residência do paciente (Usuário SUS); 
+10. Logradouro: Identificação do tipo de logradouro de residência do paciente (Usuário 
+SUS); 
+11. Endereço: Identificação do nome do logradouro residencial do paciente (Usuário 
+SUS); 
+12. Complemento: Campo para identificação caso exista uma continuação para o 
+nome do logradouro; 
+13. Número: Número do imóvel residencial do paciente (Usuário SUS); 
+
+ 
+ 
+ 
+Página 22 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+14. Bairro: Nome do bairro de localização do logradouro residencial do paciente (Usuário 
+SUS); 
+15. Município: Nome do município residencial do paciente (Usuário SUS); 
+16. CEP: Código de Endereçamento Postal residencial do paciente (Usuário SUS); 
+17. Telefone: Número de telefone do paciente (Usuário SUS) ou contato mais próximo; 
+18. Data Nascimento: Data de nascimento do paciente (Usuário SUS); 
+19. Sexo: Campo para Identificação de gênero do paciente (Masculino e Feminino); 
+  
+Dados da Solicitação 
+20. CPF do Médico Solicitante : Número do Cadastro de Pessoa Física do profissional 
+médico responsável pela solicitação do procedimento; 
+21. Nome Médico Solicitante: Nome do profissional médico responsável pela solicitação 
+do procedimento; 
+22. Diagnóstico Inicial: Descrição do diagnóstico inicial com base no CID informado pelo 
+profissional médico solicitante; 
+23. CID: Código Internacional de Doenças indicado pelo profissional solicitante após ter 
+examinado o paciente (Usuário SUS); 
+24. Caráter/Prioridade: Indicativo se a solicitação terá seu fluxo normal, ou existência de 
+algum tipo de urgência; 
+25. Unidade Desejada : Identificação da unidade executante onde o paciente (Usuário 
+SUS) já realiza acompanhamento ou tratamento; 
+26. Data Desejada: Indicativo de data na qual o paciente desejaria ser atendido; 
+27. Procedimentos Solicitados: Descrição do procedimento solicitado em conformidade 
+com a tabela unificada de procedimentos; 
+28. Código: Código  unificado do procedimento solicitado; 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+Página 23 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+Laudo Técnico e Justificativa do Procedimento Solicitado 
+29. Regulação: Campo indicativo de laudo encaminhado para a regulação (Procedimento 
+Regulado e/ou Procedimento Sem Vaga); 
+30. Fila de Espera : Campo para em caso de julgamento de não gravidade na solicitação 
+e/ou procedimento não regulado, encaminhar laudo para Fila de Espera; 
+31. Observações: Informações para análise do profissional médico regulador/autorizador 
+que em conjunto com o CID justifiquem a solicitação do procedimento; 
+32. Situação Atual : Apresentação do status atual do laudo de solicitação de 
+procedimento ambulatorial; 
+33. Data: Apresentação da data em que as informações do laudo de solicitação foram 
+inseridas no sistema; 
+34. Avisos M unicípio: Apresentação de avisos (Informativos) inseridos no laudo pela 
+administração municipal do sistema; 
+  
+Situação da Solicitação 
+35. Autorizado: Campo para a indicação do profissional médico regulador/autorizador 
+em autorizar o laudo de solicitação de procedimento ambulatorial; 
+36. Pendente: Campo para a indicação do profissional médico regulador/autorizador em 
+manter pendente o laudo de solicitação do procedimento ambulatorial; 
+37. Devolvido: Campo para a indicação do profissional médico regulador/aut orizador de 
+devolver ao solicitante o laudo de solicitação de procedimento ambulatorial mediante 
+justificativa; 
+38. Negado: Campo para a indicação do profissional médico regulador/autorizador de 
+negar o laudo de solicitação de procedimento ambulatorial mediante justificativa; 
+39. Voltar: Botão para retornar a listagem de solicitações; 
+40. Aplicar: Botão para a abertura dos campos para aplicação de uma das ações 
+indicadas anteriormente (Autorizado, Pendente, Devolvido e Negado); 
+ 
+ 
+ 
+
+ 
+ 
+ 
+Página 24 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+AVALIAÇÃO DO REGULADOR: 
+ Avalie o laudo de acordo com o campo ‘ LAUDO TÉCNICO E JUSTIFICATIVA DO(S) 
+PROCEDIMENTO(S)’ indicando se o procedimento irá para a ‘REGULAÇÃO’ ou ‘FILA DE 
+ESPERA’. 
+ Avalie o laud o de acordo com os campos da ‘SITUAÇÃO DA SOLICITAÇ ÃO’ e clique no 
+botão ‘APLICAR’ (somente ativo se ENVIADO PARA REGULAÇÃO’. 
+ 
+6.3 Enviar para a Fila de Espera 
+Após análise do laudo de solicitação de procedimento ambulatorial, caso no julgamento do 
+profissional Médico Regulador/Autorizador seja evidenciado que além do procedimento não 
+ser regulado, as informações nele contidas não indiquem a relevante urgência, o operador 
+poderá optar por seu envio para a Fila de Espera mesmo existindo vagas de reserva técnica. 
+ 
+ Na tela de solicitação do procedimento ambulatorial selecione a opção ‘Fila d e Espera’ e 
+em seguida clique em ‘APLICAR’, conforme tela abaixo: 
+ 
+ Clique em ‘CONTINUAR’ para autorizar o próximo laudo. 
+Notas:  
+ Ao selecionar a opção ‘Fila de Espera’  os campos da ‘SITUAÇÃO DA SOLICITAÇÃO’ 
+(autorizado, pendente, devolvido e negado) ficarão desabilitados.   
+ Ao clicar no botão ‘APLICAR’ o usuário será inserido na fila de espera em ordem 
+cronológica. 
+ 
+ 
+
+
+ 
+ 
+ 
+Página 25 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+6.4 Enviar para a Regulação 
+Após análise do laudo de solicitação de procedimento ambulatorial, caso no julgamento do 
+profissional Médico Regulador/Autorizador seja evidenciado que além do procedimento ser 
+regulado, as informações nele contidas indiquem a relevante urgência, o operado r poderá 
+optar por seu envio para a Regulação. 
+ 
+Na tela de solicitação do procedimento ambulatorial selecione a opção ‘Regulação’, 
+conforme tela abaixo: 
+ Em seguida  selecione a opção ‘Autorizado’, altere o ‘CID’ se necessário e clique em 
+‘APLICAR’, conforme tela abaixo: 
+ 
+Ao clicar na opção ‘APLICAR’ o sistema poderá mostrar duas opções: 
+ 
+6.4.1 Agendamento do procedimento: com vagas disponíveis 
+ O sistema mostrará uma tela com o nome da (s) unidade(s) para visualizar as vagas 
+correspondentes; 
+ Seleceione a unidade desejada e uma relação de 
+DATAS/HORÁRIOS/PROFISSIONAIS/TIPOS DE VAGAS disponíveis para agendamento será 
+mostrada, de acordo com a tela: 
+
+
+ 
+ 
+ 
+Página 26 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+ 
+ Selecione o DATAS/HORÁRIOS/PROFISSIONAIS/TIPOS DE VAGAS desejado e clique em 
+‘MARCAR’ e o usuário será inserido na Regulação. 
+ Após realizar o agendamento, selecione uma das opções: 
+ Imprimir Autorização: irá imprimir a Autorização Completa (que deverá ser entregue 
+ao usuário) com os dados do agendamento, conforme abaixo: 
+ 
+
+
+ 
+ 
+ 
+Página 27 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+ Imprimir Reduzida: irá imprimir a Autorização Reduzida (que deverá ser entregue ao 
+usuário) com os dados do agendamento, conforme abaixo: 
+ 
+ Nova Autorização: permitirá selecionar o próximo usuário para continuar o processo 
+de autorização. 
+ 
+Nota:  
+Tipo de vaga disponível: 
+ Reserva: vaga reservada para a Regulação 
+ 1ª Vez: vaga reservada para a Primeira Consulta 
+ Retorno: vaga reservada para a consulta de Retorno. 
+ 
+6.4.2 Vaga não encontrada 
+Caso não haja vagas disponíveis o sistema mostrará a seguinte tela: 
+ 
+ 
+
+
+ 
+ 
+ 
+Página 28 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+O profissional regulador deverá selecionar uma das opções de acordo com os seguintes 
+critérios: 
+ Regulação: Opção por manter a solicitação na regulação aguardando a abertura de 
+novas vagas; 
+ Fila de Espera: Opção para encaminhar a solicitação para a Fila  de Espera, caso não 
+seja urgente (quadro clínico avançado); 
+ 
+ Clique no botão ‘ENVIAR’; 
+ Selecione o próximo usuário para continuar o processo de autorização. 
+ 
+ 
+6.5 Deixar uma solicitação pendente 
+Após análise do laudo de solicitação de procedimento ambulatorial, caso no julgamento do 
+profissional Médico Regulador/Autorizador o operador poderá optar pelo status 
+‘PENDENTE’. 
+ Na ‘situação da solicitação’ selecione a opção ‘PENDENTE’; 
+ Preencha o campo abaixo com uma JUSTIFICATIVA (obrigatório); 
+ Clique no botão ‘APLICAR’. 
+ 
+6.6 Devolver uma solicitação 
+Após análise do laudo de solicitação de procedimento ambulatorial, caso no julgamento do 
+profissional Médico Regulador/Autorizador seja evidenciado a solicitação está com 
+preenchimento incompleto ou com alguma irregularidade, poderá ser devoldido para que o 
+
+
+ 
+ 
+ 
+Página 29 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+Operador Solicitante busque junto ao Profissional Médico os dados complementares 
+necessário e completente a solicitação. 
+ Na ‘situação da solicitação’ selecione a opção ‘DEVOLVIDO’; 
+ Preencha o campo abaixo com uma JUSTIFICATIVA (obrigatório); 
+ Clique no botão ‘APLICAR’. 
+ 
+ 
+6.7 Negar uma solicitação 
+Após análise do laudo de solicitação de procedimento ambulatorial  constatada a não 
+coerência do conjunto de dados e optar por Negado a solicitação será disponibilizada para 
+que o Operador Solicitante seja informado do motivo da retirada do laudo de  solicitação no 
+módulo de regulação. 
+ Na ‘situação da solicitação’ selecione a opção ‘NEGADO’; 
+ Preencha o campo abaixo com uma JUSTIFICATIVA (obrigatório); 
+ Clique no botão ‘APLICAR’. 
+ 
+ 
+ 
+ 
+ 
+  
+
+
+ 
+ 
+ 
+Página 30 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+7. MENU SOLICITAR  
+ 
+Permite realizar solicitações de agendamentos de Consultas e Procedimentos 
+Ambulatoriais e/ou Hospitalares.  
+ 
+7.1. Como solicitar um Exame/Procedimento  
+ Ao selecionar ‘SOLICITAR/AMBULATORIAL’ a seguinte tela será mostrada: 
+ 
+ Digite ‘CNS’ ou ‘NOME DO USUÁRIO e NOME DA MÃE’ e clique em ‘PESQUISAR’. 
+ 
+Usuário já cadastrado: 
+ Caso o usuário já esteja no SISREG será mostrado conforme tela abaixo: 
+ Selecione o usuário e clique em ‘EXIBIR CADASTRO’. 
+ O cadastro do usuário será mostrado em tela. Confira os dados e caso haja necessidade 
+de alteração de endereço, telefone, clique em ‘CADASTRO’ para ediar as informações 
+diretamente no CADWEB, conforme demonstrados nas telas abaixo: 
+
+
+ 
+ 
+ 
+Página 31 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+ Faça as alterações necessárias e clique no botão ‘VOLTAR PARA O SISREG’ e clique em 
+‘CONTINUAR’ para solicitar o agendamento. 
+ 
+Usuário não cadastrado: 
+ Caso o usuário não esteja no SISREG será mostrada a mensagem ‘Sua pesquisa nao 
+retornou nenhum usuario. Favor refazer sua pesquisa no CADWEB.’ 
+ Caso o usuário não esteja no CADWEB será mostrada a mensagem ‘Este usuário não foi 
+encontrado na base de dados! Deseja cadastrá-lo?.’. Selecione ‘SIM’ e faça o cadastro. 
+ Clique no botão ‘VOLTAR PARA O SISREG’ e clique  em ‘CONTINUAR’ para solicitar o 
+agendamento. 
+ 
+Preencha os seguintes campos: 
+ PROCEDIMENTO: será mostrado somente os procedimentos que habilitados. 
+ CID (obrigatório). Caso o CID não tenha sido informado, utilize o código ‘Z000 – Exame 
+geral e investigação de pessoas sem queixas ou diagnóstico relatado.  
+ PROFISSIONAL SOLICITANTE: caso não seja mostrado o nome do profissional, selecione a 
+opção ‘PROFISSIONAL NÃO LISTADO’ e digite o nome do profissional. 
+ CENTRAL EXECUTANTE: será mostrado somente as centrais habilitadas. 
+ UNIDADE EXECUTANTE: deixar a opção ‘TODAS’. Posteriormente será definida a unidade 
+executante.  
+
+
+ 
+ 
+ 
+Página 32 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+8. MENU CONSULTA GERAL 
+ 
+Permite ao operador realizar consultas sobre unidades, profissionais, usuários e seu 
+respectivo cartão SUS, bem como pesquisas referente a procedimentos. 
+ 
+8.1 CNS – Cartão Nacional de Saúde (CADWEB). 
+ Permite pesquisar o CNS de um usuário; 
+ Preencha os dados do usuário : ‘CNS’ ou ‘ Nome e nome da mãe ’ e clique em 
+‘PESQUISAR’. 
+ Caso o usuário já esteja no SISREG será mostrado conforme tela abaixo: 
+ 
+ Selecione o usuário e clique em ‘EXIBIR CADASTRO’. 
+ Se a pesquisa não retornar nenhum usuário clique em ‘PESQUISAR NO CADWEB’,  
+faça a pesquisa e será mostrada a seguinte tela: 
+ 
+ Clique no botão ‘RETORNAR PARA SISREG’; 
+ As informações do usuário serão importadas para o SISREG. 
+
+
+ 
+ 
+ 
+Página 33 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+8.2 Unidades 
+Ao acessar essa funcionalidade será disponibilizada a relação de unidades que já foram 
+cadastradas no SISREGpelo operador administrador.  
+ 
+8.3 Tabela SIGTAP 
+Permite a consulta da Tabela de Procedimentos por código ou descrição do procedimento. 
+  
+
+ 
+ 
+ 
+Página 34 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+9. MENU CONSULTA AMBULATORIAL 
+ 
+9.1 CONSULTA AMB  - SOLICITAÇÕES 
+Permite consultar todas as solicitações pendentes, negadas, devolvidas, reenviadas, 
+canceladas, aprovadas em fila de espera, etc.  Permite a reimpressão de laudos de 
+solicitação. 
+ 
+9.1.1 Como consultar uma Solicitação 
+ Ao selecionar ‘CADASTRO AMB/SOLICITAÇÕES’ será mostrada a seguinte tela: 
+ 
+ Preencha os dados solicitados e 
+clique em ‘PESQUISAR’. 
+ 
+ Uma lista será mostrada de acordo 
+com as opções selecionadas, conforme 
+abaixo: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Localize e clique na solicitação desejada para visualizar os detalhes e clique em 
+‘IMPRIMIR’. 
+ 
+
+
+ 
+ 
+ 
+Página 35 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+9.1.2 Como visualizar o histórico do campo Observações 
+Permite consultar o histórico do campo observações após confirmar o agendamento. Será 
+mostrado um extrato do processo de autorização até seu agendamento. 
+ Na tela de consult de solicitações ambulatoriais, selecione a opção ‘Solicitação agendada’ 
+ou ‘Agendada / Fila de Espera’: 
+ 
+ Preencha os dados solicitados e clique em ‘PESQUISAR’. 
+ 
+ 
+ Em ‘D ADOS DO PACIENTE’ 
+clique em ‘Exibir Histórico’. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ A tela com o ‘HISTÓRICO DE 
+OBSERVAÇÕES’ será mostrada 
+conforme ao lado. 
+ 
+ 
+
+
+ 
+ 
+ 
+Página 36 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+9.1.3 Como cancelar uma solicitação na Fila de Espera 
+ Na tela de consult a de solicitações ambulatoriais, selecione a situação 
+‘Solicitação/Pendente/ Fila de Espera’ e a seguinte tela será mostrada: 
+ 
+ Clique em ‘X’: para Cancelar uma Solicitação 
+ 
+9.1.4 Como enviar uma solicitação na Fila de Espera para a Regulação 
+ Na tela de consult a de solicitações ambulatoriais, selecione a situação 
+‘Solicitação/Pendente/ Fila de Espera’ e a seguinte tela será mostrada: 
+ 
+ Clique em ‘R’: para enviar paciente que está na Fila de Espera para a Regulação. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+Página 37 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+9.2 CONSULTA AMB – PPI - COTAS 
+Permite ao administrador a visualização das cotas  da PPI – Programação Pactuada e 
+Integrada dos procedimentos liberados para cada município.  
+Permite que o administrador consulte a PPI: 
+ que o seu município possui com um município executante; 
+ que distribui para seus municípios solicitantes; 
+ e as cotas de solicitações que cada unidade solicitante possui da sua própria PPI. 
+ 
+9.2.1 Como consultar a PPI 
+ Ao selecionar ‘CADASTRO AMB/PPI-COTAS’ será mostrada a seguinte tela: 
+ Preencha os dados solicitados e clique em ‘PESQUISAR’. 
+ Uma lista será mostrada de acordo com as opções selecionadas. 
+ 
+Definição dos Campos: 
+Tipo:  
+ Executante: trará as informações referente à PPI que um determinado município 
+disponibilizou para o município consultador. 
+ Solicitante: trará as informações referente à PPI que o município consultador 
+ofereceu aos demais municípios e para si mesmo. 
+Detalhar: permite visualizar a cota de cada unidade solicitante.  
+
+
+ 
+ 
+ 
+Página 38 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+9.3 CONSULTA AMB – LIMITES/OCUPAÇÃO 
+ 
+Permite que o operador tenha uma  visualização detalhada dos parâmetros relacionados 
+com as agendas dos profissionais, levando -se em conta a unidade solicitante, a unidade 
+executante, a abrangência da esfera de atendimento e o procedimento a ser solicitado. 
+  
+9.3.1 Como consultar a PPI 
+ Ao selecionar ‘CONSULTA AMB/LIMITES-OCUPAÇÃO’ será mostrada a seguinte tela: 
+ 
+ Preencha os dados solicitados e clique em ‘OK’. 
+ Uma lista será mostrada de acordo com as opções selecionadas. 
+ 
+
+
+ 
+ 
+ 
+Página 39 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+Definição dos Campos: 
+Proc: informa se o procedimento foi importado pela Central de Regulação; 
+ Se Proc = M: foi importado pelo município 
+Se Proc = F: a central não importou o procedimento. 
+Reg: informa se o procedimento é regulado (RM) ou não (N). 
+Teto: informa a quantidade de procedimentos por mês. 
+Uso Teto: informa a quantidade de procedimentos utilizados no período. 
+Saldo Teto : informa a quant idade restante de procedimentos que ainda podem ser 
+utilizados. 
+PPI: informa número cadastrado durante o cadastro da  PPI para o próprio município. 
+Uso PPI: informa a quantidade utilizadas de procedimentos no período. 
+Saldo PPI: informa a quantidade de procediemtnos restante do mês. 
+Feriado: informa se existe feriado no mês. 
+Unidade Exec: informa a unidade executante que realiza o procedimento. 
+U AF: informa se a unidade está afastada. 
+Profissional Executante: informa o nome do profissional que r3aliza os atendimentos. 
+PAF: informa se o profissional está afastado. 
+Dia: informa o dia da escala cadastrada. 
+Hora: informa o horário do atendimento para a escala do dia cadastrado. 
+Oferta: informa a quantidade de vagas ofertadas. 
+Marcados: informa a quantidade de vagas que já foram consumidas. 
+Saldo: informa a quantidade de vagas disponíveis para marcação. 
+Agenda Local: informa se essa agenda é local. 
+Cota/Tabela: informa se a unidade solicitante trabalha com cotas; 
+COTA: informa a quantidade configurada na unidade solicitante. 
+C. Usada: informa a quantidade de cotas já utilizadas. 
+Saldo Cota: informa o saldo de cotas para aquela escala. 
+Qtd. Unid. Solicitou: informa quantas vagas dessa agenda essa unidade utilizou. 
+ 
+ 
+
+ 
+ 
+ 
+Página 40 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+9.4 CONSULTA AMB – PROCEDIMENTOS 
+ 
+Permite que o operador tenha uma visualização dos procedimentos cadastrados no 
+sistema por meio do código SIA, código interno e/ou descrição do procedimento conforme 
+tela abaixo. Preencha um dos campos e clique em ‘CONSULTAR’. 
+ 
+9.5 CONSULTA AMB – TETOS/UNIDADES 
+ 
+Permite a visualização dos tetos das unidades executantes e de sua distribuição por 
+procedimento. Selecione a unidade e clique em ‘OK’. 
+  
+ 
+
+
+ 
+ 
+ 
+Página 41 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+9.6 CONSULTA AMB – TETOS/PROCEDIMENTOS 
+ 
+Permite a visualização de todos os procedimentos com a respectiva quantidade de seus  
+tetos para a central de regulação. 
+ 
+9.7 CONSULTA AMB – COMPARATIVO PPI/TETO 
+Permite que o operador visualize um resumo da PPI e do Teto cadastrados com as 
+seguintes informações: 
+ Local: a PPI cadastrada para a central de regulação. 
+ Pactuada: a PPI dadaaos municípios pactuados. 
+ Total: a soma da PPI local e da região. 
+ Oferta: a soma dos tetos cadastrados para cada unidade executante. 
+ Tipo: se o tipo do procediemtno é financeiro ou físico 
+
+
+ 
+ 
+ 
+Página 42 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+9.8 CONSULTA AMB – AGENDADOS PELA REGULAÇÃO 
+ 
+Permite consultar as solicitações marcadas pelo regulador. Ao selecionar esta opção no 
+menu CONSULTA AMB. Preencha os campos desejados e clique em ‘OK’. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+Página 43 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+9.9 CONSULTA AMB – DEVOLVIDOS PELA REGULAÇÃO 
+ 
+Permite consultar as solicitações devolvidas pelo regulador. Ao selecionar esta opção no 
+menu CONSULTA AMB.  
+ Preencha os campos desejados e clique em ‘OK’. 
+ Clique no usuário desejado e veja os detalhes da solicitação. 
+ 
+ 
+9.10 CONSULTA AMB – AGENDADOS PELA FILA DE ESPERA 
+ 
+Permite consultar as solicitações que foram agendadas pela fila de espera num 
+determinado período. Selecione o período desejado e clique em ‘OK’. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+Página 44 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+9.11 CONSULTA AMB – PENDENTES PELA FILA DE ESPERA 
+ 
+Permite consultar as solicitações que foram enviadas para a fila de espera e ainda não 
+foram agendadas no período selecionado.  
+ 
+ Selecione o período desejado e clique em ‘OK’. 
+ Clique em ‘Detalhes’ e visualize os procedimentos que estaão aguardando por uma  
+determinada unidade de saúde e o valor total de acordo com o SIGTAP. 
+9.12. CONSULTA AMB – MÉDIA DE ESPERA EM FILA 
+ 
+Permite consultar o tempo médio de espera na fila para cada procedi mento na central 
+de regulação. Selecione o procedimento desejado e clique em ‘OK’. 
+
+
+ 
+ 
+ 
+Página 45 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+9.13. CONSULTA AMB – TRANSFERÊNCIA DE AGENDA 
+ 
+Permite consultar a transferência de uma determinada agenda para uma data específica. 
+Selecione o procedimento desejado e clique em ‘CONSULTAR’. 
+ 
+ 
+ 
+9.14. CONSULTA AMB – CANCELAMENTOS 
+ 
+Permite listar todas as solicitações registradas no sistema que foram canceladas pela 
+Central de Regulação. Preencha os campos desejados e clique me ‘OK’. 
+ 
+ 
+
+
+ 
+ 
+ 
+Página 46 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+9.15. CONSULTA AMB – SOLICITAÇÕES NÃO CONFIRMADAS – GERAL (FALTAS) 
+ 
+Permite visualizar um demonstrativo relativo ao absenteísmo de toda central de 
+regulação informando o nome da central e os quantitativos relativos a quantidade marcada, 
+o total em R$, quantidade de faltas, quantidade de faltas em R$, percentual de faltas e 
+percentual em valor referentes as faltas. 
+ 
+ 
+9.16. CONSULTA AMB – SOLICITAÇÕES NÃO CONFIRMADAS – UNIDADES (FALTAS) 
+ 
+Permite visualizar um demonstrativo relativo ao absenteísmo por unidade solicitante 
+referente a uma unidade executante, informando os pacientes que tiveram seus 
+atendimentos marcados para aquel e período e que por algum motivo não compareceu ou a 
+unidade executante não confirmou a presença do paciente com a CHAVE DE SEGURANÇA DA 
+FIHA DE SOLICITAÇÃO. Preencha os campos desejados e clique me ‘PESQUISAR’. 
+
+
+ 
+ 
+ 
+Página 47 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+9.17. CONSULTA AMB – BPA GERADO 
+ 
+Permite visualizar o Boletim de Produção Ambulatorial (BPA) gerado pelo SISREG. Clique 
+nos ícones no canto direito para visualizar as opções: salvar, diagnóstico de erros res 
+ 
+ 
+9.18. CONSULTA AMB – SOLICITAÇÕES PENDENTES NA FILA DE ESPERA 
+ 
+Permite visualizar as solicitações pendentes na fila de espera.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+Página 48 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+9.19. CONSULTA AMB – OFERTA DE VAGAS (DE PROCEDIMENTOS) 
+ 
+Permite visualizar a oferta real de procedimentos considerando TETO, PPI e ESCALA 
+(desconsiderando bloqueios). Preencha os campos solicitados e clique em ‘PESQUISAR’. 
+ 
+Agrupamento do Relatório: 
+ GRUPO TOTAL DISPONÍVEL (1ª vez, Retorno, Reserva e Geral) : colunas em preto 
+relacionado ESCALAS ATIVAS. 
+Será modificado se: aletrar uma escala ativa e/ou inativar uma escala. 
+Visualiza os dados informados na ESCALA SEMANAL, multiplicado no MÊS de 
+competência. 
+ GRUPO BLOQUEADA (1ª vez, Retorno, Reserva e Geral): colunas em vermelho. 
+Será modificado se:  houver alteração de afastamento de unidade, e/ou profissional, 
+e/ou feriados. 
+ GRUPO ATIVA (1ª vez, Retorno, Reserva e Geral): colunas em verde. 
+Será mostrado o resultado: ATIVOS – BLOQUEADOS (ativos menos bloqueados). Não 
+define a OFERTA REAL, uma vez que o sistema leva em consideração o TETO e PPI 
+para definir o resultado final. 
+ GRUPO PPI: colunas em rosa. 
+Mostra a configuração da PPI para o procedimento selecionado. 
+ GRUPO TETO: colunas em azul. 
+
+
+ 
+ 
+ 
+Página 49 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ OFERTA TOTAL: 164 vagas (ativas + bloqueadas). 
+ OFERTA ATIVA: 160 vagas (ativas – bloqueadas). 
+ OFERTA PACTUADA (PPI Pacutada): 6216 vagas. 
+ OFERTA REAL: 160 (menor número entre PPI e OFERTA ATIVA). 
+Obs: Se PPI PACTUADA for menor < OFERTA ATIVA então OFERTA REAL = ao menor 
+número (neste caso, PPI PACTUADA). 
+ 
+ 
+Botão ‘EXPORTAR CSV’ : permite gerar arquivo de importação para outros sistemas (como 
+Excel, por exemplo). 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+Página 50 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+9.20. CONSULTA AMB – ARQUIVO DE AGENDAMENTO (TXT) 
+Permite visualizar o Boletim de Produção Ambulatorial (BPA) gerado pelo SISREG. Clique 
+nos ícones no canto direito para visualizar as opções: salvar, diagnóstico de erros, etc.  
+  
+Ao exportar será gerado um arquivo  com toda a produção realizada no SISREGA com 
+extensão TXT. Este arquivo poderá ser importado em sistemas próprios das unidades, 
+permitindo a integração entre os mesmos. 
+  
+  
+
+
+ 
+ 
+ 
+Página 51 
+ 
+ 
+Diretoria de Regulação, Controle, Avaliação e Auditoria 
+Gerência de Complexos Reguladores/SES/SC 
+ 
+Manual de Utilização SISREG 
+10. RELATÓRIOS DE PRODUÇÃO 
+ 
+Permite emitir diversos  relatórios com o objetivo de gerar informações a os 
+Administradores de Sistema, Reguladores e Gestores em Saúde inerentes à sua competência 
+e abrangência de execuções em Serviços para o SUS. 
+Os relatórios estão separados por grupo: Ambulatorial e Hospitalar.  
+Selecione o relatório desejado, preencha os campos e clique em ’PESQUISAR’. 
+ 
+10.1 Relatórios de Produção: Ambulatorial 
+ 
+10.2 Relatórios de Produção: Hospitalar 
+ 
